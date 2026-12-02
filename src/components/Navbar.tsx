@@ -4,45 +4,55 @@ import { useState } from 'react';
 import { useLanguage } from '../i18n/LanguageContext';
 import { LanguageSwitcher } from './LanguageSwitcher';
 
-export function Navbar() {
+interface NavbarProps {
+  isHubActive?: boolean;
+}
+
+export function Navbar({ isHubActive = false }: NavbarProps) {
   const [isOpen, setIsOpen] = useState(false);
   const { t } = useLanguage();
 
   const navLinks = [
-    { label: t.nav.about, href: '#about' },
-    { label: t.nav.approach, href: '#approach' },
-    { label: t.nav.deploy, href: '#deploy' },
-    { label: t.nav.research, href: '#research' },
-    { label: t.nav.hub, href: 'https://openurbanism.ch/fr', external: true },
+    { label: t.nav.about, href: '#about', isHub: false },
+    { label: t.nav.approach, href: '#approach', isHub: false },
+    { label: t.nav.deploy, href: '#deploy', isHub: false },
+    { label: t.nav.research, href: '#research', isHub: false },
+    { label: t.nav.hub, href: '#/hub', isHub: true },
   ];
 
   return (
     <motion.nav
-      className="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-[var(--color-border)]"
+      className="fixed top-0 left-0 right-0 z-50 bg-black/85 backdrop-blur-md border-b border-[var(--color-border)]"
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      transition={{ duration: 0.5 }}
+      transition={{ duration: 0.4 }}
     >
       <div className="max-w-6xl mx-auto px-6 md:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <a href="#" className="flex items-center gap-3">
+          <a href="#/" className="flex items-center gap-3">
             <img src={import.meta.env.BASE_URL + 'logo.png'} alt="Open Urbanism" className="h-8" />
           </a>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-6">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                target={link.external ? '_blank' : undefined}
-                rel={link.external ? 'noopener noreferrer' : undefined}
-                className="text-sm text-[var(--color-text-2)] hover:text-white transition-colors"
-              >
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map((link) => {
+              const active = link.isHub && isHubActive;
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  aria-current={active ? 'page' : undefined}
+                  className={`text-sm transition-colors ${
+                    active
+                      ? 'text-white font-semibold'
+                      : 'text-[var(--color-text-2)] hover:text-white'
+                  }`}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
           </div>
 
           {/* Right side */}
@@ -60,6 +70,7 @@ export function Navbar() {
           <button
             className="md:hidden p-2"
             onClick={() => setIsOpen(!isOpen)}
+            aria-label="Menu"
           >
             {isOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
@@ -74,18 +85,22 @@ export function Navbar() {
           animate={{ opacity: 1, height: 'auto' }}
         >
           <div className="px-6 py-4 flex flex-col gap-3">
-            {navLinks.map((link) => (
-              <a
-                key={link.href}
-                href={link.href}
-                target={link.external ? '_blank' : undefined}
-                rel={link.external ? 'noopener noreferrer' : undefined}
-                className="text-[var(--color-text-2)] hover:text-white py-2"
-                onClick={() => setIsOpen(false)}
-              >
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map((link) => {
+              const active = link.isHub && isHubActive;
+              return (
+                <a
+                  key={link.href}
+                  href={link.href}
+                  aria-current={active ? 'page' : undefined}
+                  className={`py-2 ${
+                    active ? 'text-white font-semibold' : 'text-[var(--color-text-2)] hover:text-white'
+                  }`}
+                  onClick={() => setIsOpen(false)}
+                >
+                  {link.label}
+                </a>
+              );
+            })}
             <div className="pt-4 border-t border-[var(--color-border)]">
               <LanguageSwitcher />
             </div>

@@ -1,0 +1,56 @@
+{
+  "id": "177",
+  "slug": "177-multigination-method-open-guides",
+  "kind": "resource",
+  "title": "Multigination Method > Open Guides",
+  "typeId": "287",
+  "typeLabel": {
+    "fr": "Ressource",
+    "en": "Ressource",
+    "es": "Ressource"
+  },
+  "author": "Alain Renk",
+  "date": "2026-05-19",
+  "dateDisplay": "19 mai 2026",
+  "year": "2026",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "17",
+    "name": "Multigination Winterthur Documentation",
+    "slug": "17-multigination-winterthur-documentation"
+  },
+  "lang": "en",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n177-inline-1-2347c07202.webp",
+  "summary": "Role of Open Guides Open Guides provide frameworks for deploying the Multigination method that can be freely adapted by cities to effectively respond to specific geographical, cultural, and urban contexts. Adaptations and modifications of documentation and…",
+  "attachmentCount": 3,
+  "sourceUrl": "https://openurbanism.ch/fr/node/177",
+  "bodyHtml": "<p><strong>Role of Open Guides</strong></p>\n<p>Open Guides provide frameworks for deploying the Multigination method that can be freely adapted by cities to effectively respond to specific geographical, cultural, and urban contexts.</p>\n<p>Adaptations and modifications of documentation and software are permitted provided they comply with Creative Commons CC By SA and GNU AGPLv3 licenses.<br/>\n<br/>\n<img alt=\"Open Guides\" loading=\"lazy\" src=\"hub-media/images/n177-inline-1-2347c07202.webp\"/></p>",
+  "attachments": [
+    {
+      "title": "Guide 1 Multigination Method",
+      "url": "https://openurbanism.ch/system/files/2026-05/Guide%201%20Multigination%20Method.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "1.27 Mo"
+    },
+    {
+      "title": "Guide 2 Contributory Workshops",
+      "url": "https://openurbanism.ch/system/files/2026-05/Guide%202%20Contributory%20Workshop.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "1.26 Mo"
+    },
+    {
+      "title": "Guide 4 Co-imagination Tool",
+      "url": "https://openurbanism.ch/system/files/2026-05/Guide%204%20Co-imagination%20Tool.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "2.07 Mo"
+    }
+  ],
+  "markdown": "# Multigination Method > Open Guides\n\n**Type :** Ressource\n**Date :** 19 mai 2026\n**Auteur :** Alain Renk\n**Groupe :** Multigination Winterthur Documentation\n\n**Role of Open Guides**\n\nOpen Guides provide frameworks for deploying the Multigination method that can be freely adapted by cities to effectively respond to specific geographical, cultural, and urban contexts.\n\nAdaptations and modifications of documentation and software are permitted provided they comply with Creative Commons CC By SA and GNU AGPLv3 licenses.  \n\n  \n\n![Open Guides](hub-media/images/n177-inline-1-2347c07202.webp)\n\n## Pièces jointes\n\n- [Guide 1 Multigination Method](https://openurbanism.ch/system/files/2026-05/Guide%201%20Multigination%20Method.pdf) (1.27 Mo)\n- [Guide 2 Contributory Workshops](https://openurbanism.ch/system/files/2026-05/Guide%202%20Contributory%20Workshop.pdf) (1.26 Mo)\n- [Guide 4 Co-imagination Tool](https://openurbanism.ch/system/files/2026-05/Guide%204%20Co-imagination%20Tool.pdf) (2.07 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/177*\n"
+}

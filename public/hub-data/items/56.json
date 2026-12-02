@@ -1,0 +1,34 @@
+{
+  "id": "56",
+  "slug": "56-ajouter-une-ressource",
+  "kind": "resource",
+  "title": "Ajouter une ressource !",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2022-11-01",
+  "dateDisplay": "1 novembre 2022",
+  "year": "2022",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n56-hero-60c512a5cf.webp",
+  "summary": "Après vous être inscrit sur le site, vous pouvez facilement ajouter une ressource en cliquant sur le + dans la barre de menu en haut et à droite. La ressource peut être texte, image, media =vidéo ou pièce jointe. Vous pouvez également ajouter un évènement en…",
+  "attachmentCount": 0,
+  "sourceUrl": "https://openurbanism.ch/fr/node/56",
+  "bodyHtml": "<p>Après vous être inscrit sur le site, vous pouvez facilement ajouter une ressource en cliquant sur le + dans la barre de menu en haut et à droite. La ressource peut être texte, image, media =vidéo ou pièce jointe. </p>\n<p>Vous pouvez également ajouter un évènement en lien avec la suite de l'initiative.  </p>\n<p>Merci de la placer vos contributions dans le groupe \"GT Communs et économie contributive\" pour la bonne organisation du site.   N'hésitez par à me joindre si besoin Alain.</p>\n<blockquote>\n<p>En savoir plus sur la plateforme collaborative de l'Open Urbanism Fondation </p>\n</blockquote>\n<p>Le noyau des plateformes collaboratives Hubs est un commun développés par la <a href=\"https://freeit.world\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"FreeIT\">FreeIT Foundation</a>. Lionel Lourdin, cofondateur de FreeIT a participé à l'atelier du 2 septembre.</p>\n<p><strong>Ressources</strong> :<br/>\nUn écosystème de logiciels libres pour gérer et animer des communautés de contributeurs, faciliter la communication, collaborer en ligne, organiser des événements, faciliter le partage d'information et constituer des patrimoines informationnels communs au service des territoires.</p>\n<p><strong>Droits et obligations :</strong><br/>\nTechnologique sous licences libres compatible copyleft (GNU GPL, etc)<br/>\nCadre juridique commun pour la gouvernance des activités des contributeurs (CGC, CCC, système Kalix)</p>\n<p><strong>Communauté d'acteurs :</strong><br/>\nUne dizaine d'acteurs publics et privés qui utilise la cette technologie (usagers).<br/>\nLa Free IT Foundation et ses contributeurs qui soutiennent les développements.<br/>\nLes communautés du logiciels libres qui développent les différents noyaux logiciels utilisés. </p>\n<p><strong>Avancement :</strong><br/>\nEn production et opérationnel. Nouveaux développements en cours pour permettre la fédération des différents instances (partage d'information, de droit et d'accès entre différentes plateformes utilisant les mêmes technologies)</p>\n<p><br/>\n<strong>Besoins :</strong><br/>\nContribution financière pour finaliser le développement d'un module permettant la fédération (interopérabilité) entre différentes instances.</p>",
+  "attachments": [],
+  "markdown": "# Ajouter une ressource !\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nAprès vous être inscrit sur le site, vous pouvez facilement ajouter une ressource en cliquant sur le + dans la barre de menu en haut et à droite. La ressource peut être texte, image, media =vidéo ou pièce jointe.\n\nVous pouvez également ajouter un évènement en lien avec la suite de l'initiative.\n\nMerci de la placer vos contributions dans le groupe \"GT Communs et économie contributive\" pour la bonne organisation du site.   N'hésitez par à me joindre si besoin Alain.\n\n> En savoir plus sur la plateforme collaborative de l'Open Urbanism Fondation\n\nLe noyau des plateformes collaboratives Hubs est un commun développés par la [FreeIT Foundation](https://freeit.world). Lionel Lourdin, cofondateur de FreeIT a participé à l'atelier du 2 septembre.\n\n**Ressources** :  \n\nUn écosystème de logiciels libres pour gérer et animer des communautés de contributeurs, faciliter la communication, collaborer en ligne, organiser des événements, faciliter le partage d'information et constituer des patrimoines informationnels communs au service des territoires.\n\n**Droits et obligations :**  \n\nTechnologique sous licences libres compatible copyleft (GNU GPL, etc)  \n\nCadre juridique commun pour la gouvernance des activités des contributeurs (CGC, CCC, système Kalix)\n\n**Communauté d'acteurs :**  \n\nUne dizaine d'acteurs publics et privés qui utilise la cette technologie (usagers).  \n\nLa Free IT Foundation et ses contributeurs qui soutiennent les développements.  \n\nLes communautés du logiciels libres qui développent les différents noyaux logiciels utilisés.\n\n**Avancement :**  \n\nEn production et opérationnel. Nouveaux développements en cours pour permettre la fédération des différents instances (partage d'information, de droit et d'accès entre différentes plateformes utilisant les mêmes technologies)\n\n**Besoins :**  \n\nContribution financière pour finaliser le développement d'un module permettant la fédération (interopérabilité) entre différentes instances.\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/56*\n"
+}

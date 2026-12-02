@@ -1,0 +1,34 @@
+{
+  "id": "155",
+  "slug": "155-uc-alpha1-0-mobility-items-png",
+  "kind": "resource",
+  "title": "UC_alpha1.0 Mobility Items png.",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2025-02-13",
+  "dateDisplay": "13 février 2025",
+  "year": "2025",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "15",
+    "name": "Unlimited Cities  UC_alpha1.0",
+    "slug": "15-unlimited-cities-uc-alpha1-0"
+  },
+  "lang": "en",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n155-hero-0d85d70212.webp",
+  "summary": "38 png files on transparent background for Unlimited Cities alpha1.0",
+  "attachmentCount": 0,
+  "sourceUrl": "https://openurbanism.ch/fr/node/155",
+  "bodyHtml": "<p>38 png files on transparent background for Unlimited Cities alpha1.0</p>",
+  "attachments": [],
+  "markdown": "# UC_alpha1.0 Mobility Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n38 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/155*\n"
+}

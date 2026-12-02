@@ -1,0 +1,49 @@
+{
+  "id": "105",
+  "slug": "105-ib-booster-call-q-a-webinar",
+  "kind": "resource",
+  "title": "IB Booster Call Q&A + Webinar",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2023-04-03",
+  "dateDisplay": "3 avril 2023",
+  "year": "2023",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "9",
+    "name": "Impact Entrepreneurship IB",
+    "slug": "9-impact-entrepreneurship-ib"
+  },
+  "lang": "en",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n105-hero-a5cc76948d.webp",
+  "summary": "IB Booster Call Q&A and Webinar Attached are the presentation given by Innosuisse during the Call 2024-2027 Webinarand the Q&A document. No new informations, but this 2 documents are a good check-list.",
+  "attachmentCount": 2,
+  "sourceUrl": "https://openurbanism.ch/fr/node/105",
+  "bodyHtml": "<blockquote>\n<p><strong>IB Booster Call Q&amp;A and  Webinar</strong></p>\n</blockquote>\n<p>Attached are the presentation given by Innosuisse during the Call 2024-2027 Webinarand the Q&amp;A document.</p>\n<p>No new informations, but this 2 documents are a good check-list. </p>",
+  "attachments": [
+    {
+      "title": "IB Call 2024-2027 Q&A.pdf",
+      "url": "https://openurbanism.ch/system/files/2023-04/IB%20Call_2024-2027_Q%26A.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "409.7 Ko"
+    },
+    {
+      "title": "Innovation Booster call webinar.pdf",
+      "url": "https://openurbanism.ch/system/files/2023-04/Innovation%20Booster%20call%20webinar.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "287.01 Ko"
+    }
+  ],
+  "markdown": "# IB Booster Call Q&A + Webinar\n\n**Type :** Documentation projets - Références\n**Date :** 3 avril 2023\n**Auteur :** Alain Renk\n**Groupe :** Impact Entrepreneurship IB\n\n> **IB Booster Call Q&A and  Webinar**\n\nAttached are the presentation given by Innosuisse during the Call 2024-2027 Webinarand the Q&A document.\n\nNo new informations, but this 2 documents are a good check-list.\n\n## Pièces jointes\n\n- [IB Call 2024-2027 Q&A.pdf](https://openurbanism.ch/system/files/2023-04/IB%20Call_2024-2027_Q%26A.pdf) (409.7 Ko)\n- [Innovation Booster call webinar.pdf](https://openurbanism.ch/system/files/2023-04/Innovation%20Booster%20call%20webinar.pdf) (287.01 Ko)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/105*\n"
+}

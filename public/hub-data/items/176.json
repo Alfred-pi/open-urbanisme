@@ -1,0 +1,49 @@
+{
+  "id": "176",
+  "slug": "176-drawings-and-comments-from-contributory-workshops",
+  "kind": "resource",
+  "title": "Drawings and comments from Contributory  workshops",
+  "typeId": "287",
+  "typeLabel": {
+    "fr": "Ressource",
+    "en": "Ressource",
+    "es": "Ressource"
+  },
+  "author": "Alain Renk",
+  "date": "2026-05-19",
+  "dateDisplay": "19 mai 2026",
+  "year": "2026",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "17",
+    "name": "Multigination Winterthur Documentation",
+    "slug": "17-multigination-winterthur-documentation"
+  },
+  "lang": "en",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n176-inline-1-2819802949.webp",
+  "summary": "Contributory workshops in summary The Contributory workshops last 1.5 hours and are held with groups of around 20 participants. Each session begins with a brief 15-minute introduction to the Multigination approach, neighborhood challenges, and the…",
+  "attachmentCount": 2,
+  "sourceUrl": "https://openurbanism.ch/fr/node/176",
+  "bodyHtml": "<p><b>Contributory workshops in summary</b></p>\n<p>The Contributory workshops last 1.5 hours and are held with groups of around 20 participants. Each session begins with a brief 15-minute introduction to the Multigination approach, neighborhood challenges, and the co-imagination platform.</p>\n<p>Teams of 2-3 then annotate and draw on photos of the neighborhood for about 45 minutes.The session concludes with each team presenting their work, followed by a light, friendly meal.</p>\n<p>See the full proceedings of the workshops held on 2 September 2025 and 18 April 2026.</p>\n<p><img alt=\"inside the workshop\" loading=\"lazy\" src=\"hub-media/images/n176-inline-1-2819802949.webp\"/></p>",
+  "attachments": [
+    {
+      "title": "Workshop 1",
+      "url": "https://openurbanism.ch/system/files/2026-05/Contributory%20Workshop_2%20Sept%202025%20Raw%20Data.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "1.91 Mo"
+    },
+    {
+      "title": "Workshop 2",
+      "url": "https://openurbanism.ch/system/files/2026-05/Contributory%20Workshop_18%20April%202026%20Raw%20Data%20%20.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "4.62 Mo"
+    }
+  ],
+  "markdown": "# Drawings and comments from Contributory  workshops\n\n**Type :** Ressource\n**Date :** 19 mai 2026\n**Auteur :** Alain Renk\n**Groupe :** Multigination Winterthur Documentation\n\n**Contributory workshops in summary**\n\nThe Contributory workshops last 1.5 hours and are held with groups of around 20 participants. Each session begins with a brief 15-minute introduction to the Multigination approach, neighborhood challenges, and the co-imagination platform.\n\nTeams of 2-3 then annotate and draw on photos of the neighborhood for about 45 minutes.The session concludes with each team presenting their work, followed by a light, friendly meal.\n\nSee the full proceedings of the workshops held on 2 September 2025 and 18 April 2026.\n\n![inside the workshop](hub-media/images/n176-inline-1-2819802949.webp)\n\n## Pièces jointes\n\n- [Workshop 1](https://openurbanism.ch/system/files/2026-05/Contributory%20Workshop_2%20Sept%202025%20Raw%20Data.pdf) (1.91 Mo)\n- [Workshop 2](https://openurbanism.ch/system/files/2026-05/Contributory%20Workshop_18%20April%202026%20Raw%20Data%20%20.pdf) (4.62 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/176*\n"
+}

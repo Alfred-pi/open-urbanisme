@@ -1,0 +1,36 @@
+{
+  "id": "52",
+  "slug": "52-liste-des-references-bibliographiques-sur-les-communs",
+  "kind": "resource",
+  "title": "Liste des références bibliographiques sur les communs",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2022-11-01",
+  "dateDisplay": "1 novembre 2022",
+  "year": "2022",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [
+    "237"
+  ],
+  "themes": [],
+  "tags": [],
+  "heroImage": null,
+  "summary": "N'hésitez pas à compléter la liste. Comment rendre la somme d'informations plus accessible ? Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles…",
+  "attachmentCount": 0,
+  "sourceUrl": "https://openurbanism.ch/fr/node/52",
+  "bodyHtml": "<p>N'hésitez pas à compléter la liste.</p>\n<p>Comment rendre la somme d'informations plus accessible ?  Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles partenariats public/communs pour le territoire de Genève. </p>\n<p><a href=\"https://lite.framacalc.org/0i5ftx17ib-9wgw\" rel=\"noopener noreferrer\" target=\"_blank\">https://lite.framacalc.org/0i5ftx17ib-9wgw</a></p>",
+  "attachments": [],
+  "markdown": "# Liste des références bibliographiques sur les communs\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nN'hésitez pas à compléter la liste.\n\nComment rendre la somme d'informations plus accessible ?  Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles partenariats public/communs pour le territoire de Genève.\n\n[https://lite.framacalc.org/0i5ftx17ib-9wgw](https://lite.framacalc.org/0i5ftx17ib-9wgw)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/52*\n"
+}

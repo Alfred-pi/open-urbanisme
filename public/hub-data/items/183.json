@@ -1,0 +1,30 @@
+{
+  "id": "183",
+  "slug": "183-data-protection-unlimited-cities-beta",
+  "kind": "resource",
+  "title": "DATA PROTECTION - Unlimited cities Beta",
+  "typeId": "206",
+  "typeLabel": {
+    "fr": "Civic-tech libre et open source pour les territoires",
+    "en": "Free Software",
+    "es": "Free Software"
+  },
+  "author": "Alain Renk",
+  "date": "2026-08-20",
+  "dateDisplay": "20 août 2026",
+  "year": "2026",
+  "eventDate": "",
+  "location": "",
+  "group": null,
+  "lang": "en",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": null,
+  "summary": "Privacy policy This page describes the technical processing operated by Open Urbanism Foundation. Each project owner remains responsible for its content, purposes and invited participants. Data processed Contributions: photo or composition, comment, optional…",
+  "attachmentCount": 0,
+  "sourceUrl": "https://openurbanism.ch/fr/node/183",
+  "bodyHtml": "<p><b>Privacy policy</b></p>\n<p><b>This page describes the technical processing operated by Open Urbanism Foundation. Each project owner remains responsible for its content, purposes and invited participants.</b></p>\n<p><b>Data processed</b></p>\n<ul>\n<li>Contributions: photo or composition, comment, optional questionnaire answers, and pseudonym.</li>\n<li>Location: coordinates selected or obtained with your permission. Full precision is stored to position the contribution; the displayed address may be approximate.</li>\n<li>Administration: email address, role, projects and sessions required for passwordless sign-in.</li>\n<li>Security: limited technical logs, request identifier, errors and anti-abuse controls.</li>\n</ul>\n<p><b>Purposes and access</b></p>\n<p>Data is used to prepare, publish and explore contributions in open data, manage projects, secure the service and resolve incidents. Contributions to a public project are publicly visible. Private spaces are limited to authorised people.</p>\n<p><b>Hosting and map services</b></p>\n<p>The application and its active database are hosted in Switzerland. Maps and address search may contact OpenStreetMap, EOX or Nominatim providers; their service then receives the IP address and technical request.</p>\n<p><b>Retention and rights</b></p>\n<p>The declared contribution review deadline is 365 days. This setting does not delete anything automatically: the project owner must document and apply any retention, archive or deletion required for that consultation. You may request access, correction, export, objection or deletion.</p>\n<p><a href=\"mailto:contact@openurbanism.ch\">contact@openurbanism.ch</a></p>\n<p>Last declared human review : 2026-08-20</p>",
+  "attachments": [],
+  "markdown": "# DATA PROTECTION - Unlimited cities Beta\n\n**Type :** Civic-tech libre et open source pour les territoires\n**Date :** 20 août 2026\n**Auteur :** Alain Renk\n\n**Privacy policy**\n\n**This page describes the technical processing operated by Open Urbanism Foundation. Each project owner remains responsible for its content, purposes and invited participants.**\n\n**Data processed**\n\n- Contributions: photo or composition, comment, optional questionnaire answers, and pseudonym.\n- Location: coordinates selected or obtained with your permission. Full precision is stored to position the contribution; the displayed address may be approximate.\n- Administration: email address, role, projects and sessions required for passwordless sign-in.\n- Security: limited technical logs, request identifier, errors and anti-abuse controls.\n\n**Purposes and access**\n\nData is used to prepare, publish and explore contributions in open data, manage projects, secure the service and resolve incidents. Contributions to a public project are publicly visible. Private spaces are limited to authorised people.\n\n**Hosting and map services**\n\nThe application and its active database are hosted in Switzerland. Maps and address search may contact OpenStreetMap, EOX or Nominatim providers; their service then receives the IP address and technical request.\n\n**Retention and rights**\n\nThe declared contribution review deadline is 365 days. This setting does not delete anything automatically: the project owner must document and apply any retention, archive or deletion required for that consultation. You may request access, correction, export, objection or deletion.\n\n[contact@openurbanism.ch](mailto:contact@openurbanism.ch)\n\nLast declared human review : 2026-08-20\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/183*\n"
+}

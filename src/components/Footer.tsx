@@ -9,7 +9,9 @@ export function Footer() {
         <div className="grid md:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
           <div className="md:col-span-2">
-            <img src={import.meta.env.BASE_URL + 'logo.png'} alt="Open Urbanism" className="h-8 mb-4" />
+            <a href="#/" className="inline-block mb-4">
+              <img src={import.meta.env.BASE_URL + 'logo.png'} alt="Open Urbanism" className="h-8" />
+            </a>
             <p className="text-sm text-[var(--color-text-2)] max-w-xs">
               {t.footer.desc}
             </p>
@@ -19,9 +21,26 @@ export function Footer() {
           <div>
             <p className="text-sm font-semibold mb-4">{t.footer.resources}</p>
             <ul className="space-y-2 text-sm text-[var(--color-text-2)]">
-              <li><a href="#" className="hover:text-white transition-colors">{t.footer.documentation}</a></li>
-              <li><a href="#" className="hover:text-white transition-colors">GitHub</a></li>
-              <li><a href="https://openurbanism.ch/fr" target="_blank" rel="noopener" className="hover:text-white transition-colors">Hub</a></li>
+              <li>
+                <a href="#/hub" className="hover:text-white transition-colors">
+                  {t.nav.hub} · {t.hub.resourcesHeading}
+                </a>
+              </li>
+              <li>
+                <a href="#/hub/events" className="hover:text-white transition-colors">
+                  {t.hub.tabEventsLong}
+                </a>
+              </li>
+              <li>
+                <a href="#/hub/groups" className="hover:text-white transition-colors">
+                  {t.hub.tabGroups}
+                </a>
+              </li>
+              <li>
+                <a href="#/hub?type=3" className="hover:text-white transition-colors">
+                  {t.footer.documentation}
+                </a>
+              </li>
             </ul>
           </div>
 

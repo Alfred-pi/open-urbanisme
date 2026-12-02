@@ -1,0 +1,44 @@
+{
+  "id": "51",
+  "slug": "51-compte-rendu-de-latelier",
+  "kind": "resource",
+  "title": "Compte rendu de l’atelier",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2022-11-01",
+  "dateDisplay": "1 novembre 2022",
+  "year": "2022",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [
+    "237"
+  ],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n51-hero-41bed509cc.webp",
+  "summary": "Plan du compte rendu V1 à télécharger en PDF Pour contribuer à la version V2 en modifiant le texte c'est ici 1- Retour sur le premier atelier de l’initiative « Communs, climat et économie contributive » Les perspectives d’action issues de ce premier atelier…",
+  "attachmentCount": 1,
+  "sourceUrl": "https://openurbanism.ch/fr/node/51",
+  "bodyHtml": "<blockquote>\n<p>Plan du compte rendu V1 à télécharger en PDF</p>\n</blockquote>\n<p><sub>Pour contribuer à la version V2 en modifiant le texte c'est <a href=\"https://annuel2.framapad.org/p/izz8m0f9gy-9xd3?lang=fr\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Pour éditer le compte rendu\"> ici </a></sub></p>\n<p><strong>1- Retour sur le premier atelier de l’initiative « Communs, climat et économie contributive » </strong></p>\n<ul>\n<li>Les perspectives d’action issues de ce premier atelier</li>\n</ul>\n<p><strong>2- Liens entre domaines public et communs, approche théorique et études de cas </strong></p>\n<ul>\n<li>Présentation des interactions entre Etats et communs (par François Xavier-Viallon)</li>\n<li>L’Espace 3DD, un commun produit par le Département du territoire co-produit un commun (par Frédéric Josselin)</li>\n<li>Le Programme ECO Jeunes, un commun co-produit  par l’Hospice Général commun (par Sabrina Cervoni)  </li>\n</ul>\n<p><strong>3-Passer à l’action et exemplifier les partenariats publics - communs ; </strong></p>\n<ul>\n<li>Tentatives de co-production et d’identification de communs utiles pour Genève </li>\n<li>Restitution des groupes de travail </li>\n</ul>\n<p><strong>4- Discussion finale </strong></p>\n<ul>\n<li>Cadre de financement</li>\n<li>Maintenir les dynamiques</li>\n</ul>\n<p> Lien du compte rendu éditable pour amélioration et précisions par les participants. (Donnera lieu à une mise à jour du compte rendu)</p>",
+  "attachments": [
+    {
+      "title": "Compte rendu publié V1 At.pdf",
+      "url": "https://openurbanism.ch/system/files/2022-11/Compte%20rendu%20publi%C3%A9%20V1%20At.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "515.69 Ko"
+    }
+  ],
+  "markdown": "# Compte rendu de l’atelier\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\n> Plan du compte rendu V1 à télécharger en PDF\n\nPour contribuer à la version V2 en modifiant le texte c'est [ici](https://annuel2.framapad.org/p/izz8m0f9gy-9xd3?lang=fr)\n\n**1- Retour sur le premier atelier de l’initiative « Communs, climat et économie contributive »**\n\n- Les perspectives d’action issues de ce premier atelier\n\n**2- Liens entre domaines public et communs, approche théorique et études de cas**\n\n- Présentation des interactions entre Etats et communs (par François Xavier-Viallon)\n- L’Espace 3DD, un commun produit par le Département du territoire co-produit un commun (par Frédéric Josselin)\n- Le Programme ECO Jeunes, un commun co-produit  par l’Hospice Général commun (par Sabrina Cervoni)\n\n**3-Passer à l’action et exemplifier les partenariats publics - communs ;**\n\n- Tentatives de co-production et d’identification de communs utiles pour Genève\n- Restitution des groupes de travail\n\n**4- Discussion finale**\n\n- Cadre de financement\n- Maintenir les dynamiques\n\nLien du compte rendu éditable pour amélioration et précisions par les participants. (Donnera lieu à une mise à jour du compte rendu)\n\n## Pièces jointes\n\n- [Compte rendu publié V1 At.pdf](https://openurbanism.ch/system/files/2022-11/Compte%20rendu%20publi%C3%A9%20V1%20At.pdf) (515.69 Ko)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/51*\n"
+}

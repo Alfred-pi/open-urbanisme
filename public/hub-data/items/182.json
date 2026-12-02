@@ -1,0 +1,70 @@
+{
+  "id": "182",
+  "slug": "182-in-situ-digital-mediation-june-july-2026",
+  "kind": "resource",
+  "title": "In-situ digital mediation June/July 2026",
+  "typeId": "287",
+  "typeLabel": {
+    "fr": "Ressource",
+    "en": "Ressource",
+    "es": "Ressource"
+  },
+  "author": "Alain Renk",
+  "date": "2026-07-23",
+  "dateDisplay": "23 juillet 2026",
+  "year": "2026",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "17",
+    "name": "Multigination Winterthur Documentation",
+    "slug": "17-multigination-winterthur-documentation"
+  },
+  "lang": "en",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n182-hero-e1d3ea3b01.webp",
+  "summary": "The list of data will be updated gradually Raw data The PDF containing all the collages, along with comments and tags. (attached) The CSV file containing all the data, with links to the collages (attached) The CSV file containing the questionnaire responses…",
+  "attachmentCount": 5,
+  "sourceUrl": "https://openurbanism.ch/fr/node/182",
+  "bodyHtml": "<p>The list of data will be updated gradually </p>\n<p><strong>Raw data</strong></p>\n<ul>\n<li>The PDF containing all the collages, along with comments and tags. (attached)</li>\n<li>The CSV file containing all the data, with links to the collages  (attached)</li>\n<li>The CSV file containing the questionnaire responses  (attached)</li>\n</ul>\n<p><strong>21 7 2016 Workshop, an immediate reaction to the annotated collages</strong></p>\n<ul>\n<li>Document in process, derived from the verbatim of Zoe, Vicente, Valentino and Alain. <strong>Need to be verified by the authors. </strong></li>\n<li>Rough<strong> transcription of the videos, </strong>Zoe, Vicente, Valentino and Alain</li>\n</ul>\n<p><strong>Data on the digital platform </strong></p>\n<p>Click the link belowto access the data collected in real time on the digital platform;  this data was and remains accessible to contributors and anyone with the link below;</p>\n<ul>\n<li><a href=\"https://multigination_wintherthur_may_11.unlimitedcities.ch/gallery\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Les contributions des participants\">https://multigination_wintherthur_may_11.unlimitedcities.ch/gallery</a></li>\n</ul>",
+  "attachments": [
+    {
+      "title": "Sauvegarde galerie Winterthur le 12 7 2026 original.pdf",
+      "url": "https://openurbanism.ch/system/files/2026-07/Sauvegarde%20galerie%20Winterthur%20le%2012%207%202026%20original.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "45 Mo"
+    },
+    {
+      "title": "CSV annotated collages tags",
+      "url": "https://openurbanism.ch/system/files/2026-07/CSV_UC_Winterthur.csv",
+      "ext": "csv",
+      "kind": "sheet",
+      "size": "143.06 Ko"
+    },
+    {
+      "title": "CSV questionnaire",
+      "url": "https://openurbanism.ch/system/files/2026-07/Questionnaire-results-UC_Winterthur.csv",
+      "ext": "csv",
+      "kind": "sheet",
+      "size": "65.49 Ko"
+    },
+    {
+      "title": "21-7 Workshop   discus.-transcrip. Alain-Zoe",
+      "url": "https://openurbanism.ch/system/files/2026-08/21%207%20Workshop%20Alain%2BZo%C3%A9.docx",
+      "ext": "docx",
+      "kind": "doc",
+      "size": "9.99 Mo"
+    },
+    {
+      "title": "Verbatim 21th July Workshop",
+      "url": "https://openurbanism.ch/system/files/2026-08/Verbatim%2021th%20July%20workshop_0.docx",
+      "ext": "docx",
+      "kind": "doc",
+      "size": "17.78 Ko"
+    }
+  ],
+  "markdown": "# In-situ digital mediation June/July 2026\n\n**Type :** Ressource\n**Date :** 23 juillet 2026\n**Auteur :** Alain Renk\n**Groupe :** Multigination Winterthur Documentation\n\nThe list of data will be updated gradually\n\n**Raw data**\n\n- The PDF containing all the collages, along with comments and tags. (attached)\n- The CSV file containing all the data, with links to the collages  (attached)\n- The CSV file containing the questionnaire responses  (attached)\n\n**21 7 2016 Workshop, an immediate reaction to the annotated collages**\n\n- Document in process, derived from the verbatim of Zoe, Vicente, Valentino and Alain. **Need to be verified by the authors.**\n- Rough**transcription of the videos,**Zoe, Vicente, Valentino and Alain\n\n**Data on the digital platform**\n\nClick the link belowto access the data collected in real time on the digital platform;  this data was and remains accessible to contributors and anyone with the link below;\n\n- [https://multigination_wintherthur_may_11.unlimitedcities.ch/gallery](https://multigination_wintherthur_may_11.unlimitedcities.ch/gallery)\n\n## Pièces jointes\n\n- [Sauvegarde galerie Winterthur le 12 7 2026 original.pdf](https://openurbanism.ch/system/files/2026-07/Sauvegarde%20galerie%20Winterthur%20le%2012%207%202026%20original.pdf) (45 Mo)\n- [CSV annotated collages tags](https://openurbanism.ch/system/files/2026-07/CSV_UC_Winterthur.csv) (143.06 Ko)\n- [CSV questionnaire](https://openurbanism.ch/system/files/2026-07/Questionnaire-results-UC_Winterthur.csv) (65.49 Ko)\n- [21-7 Workshop   discus.-transcrip. Alain-Zoe](https://openurbanism.ch/system/files/2026-08/21%207%20Workshop%20Alain%2BZo%C3%A9.docx) (9.99 Mo)\n- [Verbatim 21th July Workshop](https://openurbanism.ch/system/files/2026-08/Verbatim%2021th%20July%20workshop_0.docx) (17.78 Ko)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/182*\n"
+}

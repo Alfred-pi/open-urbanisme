@@ -1,0 +1,70 @@
+{
+  "id": "65",
+  "slug": "65-posters-et-documents-crees-par-les-groupes",
+  "kind": "resource",
+  "title": "Posters et documents créés par les groupes",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Sonia Bouhali",
+  "date": "2022-11-08",
+  "dateDisplay": "8 novembre 2022",
+  "year": "2022",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": null,
+  "summary": "Cette ressource constitue un rassemblement des documents et posters créés lors du travail de groupe durant l'atelier du 02 septembre.",
+  "attachmentCount": 5,
+  "sourceUrl": "https://openurbanism.ch/fr/node/65",
+  "bodyHtml": "<p>Cette ressource constitue un rassemblement des documents et posters créés lors du travail de groupe durant l'atelier du 02 septembre. </p>",
+  "attachments": [
+    {
+      "title": "2. posters : documents créés par les groupes 0.pdf",
+      "url": "https://openurbanism.ch/system/files/2022-11/2.%20posters%20%3A%20documents%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "1.42 Mo"
+    },
+    {
+      "title": "3. posters : documents créés par les groupes 0.pdf",
+      "url": "https://openurbanism.ch/system/files/2022-11/3.%20posters%20%3A%20documents%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "1.33 Mo"
+    },
+    {
+      "title": "4. posters : documents créés par les groupes 0.pdf",
+      "url": "https://openurbanism.ch/system/files/2022-11/4.%20posters%20%3A%20documents%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "13.54 Mo"
+    },
+    {
+      "title": "5. posters : documents créés par les groupes 0.pdf",
+      "url": "https://openurbanism.ch/system/files/2022-11/5.%20posters%20%3A%20documents%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "12.89 Mo"
+    },
+    {
+      "title": "documents et posters créés par les groupes 0.pdf",
+      "url": "https://openurbanism.ch/system/files/2022-11/documents%20et%20posters%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "1.43 Mo"
+    }
+  ],
+  "markdown": "# Posters et documents créés par les groupes\n\n**Type :** Documentation projets - Références\n**Date :** 8 novembre 2022\n**Auteur :** Sonia Bouhali\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nCette ressource constitue un rassemblement des documents et posters créés lors du travail de groupe durant l'atelier du 02 septembre.\n\n## Pièces jointes\n\n- [2. posters : documents créés par les groupes 0.pdf](https://openurbanism.ch/system/files/2022-11/2.%20posters%20%3A%20documents%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf) (1.42 Mo)\n- [3. posters : documents créés par les groupes 0.pdf](https://openurbanism.ch/system/files/2022-11/3.%20posters%20%3A%20documents%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf) (1.33 Mo)\n- [4. posters : documents créés par les groupes 0.pdf](https://openurbanism.ch/system/files/2022-11/4.%20posters%20%3A%20documents%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf) (13.54 Mo)\n- [5. posters : documents créés par les groupes 0.pdf](https://openurbanism.ch/system/files/2022-11/5.%20posters%20%3A%20documents%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf) (12.89 Mo)\n- [documents et posters créés par les groupes 0.pdf](https://openurbanism.ch/system/files/2022-11/documents%20et%20posters%20cre%CC%81e%CC%81s%20par%20les%20groupes_0.pdf) (1.43 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/65*\n"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "67",
+  "slug": "67-data-visualisation-des-evaluations-de-l-atelier",
+  "kind": "resource",
+  "title": "Data visualisation des évaluations de l'atelier",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Sonia Bouhali",
+  "date": "2022-11-08",
+  "dateDisplay": "8 novembre 2022",
+  "year": "2022",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": null,
+  "summary": "Cette ressources démontre la visualisation graphique des données récoltées via l'évaluation de l'atelier par les participant.e.s",
+  "attachmentCount": 1,
+  "sourceUrl": "https://openurbanism.ch/fr/node/67",
+  "bodyHtml": "<p>Cette ressources démontre la visualisation graphique des données récoltées via l'évaluation de l'atelier par les participant.e.s</p>",
+  "attachments": [
+    {
+      "title": "Data visualisation Evaluation du retour des participant.e.s .docx",
+      "url": "https://openurbanism.ch/system/files/2022-11/Data%20visualisation_Evaluation%20du%20retour%20des%20participant.e.s%20.docx",
+      "ext": "docx",
+      "kind": "doc",
+      "size": "3.09 Mo"
+    }
+  ],
+  "markdown": "# Data visualisation des évaluations de l'atelier\n\n**Type :** Documentation projets - Références\n**Date :** 8 novembre 2022\n**Auteur :** Sonia Bouhali\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nCette ressources démontre la visualisation graphique des données récoltées via l'évaluation de l'atelier par les participant.e.s\n\n## Pièces jointes\n\n- [Data visualisation Evaluation du retour des participant.e.s .docx](https://openurbanism.ch/system/files/2022-11/Data%20visualisation_Evaluation%20du%20retour%20des%20participant.e.s%20.docx) (3.09 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/67*\n"
+}

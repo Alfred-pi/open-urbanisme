@@ -1,0 +1,42 @@
+{
+  "id": "103",
+  "slug": "103-conference-rigot-vers-des-partenariat-public-communs-alain-renk",
+  "kind": "resource",
+  "title": "Conférence Rigot,  Vers des partenariat Public/communs Alain Renk",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2023-03-29",
+  "dateDisplay": "29 mars 2023",
+  "year": "2023",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "7",
+    "name": "Vers un ou des communs au Parc  Rigot ?",
+    "slug": "7-vers-un-ou-des-communs-au-parc-rigot"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n103-hero-4d9f179dd2.webp",
+  "summary": "Conférence présentée dans le cadre du projet Rigot Genève Internationale (Version mise à jour) 29 mars 2023",
+  "attachmentCount": 1,
+  "sourceUrl": "https://openurbanism.ch/fr/node/103",
+  "bodyHtml": "<p>Conférence présentée dans le cadre du projet Rigot Genève Internationale</p>\n<p>(Version mise à jour)</p>\n<p>29 mars 2023</p>\n<p><img alt=\"irl\" loading=\"lazy\" src=\"hub-media/images/n103-inline-1-190f8708e5.webp\"/></p>",
+  "attachments": [
+    {
+      "title": "Open Urb Rigot pst .pdf",
+      "url": "https://openurbanism.ch/system/files/2023-03/Open_Urb_Rigot%20pst%20.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "18.07 Mo"
+    }
+  ],
+  "markdown": "# Conférence Rigot,  Vers des partenariat Public/communs Alain Renk\n\n**Type :** Documentation projets - Références\n**Date :** 29 mars 2023\n**Auteur :** Alain Renk\n**Groupe :** Vers un ou des communs au Parc  Rigot ?\n\nConférence présentée dans le cadre du projet Rigot Genève Internationale\n\n(Version mise à jour)\n\n29 mars 2023\n\n![irl](hub-media/images/n103-inline-1-190f8708e5.webp)\n\n## Pièces jointes\n\n- [Open Urb Rigot pst .pdf](https://openurbanism.ch/system/files/2023-03/Open_Urb_Rigot%20pst%20.pdf) (18.07 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/103*\n"
+}
