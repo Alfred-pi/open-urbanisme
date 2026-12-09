@@ -1,0 +1,53 @@
+{
+  "id": "42",
+  "slug": "42-dispositif-co-production-de-communs-v3-et-agenda-atelier-2-9-202",
+  "kind": "resource",
+  "title": "Dispositif co-production de communs V3 et agenda atelier 2/9/2022 V4",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2022-07-14",
+  "dateDisplay": "14 juillet 2022",
+  "year": "2022",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [
+    "230"
+  ],
+  "themes": [
+    "236"
+  ],
+  "tags": [],
+  "heroImage": null,
+  "summary": "Présentation synoptique de la feuille de route et de l'agenda de l'atelier du 2 septembre 2022 Dispositif ouvert et dépendant des résultats de l'atelier du 2 septembre. Trame descriptive ; Evènement Objectif Participants Résultats Suite et défis",
+  "attachmentCount": 2,
+  "sourceUrl": "https://openurbanism.ch/fr/node/42",
+  "bodyHtml": "<p>Présentation synoptique de la feuille de route et de l'agenda de l'atelier du 2 septembre 2022</p>\n<blockquote>\n<p>Dispositif ouvert et dépendant des résultats de l'atelier du 2 septembre. </p>\n</blockquote>\n<p>Trame descriptive ;</p>\n<ul>\n<li>Evènement</li>\n<li>Objectif</li>\n<li>Participants</li>\n<li>Résultats </li>\n<li>Suite et défis</li>\n</ul>",
+  "attachments": [
+    {
+      "title": "Dispositif de co-production de communs V3.pdf",
+      "url": "https://openurbanism.ch/system/files/2022-07/Dispositif%20de%20co-production%20de%20communs%20V3.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "106.63 Ko"
+    },
+    {
+      "title": "Agenda Atelier 2:9:2022 V4 Communs GE2050 OpenUrb.pdf",
+      "url": "https://openurbanism.ch/system/files/2022-08/Agenda%20Atelier%202%3A9%3A2022%20V4%20Communs%20GE2050%20OpenUrb.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "158.38 Ko"
+    }
+  ],
+  "markdown": "# Dispositif co-production de communs V3 et agenda atelier 2/9/2022 V4\n\n**Type :** Documentation projets - Références\n**Date :** 14 juillet 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nPrésentation synoptique de la feuille de route et de l'agenda de l'atelier du 2 septembre 2022\n\n> Dispositif ouvert et dépendant des résultats de l'atelier du 2 septembre.\n\nTrame descriptive ;\n\n- Evènement\n- Objectif\n- Participants\n- Résultats\n- Suite et défis\n\n## Pièces jointes\n\n- [Dispositif de co-production de communs V3.pdf](https://openurbanism.ch/system/files/2022-07/Dispositif%20de%20co-production%20de%20communs%20V3.pdf) (106.63 Ko)\n- [Agenda Atelier 2:9:2022 V4 Communs GE2050 OpenUrb.pdf](https://openurbanism.ch/system/files/2022-08/Agenda%20Atelier%202%3A9%3A2022%20V4%20Communs%20GE2050%20OpenUrb.pdf) (158.38 Ko)\n\n## Domaines\n\nRecherche\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/42*\n"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "66",
+  "slug": "66-liste-des-communs-evoques-atelier-02-septembre",
+  "kind": "resource",
+  "title": "Liste des communs évoqués - atelier 02 septembre",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Sonia Bouhali",
+  "date": "2022-11-08",
+  "dateDisplay": "8 novembre 2022",
+  "year": "2022",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": null,
+  "summary": "Cette ressource recense les communs évoqués lors de l'atelier du 02 septembre.",
+  "attachmentCount": 1,
+  "sourceUrl": "https://openurbanism.ch/fr/node/66",
+  "bodyHtml": "<p>Cette ressource recense les communs évoqués lors de l'atelier du 02 septembre. </p>",
+  "attachments": [
+    {
+      "title": "Liste des communs évoqués atelier 02 septembre.docx",
+      "url": "https://openurbanism.ch/system/files/2022-11/Liste%20des%20communs%20e%CC%81voque%CC%81s_atelier%2002%20septembre.docx",
+      "ext": "docx",
+      "kind": "doc",
+      "size": "11.64 Ko"
+    }
+  ],
+  "markdown": "# Liste des communs évoqués - atelier 02 septembre\n\n**Type :** Documentation projets - Références\n**Date :** 8 novembre 2022\n**Auteur :** Sonia Bouhali\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nCette ressource recense les communs évoqués lors de l'atelier du 02 septembre.\n\n## Pièces jointes\n\n- [Liste des communs évoqués atelier 02 septembre.docx](https://openurbanism.ch/system/files/2022-11/Liste%20des%20communs%20e%CC%81voque%CC%81s_atelier%2002%20septembre.docx) (11.64 Ko)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/66*\n"
+}

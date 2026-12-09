@@ -1,0 +1,46 @@
+{
+  "id": "89",
+  "slug": "89-une-lecture-tres-utile-pour-comprendre-les-communs",
+  "kind": "resource",
+  "title": "Une lecture très utile pour comprendre les communs",
+  "typeId": "1",
+  "typeLabel": {
+    "fr": "Article théorique - publication",
+    "en": "Article théorique - publication",
+    "es": "Article théorique - publication"
+  },
+  "author": "Estelle Sanchez-Pointet",
+  "date": "2023-02-23",
+  "dateDisplay": "23 février 2023",
+  "year": "2023",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "7",
+    "name": "Vers un ou des communs au Parc  Rigot ?",
+    "slug": "7-vers-un-ou-des-communs-au-parc-rigot"
+  },
+  "lang": "fr",
+  "domains": [
+    "237"
+  ],
+  "themes": [
+    "236"
+  ],
+  "tags": [],
+  "heroImage": "hub-media/images/n89-hero-011026bf07.webp",
+  "summary": "Note \"Communs, climat et économie contributive\", Prof. Benjamin Coriat, 6 mai 2022 A toute personne intéressée par la question des communs, je vous recommande vivement la lecture de cette note élaborée par Benjamin Coriat, professeur d'économie à l'Université…",
+  "attachmentCount": 1,
+  "sourceUrl": "https://openurbanism.ch/fr/node/89",
+  "bodyHtml": "<h4><strong>Note \"Communs, climat et économie contributive\", Prof. Benjamin Coriat, 6 mai 2022</strong></h4>\n<p>A toute personne intéressée par la question des communs, je vous recommande vivement la lecture de cette note élaborée par Benjamin Coriat, professeur d'économie à l'Université Paris 13. Je la trouve exceptionnelle ! Elle est relativement longue, mais très complète : elle explique très bien ce que signifie un commun d'un point de vue théorique, avec notamment des indications très claires sur ce que l'Etat devrait faire (qui a un rôle fondamental pour faciliter leur déploiement ! Voir pp. 15 à 22) ; et, d'un point de vue pratique, elle fournit de nombreux exemples concrets de communs qui existent (Ideavox, espace 3DD, coopératives, etc.). C'est une note très instructive, mais aussi très motivante pour aller de l'avant avec les communs. </p>\n<p>Estelle</p>",
+  "attachments": [
+    {
+      "title": "220706 Note Communs-climat-économie contributive.pdf",
+      "url": "https://openurbanism.ch/system/files/2023-02/220706%20Note%20Communs-climat-%C3%A9conomie%20contributive.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "3.65 Mo"
+    }
+  ],
+  "markdown": "# Une lecture très utile pour comprendre les communs\n\n**Type :** Article théorique - publication\n**Date :** 23 février 2023\n**Auteur :** Estelle Sanchez-Pointet\n**Groupe :** Vers un ou des communs au Parc  Rigot ?\n\n#### **Note \"Communs, climat et économie contributive\", Prof. Benjamin Coriat, 6 mai 2022**\n\nA toute personne intéressée par la question des communs, je vous recommande vivement la lecture de cette note élaborée par Benjamin Coriat, professeur d'économie à l'Université Paris 13. Je la trouve exceptionnelle ! Elle est relativement longue, mais très complète : elle explique très bien ce que signifie un commun d'un point de vue théorique, avec notamment des indications très claires sur ce que l'Etat devrait faire (qui a un rôle fondamental pour faciliter leur déploiement ! Voir pp. 15 à 22) ; et, d'un point de vue pratique, elle fournit de nombreux exemples concrets de communs qui existent (Ideavox, espace 3DD, coopératives, etc.). C'est une note très instructive, mais aussi très motivante pour aller de l'avant avec les communs.\n\nEstelle\n\n## Pièces jointes\n\n- [220706 Note Communs-climat-économie contributive.pdf](https://openurbanism.ch/system/files/2023-02/220706%20Note%20Communs-climat-%C3%A9conomie%20contributive.pdf) (3.65 Mo)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/89*\n"
+}

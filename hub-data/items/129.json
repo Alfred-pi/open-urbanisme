@@ -1,0 +1,34 @@
+{
+  "id": "129",
+  "slug": "129-photos-sons-et-videos",
+  "kind": "resource",
+  "title": "Photos, sons et vidéos",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2024-03-27",
+  "dateDisplay": "27 mars 2024",
+  "year": "2024",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "10",
+    "name": "Groupe Open Lab Days Geneva",
+    "slug": "10-groupe-open-lab-days-geneva"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n129-hero-3da7c5ec65.webp",
+  "summary": "Base de données médias Sert à constituer le patrimoine Informationnel Commun.",
+  "attachmentCount": 0,
+  "sourceUrl": "https://openurbanism.ch/fr/node/129",
+  "bodyHtml": "<blockquote>\n<p>Base de données médias</p>\n</blockquote>\n<p>Sert à constituer le patrimoine Informationnel Commun.</p>",
+  "attachments": [],
+  "markdown": "# Photos, sons et vidéos\n\n**Type :** Documentation projets - Références\n**Date :** 27 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\n> Base de données médias\n\nSert à constituer le patrimoine Informationnel Commun.\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/129*\n"
+}

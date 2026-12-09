@@ -1,0 +1,34 @@
+{
+  "id": "132",
+  "slug": "132-particularite-des-open-lab-days-geneva-et-video",
+  "kind": "resource",
+  "title": "Particularité des Open Lab Days Geneva et Vidéo",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2024-04-02",
+  "dateDisplay": "2 avril 2024",
+  "year": "2024",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "10",
+    "name": "Groupe Open Lab Days Geneva",
+    "slug": "10-groupe-open-lab-days-geneva"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n132-hero-f21fc7ce40.webp",
+  "summary": "La production intellectuelle des Open Days Labs et les méthodes utilisées seront placées sour le régime des licences Creative Commons et principes du Copyleft. Les équipes d'innovation seront encouragées à protéger la propriété intellectuelle de leurs idées…",
+  "attachmentCount": 0,
+  "sourceUrl": "https://openurbanism.ch/fr/node/132",
+  "bodyHtml": "<p><strong>La production intellectuelle des Open Days Labs et les méthodes utilisées seront placées sour le régime des licences Creative Commons et principes du Copyleft. </strong></p>\n<p>Les équipes d'innovation seront encouragées à protéger <strong>la propriété intellectuelle de leurs idées et de leurs futurs projets</strong> sous forme de noms et de marques pour préserver les principes des licences Creative Commons et principes du Copyleft. </p>\n<blockquote>\n<p>Cela peut sembler contre-intuitif, mais c'est logique ;  les licences CC BY-SA et logiciels libres ont besoin d'auteurs identifiés qui choisissent un régime de droit adapté pour donner un caractère libre et ouverts à leurs créations.</p>\n</blockquote>\n<p>A partir de là, de nouveaux modèles d'affaires basés sur les communs peuvent se développer, et donner naissance à une économie de la contribution basée sur la coopération, où les plans et les méthodes sont libres, où le temps passé en service et en accompagnement est facturé.  </p>\n<p>Pour autant, il serait aventureux de partager ses idées quand elles ne sont pas encore suffisamment avancées pour créer du désir de contribution. <strong>L'ingénierie de la contribution inventée par le logiciel libre répond à des règles sociales, juridiques et techniques pour fonctionner, comme toutes les ingénieries...</strong></p>\n<iframe allowfullscreen=\"\" loading=\"lazy\" src=\"https://player.vimeo.com/video/929490415?app_id=122963\" title=\"Open Lab Days Geneva\"></iframe>",
+  "attachments": [],
+  "markdown": "# Particularité des Open Lab Days Geneva et Vidéo\n\n**Type :** Documentation projets - Références\n**Date :** 2 avril 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\n**La production intellectuelle des Open Days Labs et les méthodes utilisées seront placées sour le régime des licences Creative Commons et principes du Copyleft.**\n\nLes équipes d'innovation seront encouragées à protéger **la propriété intellectuelle de leurs idées et de leurs futurs projets** sous forme de noms et de marques pour préserver les principes des licences Creative Commons et principes du Copyleft.\n\n> Cela peut sembler contre-intuitif, mais c'est logique ;  les licences CC BY-SA et logiciels libres ont besoin d'auteurs identifiés qui choisissent un régime de droit adapté pour donner un caractère libre et ouverts à leurs créations.\n\nA partir de là, de nouveaux modèles d'affaires basés sur les communs peuvent se développer, et donner naissance à une économie de la contribution basée sur la coopération, où les plans et les méthodes sont libres, où le temps passé en service et en accompagnement est facturé.\n\nPour autant, il serait aventureux de partager ses idées quand elles ne sont pas encore suffisamment avancées pour créer du désir de contribution. **L'ingénierie de la contribution inventée par le logiciel libre répond à des règles sociales, juridiques et techniques pour fonctionner, comme toutes les ingénieries...**\n\n[Open Lab Days Geneva](https://player.vimeo.com/video/929490415?app_id=122963)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/132*\n"
+}

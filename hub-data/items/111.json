@@ -1,0 +1,46 @@
+{
+  "id": "111",
+  "slug": "111-diaporama-de-vulgarisation-sur-les-communs",
+  "kind": "resource",
+  "title": "Diaporama de vulgarisation sur les  #communs",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Hugues Aubin",
+  "date": "2023-04-06",
+  "dateDisplay": "6 avril 2023",
+  "year": "2023",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "7",
+    "name": "Vers un ou des communs au Parc  Rigot ?",
+    "slug": "7-vers-un-ou-des-communs-au-parc-rigot"
+  },
+  "lang": "fr",
+  "domains": [
+    "237"
+  ],
+  "themes": [
+    "234"
+  ],
+  "tags": [],
+  "heroImage": "hub-media/images/n111-hero-3a1c3cd424.webp",
+  "summary": "Version 1.1 du Diaporama présenté lors de la conférence sur les #communs du 29 mars 2023 à Genève, par Hugues Aubin du Climate Change Lab.",
+  "attachmentCount": 1,
+  "sourceUrl": "https://openurbanism.ch/fr/node/111",
+  "bodyHtml": "<p>Version 1.1 du Diaporama présenté lors de la conférence sur les #communs du 29 mars 2023 à Genève, par Hugues Aubin du <a href=\"https://climatechangelab.org\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Climate Change lab\">Climate Change Lab. </a></p>",
+  "attachments": [
+    {
+      "title": "Diaporama #communs v1.1",
+      "url": "https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "1.32 Mo"
+    }
+  ],
+  "markdown": "# Diaporama de vulgarisation sur les  #communs\n\n**Type :** Documentation projets - Références\n**Date :** 6 avril 2023\n**Auteur :** Hugues Aubin\n**Groupe :** Vers un ou des communs au Parc  Rigot ?\n\nVersion 1.1 du Diaporama présenté lors de la conférence sur les #communs du 29 mars 2023 à Genève, par Hugues Aubin du [Climate Change Lab.](https://climatechangelab.org)\n\n## Pièces jointes\n\n- [Diaporama #communs v1.1](https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf) (1.32 Mo)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nEspace public\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/111*\n"
+}

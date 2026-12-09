@@ -1,0 +1,63 @@
+{
+  "id": "127",
+  "slug": "127-comment-deposer-le-dossier-guide-et-formulaire-d-application-inn",
+  "kind": "resource",
+  "title": "Comment déposer le dossier ? Guide et Formulaire d'application Innosuisse",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2024-03-26",
+  "dateDisplay": "26 mars 2024",
+  "year": "2024",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "10",
+    "name": "Groupe Open Lab Days Geneva",
+    "slug": "10-groupe-open-lab-days-geneva"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n127-hero-40ac3d81d0.webp",
+  "summary": "Chères équipes d'innovation, voici les documents concernant l’application au programme Innovation Booster Living Labs for Decarbonisation. Nous sommes à vos coté pour vous accompagner pour déposer vos dossiers. Pour faciliter la lecture du comité d'innovation…",
+  "attachmentCount": 4,
+  "sourceUrl": "https://openurbanism.ch/fr/node/127",
+  "bodyHtml": "<p>Chères équipes d'innovation,</p>\n<p>voici les documents concernant l’application au programme Innovation Booster Living Labs for Decarbonisation. Nous sommes à vos coté pour vous accompagner pour déposer vos dossiers.</p>\n<p>Pour faciliter la lecture du comité d'innovation il est préférable de rédiger le dossier en anglais. La vidéo peut être en français avec des sous-titres anglais. Ou en anglais directement. </p>\n<p>Alain, Laura, Lionel  </p>",
+  "attachments": [
+    {
+      "title": "Chiffres",
+      "url": "https://openurbanism.ch/system/files/2024-03/Request%20for%20Ideas%20Funding.xlsx",
+      "ext": "xlsx",
+      "kind": "sheet",
+      "size": "668.69 Ko"
+    },
+    {
+      "title": "Lettre d'intention du partenaire",
+      "url": "https://openurbanism.ch/system/files/2024-03/LETTER%20OF%20INTENT.docx",
+      "ext": "docx",
+      "kind": "doc",
+      "size": "22.3 Ko"
+    },
+    {
+      "title": "Application Kit",
+      "url": "https://openurbanism.ch/system/files/2024-03/Application_Kit_IBLL4D.pptx",
+      "ext": "pptx",
+      "kind": "slides",
+      "size": "1.87 Mo"
+    },
+    {
+      "title": "Application Guide",
+      "url": "https://openurbanism.ch/system/files/2024-03/Application_Guide_IBLL4D.pptx",
+      "ext": "pptx",
+      "kind": "slides",
+      "size": "5.48 Mo"
+    }
+  ],
+  "markdown": "# Comment déposer le dossier ? Guide et Formulaire d'application Innosuisse\n\n**Type :** Documentation projets - Références\n**Date :** 26 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\nChères équipes d'innovation,\n\nvoici les documents concernant l’application au programme Innovation Booster Living Labs for Decarbonisation. Nous sommes à vos coté pour vous accompagner pour déposer vos dossiers.\n\nPour faciliter la lecture du comité d'innovation il est préférable de rédiger le dossier en anglais. La vidéo peut être en français avec des sous-titres anglais. Ou en anglais directement.\n\nAlain, Laura, Lionel\n\n## Pièces jointes\n\n- [Chiffres](https://openurbanism.ch/system/files/2024-03/Request%20for%20Ideas%20Funding.xlsx) (668.69 Ko)\n- [Lettre d'intention du partenaire](https://openurbanism.ch/system/files/2024-03/LETTER%20OF%20INTENT.docx) (22.3 Ko)\n- [Application Kit](https://openurbanism.ch/system/files/2024-03/Application_Kit_IBLL4D.pptx) (1.87 Mo)\n- [Application Guide](https://openurbanism.ch/system/files/2024-03/Application_Guide_IBLL4D.pptx) (5.48 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/127*\n"
+}

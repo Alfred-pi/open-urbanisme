@@ -1,0 +1,42 @@
+{
+  "id": "178",
+  "slug": "178-multigination-context-from-research-to-viewpoints",
+  "kind": "resource",
+  "title": "Multigination Context > From Research to Viewpoints",
+  "typeId": "287",
+  "typeLabel": {
+    "fr": "Ressource",
+    "en": "Ressource",
+    "es": "Ressource"
+  },
+  "author": "Alain Renk",
+  "date": "2026-05-19",
+  "dateDisplay": "19 mai 2026",
+  "year": "2026",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "17",
+    "name": "Multigination Winterthur Documentation",
+    "slug": "17-multigination-winterthur-documentation"
+  },
+  "lang": "en",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n178-inline-1-0bf2dfce2b.webp",
+  "summary": "The attached document brings together the various materials shared with participants in the contributory workshops. A summary of the DUT research programme launched by the European Commission, of which the Multigination project is one of the successful…",
+  "attachmentCount": 1,
+  "sourceUrl": "https://openurbanism.ch/fr/node/178",
+  "bodyHtml": "<p><strong>The attached document brings together the various materials shared with participants in the contributory workshops. </strong></p>\n<ul>\n<li>A summary of the DUT research programme launched by the European Commission, of which the Multigination project is one of the successful applicants. See  <a href=\"https://dutpartnership.eu/projects/multigination\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Multinational on the official research programme website\">https://dutpartnership.eu/projects/multigination</a></li>\n<li>A summary of the sustainable urban regeneration project led by the City of Winterthur </li>\n<li>Some information about the Open Urbanism Foundation who coordinates Multigination research</li>\n<li>Various aerial images at different scales showing the locations of the viewpoints in the city of Winterthur and the Grüze district</li>\n<li>The six viewpoints that formed the basis for the drawings and comments made by participants in the contributory workshops</li>\n</ul>\n<p><strong>DUT: Driving Urban Transition </strong></p>\n<p><img alt=\"DUT Program\" loading=\"lazy\" src=\"hub-media/images/n178-inline-1-0bf2dfce2b.webp\"/></p>",
+  "attachments": [
+    {
+      "title": "Context: From Research to Viewpoint",
+      "url": "https://openurbanism.ch/system/files/2026-05/Multigination%20Winterthur%20Context.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "6.94 Mo"
+    }
+  ],
+  "markdown": "# Multigination Context > From Research to Viewpoints\n\n**Type :** Ressource\n**Date :** 19 mai 2026\n**Auteur :** Alain Renk\n**Groupe :** Multigination Winterthur Documentation\n\n**The attached document brings together the various materials shared with participants in the contributory workshops.**\n\n- A summary of the DUT research programme launched by the European Commission, of which the Multigination project is one of the successful applicants. See  [https://dutpartnership.eu/projects/multigination](https://dutpartnership.eu/projects/multigination)\n- A summary of the sustainable urban regeneration project led by the City of Winterthur\n- Some information about the Open Urbanism Foundation who coordinates Multigination research\n- Various aerial images at different scales showing the locations of the viewpoints in the city of Winterthur and the Grüze district\n- The six viewpoints that formed the basis for the drawings and comments made by participants in the contributory workshops\n\n**DUT: Driving Urban Transition**\n\n![DUT Program](hub-media/images/n178-inline-1-0bf2dfce2b.webp)\n\n## Pièces jointes\n\n- [Context: From Research to Viewpoint](https://openurbanism.ch/system/files/2026-05/Multigination%20Winterthur%20Context.pdf) (6.94 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/178*\n"
+}

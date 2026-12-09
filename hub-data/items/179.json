@@ -1,0 +1,56 @@
+{
+  "id": "179",
+  "slug": "179-collage-in-situ-the-unlimited-cities-guides",
+  "kind": "resource",
+  "title": "Collage In-Situ > The Unlimited Cities Guides",
+  "typeId": "287",
+  "typeLabel": {
+    "fr": "Ressource",
+    "en": "Ressource",
+    "es": "Ressource"
+  },
+  "author": "Alain Renk",
+  "date": "2026-05-19",
+  "dateDisplay": "19 mai 2026",
+  "year": "2026",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "17",
+    "name": "Multigination Winterthur Documentation",
+    "slug": "17-multigination-winterthur-documentation"
+  },
+  "lang": "en",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n179-inline-1-aedbd9dab9.webp",
+  "summary": "Unlimited Cities (UC) in a nutshell Unlimited Cities is the free, open-source tool built around the In-Situ Collage method that helps territories engage their civil society to accelerate inclusive transitions. Co-developed by the Open Urbanism Foundation and…",
+  "attachmentCount": 3,
+  "sourceUrl": "https://openurbanism.ch/fr/node/179",
+  "bodyHtml": "<p><strong>Unlimited Cities (UC) in a nutshell</strong></p>\n<p>Unlimited Cities is the free, open-source tool built around the <strong>In-Situ Collage method</strong> that helps territories engage their civil society to accelerate inclusive transitions. Co-developed by the Open Urbanism Foundation and partner cities, and rooted in European research, the tool combines a structured process with a digital platform deployed directly in public space.</p>\n<p>Designed to be facilitated by mediators and straightforward to use, the tool reaches audiences that conventional participation mechanisms typically fail to engage. Depending on the process and time invested, annotated collages produced by up to 1,400 participants make visible the ideas and preferences of citizens for improving their territory.</p>\n<p><img alt=\"In-Situ Collage\" loading=\"lazy\" src=\"hub-media/images/n179-inline-1-aedbd9dab9.webp\"/></p>",
+  "attachments": [
+    {
+      "title": "UC Description",
+      "url": "https://openurbanism.ch/system/files/2026-11/UC-DESCRIPTION-web.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "1.16 Mo"
+    },
+    {
+      "title": "UC in Real Life",
+      "url": "https://openurbanism.ch/system/files/2026-11/UC-IN%20REAL%20LIFE-web.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "6.46 Mo"
+    },
+    {
+      "title": "UC One of the Processes",
+      "url": "https://openurbanism.ch/system/files/2026-11/UC-PROCESS-web%2Bcor.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "2.08 Mo"
+    }
+  ],
+  "markdown": "# Collage In-Situ > The Unlimited Cities Guides\n\n**Type :** Ressource\n**Date :** 19 mai 2026\n**Auteur :** Alain Renk\n**Groupe :** Multigination Winterthur Documentation\n\n**Unlimited Cities (UC) in a nutshell**\n\nUnlimited Cities is the free, open-source tool built around the **In-Situ Collage method** that helps territories engage their civil society to accelerate inclusive transitions. Co-developed by the Open Urbanism Foundation and partner cities, and rooted in European research, the tool combines a structured process with a digital platform deployed directly in public space.\n\nDesigned to be facilitated by mediators and straightforward to use, the tool reaches audiences that conventional participation mechanisms typically fail to engage. Depending on the process and time invested, annotated collages produced by up to 1,400 participants make visible the ideas and preferences of citizens for improving their territory.\n\n![In-Situ Collage](hub-media/images/n179-inline-1-aedbd9dab9.webp)\n\n## Pièces jointes\n\n- [UC Description](https://openurbanism.ch/system/files/2026-11/UC-DESCRIPTION-web.pdf) (1.16 Mo)\n- [UC in Real Life](https://openurbanism.ch/system/files/2026-11/UC-IN%20REAL%20LIFE-web.pdf) (6.46 Mo)\n- [UC One of the Processes](https://openurbanism.ch/system/files/2026-11/UC-PROCESS-web%2Bcor.pdf) (2.08 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/179*\n"
+}

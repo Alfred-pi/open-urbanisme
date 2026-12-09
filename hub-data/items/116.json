@@ -1,0 +1,38 @@
+{
+  "id": "116",
+  "slug": "116-unlimited-global-local",
+  "kind": "resource",
+  "title": "Unlimited Global Local",
+  "typeId": "287",
+  "typeLabel": {
+    "fr": "Ressource",
+    "en": "Ressource",
+    "es": "Ressource"
+  },
+  "author": "Alain Renk",
+  "date": "2023-05-03",
+  "dateDisplay": "3 mai 2023",
+  "year": "2023",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "9",
+    "name": "Impact Entrepreneurship IB",
+    "slug": "9-impact-entrepreneurship-ib"
+  },
+  "lang": "en",
+  "domains": [
+    "237"
+  ],
+  "themes": [
+    "236"
+  ],
+  "tags": [],
+  "heroImage": "hub-media/images/n116-hero-e9bcc3180d.webp",
+  "summary": "The interest of a Janus model as Local Global/Global Local UC One way to link small-scale generic spaces, representative of a typological family (type a, type b, type c squares / type a small street, type b medium street, type c boulevard / buildings /…",
+  "attachmentCount": 0,
+  "sourceUrl": "https://openurbanism.ch/fr/node/116",
+  "bodyHtml": "<p><strong>The interest of a Janus model as Local Global/Global Local UC</strong></p>\n\n<p><strong><img alt=\"book\" loading=\"lazy\" src=\"hub-media/images/n116-inline-1-e13948f044.webp\"/></strong></p>\n\n<p>One way to link small-scale generic spaces, representative of a typological family (type a, type b, type c squares / type a small street, type b medium street, type c boulevard / buildings / mobility / facilities /, etc.) to cartographies where typologies are represented according to dynamic temporal evolutions.</p>\n<p>The cartographies allow running calculation algorithms in terms of biodiversity, sustainability, transport, urban quality of life, heat, agricultural production, flows, etc.</p>\n<p>The most obvious way to use the model is to present the impacts of global transformations (necessarily theoretical representations) with their impacts on small-scale generic spaces (representation by photorealistic collages, pedestrian scale cf Unlimited Cities original). In this case, the model allows for a pedagogical approach.</p>\n<blockquote>\n<p>More powerful is the ability to involve the model's recipients by manipulating either the generic spaces, and varying the indicators, or modifying the indicators and varying the generic spaces.</p>\n</blockquote>\n<p>It is by exploring the behavior of the model that the complexity of the territorial system can be approached. And intentions can then be specified democratically, by enabling understanding for the greatest number.</p>\n<p><img alt=\"poster\" loading=\"lazy\" src=\"hub-media/images/n116-inline-2-1506c62ef2.webp\"/></p>\n\n\n\n<p><img alt=\"Janus\" loading=\"lazy\" src=\"hub-media/images/n116-inline-3-dccb1db628.webp\"/></p>\n\n\n\n\n<p><img alt=\"in the street\" loading=\"lazy\" src=\"hub-media/images/n116-inline-4-a2f09254ec.webp\"/></p>\n\n\n<p><img alt=\"Brookline\" loading=\"lazy\" src=\"hub-media/images/n116-inline-5-8c1c154fb0.webp\"/></p>",
+  "attachments": [],
+  "markdown": "# Unlimited Global Local\n\n**Type :** Ressource\n**Date :** 3 mai 2023\n**Auteur :** Alain Renk\n**Groupe :** Impact Entrepreneurship IB\n\n**The interest of a Janus model as Local Global/Global Local UC**\n\n**![book](hub-media/images/n116-inline-1-e13948f044.webp)**\n\nOne way to link small-scale generic spaces, representative of a typological family (type a, type b, type c squares / type a small street, type b medium street, type c boulevard / buildings / mobility / facilities /, etc.) to cartographies where typologies are represented according to dynamic temporal evolutions.\n\nThe cartographies allow running calculation algorithms in terms of biodiversity, sustainability, transport, urban quality of life, heat, agricultural production, flows, etc.\n\nThe most obvious way to use the model is to present the impacts of global transformations (necessarily theoretical representations) with their impacts on small-scale generic spaces (representation by photorealistic collages, pedestrian scale cf Unlimited Cities original). In this case, the model allows for a pedagogical approach.\n\n> More powerful is the ability to involve the model's recipients by manipulating either the generic spaces, and varying the indicators, or modifying the indicators and varying the generic spaces.\n\nIt is by exploring the behavior of the model that the complexity of the territorial system can be approached. And intentions can then be specified democratically, by enabling understanding for the greatest number.\n\n![poster](hub-media/images/n116-inline-2-1506c62ef2.webp)\n\n![Janus](hub-media/images/n116-inline-3-dccb1db628.webp)\n\n![in the street](hub-media/images/n116-inline-4-a2f09254ec.webp)\n\n![Brookline](hub-media/images/n116-inline-5-8c1c154fb0.webp)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/116*\n"
+}

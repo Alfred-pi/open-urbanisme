@@ -1,0 +1,38 @@
+{
+  "id": "45",
+  "slug": "45-atelier-du-2-septembre",
+  "kind": "event",
+  "title": "Atelier du 2 septembre",
+  "typeId": "223",
+  "typeLabel": {
+    "fr": "Atelier contributif",
+    "en": "Atelier contributif",
+    "es": "Atelier contributif"
+  },
+  "author": "Alain Renk",
+  "date": "2022-09-02",
+  "dateDisplay": "2 septembre 2022 08:30 - 13:00 (CET)",
+  "year": "2022",
+  "eventDate": "2 septembre 2022 08:30 - 13:00 (CET)",
+  "location": "Gare des Eaux Vives · Suisse",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [
+    "237"
+  ],
+  "themes": [
+    "236"
+  ],
+  "tags": [],
+  "heroImage": "hub-media/images/n45-hero-ab90ccd903.webp",
+  "summary": "Voir le compte rendu et les suites",
+  "attachmentCount": 0,
+  "sourceUrl": "https://openurbanism.ch/fr/node/45",
+  "bodyHtml": "<p>Voir le compte rendu et les suites</p>",
+  "attachments": [],
+  "markdown": "# Atelier du 2 septembre\n\n**Type :** Atelier contributif\n**Date :** 2 septembre 2022 08:30 - 13:00 (CET)\n**Date de l'événement :** 2 septembre 2022 08:30 - 13:00 (CET)\n**Lieu :** Gare des Eaux Vives · Suisse\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nVoir le compte rendu et les suites\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/45*\n"
+}

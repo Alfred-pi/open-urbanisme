@@ -1,0 +1,56 @@
+{
+  "id": "130",
+  "slug": "130-jour-2-mercredi-cartographie-acteurs-helix-business-modelv1-sail",
+  "kind": "resource",
+  "title": "Jour_2 (mercredi), > cartographie_acteurs_helix/Business_ModelV1/Sailboat_restrospective",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2024-03-27",
+  "dateDisplay": "27 mars 2024",
+  "year": "2024",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "10",
+    "name": "Groupe Open Lab Days Geneva",
+    "slug": "10-groupe-open-lab-days-geneva"
+  },
+  "lang": "fr",
+  "domains": [],
+  "themes": [],
+  "tags": [],
+  "heroImage": "hub-media/images/n130-hero-5ac6a1cb0c.webp",
+  "summary": "Mercredi 27 mars, seconde après midi, les équipes précisent leurs projets avant d'échanger en binôme. Première approche du business model. Voici la documentation utilisée ; Cartographie acteurs quadruple helix Business Model Canevas Sailboat retrospective…",
+  "attachmentCount": 3,
+  "sourceUrl": "https://openurbanism.ch/fr/node/130",
+  "bodyHtml": "<p>Mercredi 27 mars, seconde après midi, les équipes précisent leurs projets avant d'échanger en binôme. Première approche du business model. </p>\n<p>Voici la documentation utilisée ;</p>\n<ol>\n<li>Cartographie acteurs quadruple helix</li>\n<li>Business Model Canevas</li>\n<li>Sailboat retrospective</li>\n<li>Documents des équipes</li>\n</ol>\n<figure>\n<img alt=\"Jour 2\" loading=\"lazy\" src=\"hub-media/images/n130-inline-1-93a8d2410a.webp\"/>\n<figcaption>Jour 2​​​</figcaption>\n</figure>",
+  "attachments": [
+    {
+      "title": "helix mapping",
+      "url": "https://openurbanism.ch/system/files/2024-03/Helix%20Mapping.pdf.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "81.64 Ko"
+    },
+    {
+      "title": "Liaison Business Model",
+      "url": "https://openurbanism.ch/system/files/2024-03/Liaison%20Business%20Model.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "140.32 Ko"
+    },
+    {
+      "title": "Sailboat Retrospective",
+      "url": "https://openurbanism.ch/system/files/2024-03/Sailboat_Retrospective.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "213.2 Ko"
+    }
+  ],
+  "markdown": "# Jour_2 (mercredi), > cartographie_acteurs_helix/Business_ModelV1/Sailboat_restrospective\n\n**Type :** Documentation projets - Références\n**Date :** 27 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\nMercredi 27 mars, seconde après midi, les équipes précisent leurs projets avant d'échanger en binôme. Première approche du business model.\n\nVoici la documentation utilisée ;\n\n1. Cartographie acteurs quadruple helix\n2. Business Model Canevas\n3. Sailboat retrospective\n4. Documents des équipes\n\n![Jour 2](hub-media/images/n130-inline-1-93a8d2410a.webp)\n\nJour 2​​​\n\n## Pièces jointes\n\n- [helix mapping](https://openurbanism.ch/system/files/2024-03/Helix%20Mapping.pdf.pdf) (81.64 Ko)\n- [Liaison Business Model](https://openurbanism.ch/system/files/2024-03/Liaison%20Business%20Model.pdf) (140.32 Ko)\n- [Sailboat Retrospective](https://openurbanism.ch/system/files/2024-03/Sailboat_Retrospective.pdf) (213.2 Ko)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/130*\n"
+}

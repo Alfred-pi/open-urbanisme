@@ -1,0 +1,44 @@
+{
+  "id": "48",
+  "slug": "48-quelle-suite-a-l-atelier-2-document-preparatoire",
+  "kind": "resource",
+  "title": "Quelle suite à l'atelier 2 ? Document préparatoire",
+  "typeId": "3",
+  "typeLabel": {
+    "fr": "Documentation projets - Références",
+    "en": "Bibliography / References",
+    "es": "Bibliography / References"
+  },
+  "author": "Alain Renk",
+  "date": "2022-09-27",
+  "dateDisplay": "27 septembre 2022",
+  "year": "2022",
+  "eventDate": "",
+  "location": "",
+  "group": {
+    "id": "5",
+    "name": "GT Prospective GE2050 communs et économie contributive",
+    "slug": "5-gt-prospective-ge2050-communs-et-economie-contributive"
+  },
+  "lang": "fr",
+  "domains": [
+    "237"
+  ],
+  "themes": [],
+  "tags": [],
+  "heroImage": null,
+  "summary": "Peu après l'atelier du 2 septembre s'est posé aux organisateurs la question du partage des informations récoltées et plus largement des suites à donner à l'initiative. Ce document propose un état des lieux et des pistes...",
+  "attachmentCount": 1,
+  "sourceUrl": "https://openurbanism.ch/fr/node/48",
+  "bodyHtml": "<p>Peu après l'atelier du 2 septembre s'est posé aux organisateurs la question du partage des informations récoltées et plus largement des suites à donner à l'initiative.</p>\n<p>Ce document propose un état des lieux et des pistes...</p>",
+  "attachments": [
+    {
+      "title": "proposition mise à jour",
+      "url": "https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf",
+      "ext": "pdf",
+      "kind": "pdf",
+      "size": "848.38 Ko"
+    }
+  ],
+  "markdown": "# Quelle suite à l'atelier 2 ? Document préparatoire\n\n**Type :** Documentation projets - Références\n**Date :** 27 septembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nPeu après l'atelier du 2 septembre s'est posé aux organisateurs la question du partage des informations récoltées et plus largement des suites à donner à l'initiative.\n\nCe document propose un état des lieux et des pistes...\n\n## Pièces jointes\n\n- [proposition mise à jour](https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf) (848.38 Ko)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/48*\n"
+}
