@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2024-03-27",
@@ -30,5 +30,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/129",
   "bodyHtml": "<blockquote>\n<p>Base de données médias</p>\n</blockquote>\n<p>Sert à constituer le patrimoine Informationnel Commun.</p>",
   "attachments": [],
-  "markdown": "# Photos, sons et vidéos\n\n**Type :** Documentation projets - Références\n**Date :** 27 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\n> Base de données médias\n\nSert à constituer le patrimoine Informationnel Commun.\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/129*\n"
+  "markdown": "# Photos, sons et vidéos\n\n**Type :** Documentation projets - Références\n**Date :** 27 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\n> Base de données médias\n\nSert à constituer le patrimoine Informationnel Commun.\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/129*\n",
+  "translations": {
+    "en": {
+      "title": "Photos, Audio, and Videos",
+      "summary": "Media database used to build the Informational Commons.",
+      "bodyHtml": "<blockquote>\n<p>Media database</p>\n</blockquote>\n<p>Used to build the Common Information Heritage.</p>",
+      "markdown": "# Photos, Audio, and Videos\n\n**Type :** Project documentation & references\n**Date :** 27 March 2024\n**Author :** Alain Renk\n**Group :** Open Lab Days Geneva Group\n\n> Media database\n\nUsed to build the Common Information Heritage.\n"
+    },
+    "fr": {
+      "title": "Photos, sons et vidéos",
+      "summary": "Base de données médias Sert à constituer le patrimoine informationnel commun.",
+      "bodyHtml": "<blockquote>\n<p>Base de données médias</p>\n</blockquote>\n<p>Permet de constituer le patrimoine informationnel commun.</p>",
+      "markdown": "# Photos, sons et vidéos\n\n**Type :** Documentation projets - Références\n**Date :** 27 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\n> Base de données médias\n\nPermet de constituer le patrimoine informationnel commun.\n"
+    },
+    "es": {
+      "title": "Fotos, audios y videos",
+      "summary": "Base de datos multimedia utilizada para construir los comunes informacionales.",
+      "bodyHtml": "<blockquote>\n<p>Base de datos de medios</p>\n</blockquote>\n<p>Sirve para constituir el patrimonio informacional común.</p>",
+      "markdown": "# Fotos, audios y videos\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 27 de marzo de 2024\n**Autor :** Alain Renk\n**Grupo :** Grupo Open Lab Days Geneva\n\n> Base de datos de medios\n\nSirve para constituir el patrimonio informacional común.\n"
+    }
+  }
 }

@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Sonia Bouhali",
   "date": "2022-11-08",
@@ -38,5 +38,25 @@
       "size": "3.09 Mo"
     }
   ],
-  "markdown": "# Data visualisation des évaluations de l'atelier\n\n**Type :** Documentation projets - Références\n**Date :** 8 novembre 2022\n**Auteur :** Sonia Bouhali\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nCette ressources démontre la visualisation graphique des données récoltées via l'évaluation de l'atelier par les participant.e.s\n\n## Pièces jointes\n\n- [Data visualisation Evaluation du retour des participant.e.s .docx](https://openurbanism.ch/system/files/2022-11/Data%20visualisation_Evaluation%20du%20retour%20des%20participant.e.s%20.docx) (3.09 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/67*\n"
+  "markdown": "# Data visualisation des évaluations de l'atelier\n\n**Type :** Documentation projets - Références\n**Date :** 8 novembre 2022\n**Auteur :** Sonia Bouhali\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nCette ressources démontre la visualisation graphique des données récoltées via l'évaluation de l'atelier par les participant.e.s\n\n## Pièces jointes\n\n- [Data visualisation Evaluation du retour des participant.e.s .docx](https://openurbanism.ch/system/files/2022-11/Data%20visualisation_Evaluation%20du%20retour%20des%20participant.e.s%20.docx) (3.09 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/67*\n",
+  "translations": {
+    "en": {
+      "title": "Data visualization of workshop evaluations",
+      "summary": "This resource demonstrates the graphical visualization of data collected through the workshop evaluation by participants",
+      "bodyHtml": "<p>This resource demonstrates the graphical visualization of data collected through the evaluation of the workshop by the participants</p>",
+      "markdown": "# Data visualization of workshop evaluations\n\n**Type :** Project documentation & references\n**Date :** 8 November 2022\n**Author :** Sonia Bouhali\n**Group :** GT Prospective GE2050 Commons and Contributive Economy\n\nThis resource demonstrates the graphical visualization of data collected through the evaluation of the workshop by the participants\n\n## Attachments\n\n- [Data visualisation Evaluation du retour des participant.e.s .docx](https://openurbanism.ch/system/files/2022-11/Data%20visualisation_Evaluation%20du%20retour%20des%20participant.e.s%20.docx)\n"
+    },
+    "fr": {
+      "title": "Visualisation des données des évaluations de l'atelier",
+      "summary": "Cette ressource démontre la visualisation graphique des données récoltées via l'évaluation de l'atelier par les participant·e·s",
+      "bodyHtml": "<p>Cette ressources démontre la visualisation graphique des données récoltées via l'évaluation de l'atelier par les participant.e.s</p>",
+      "markdown": "# Visualisation des données des évaluations de l'atelier\n\n**Type :** Documentation projets - Références\n**Date :** 8 novembre 2022\n**Auteur :** Sonia Bouhali\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nCette ressources démontre la visualisation graphique des données récoltées via l'évaluation de l'atelier par les participant.e.s\n\n## Pièces jointes\n\n- [Data visualisation Evaluation du retour des participant.e.s .docx](https://openurbanism.ch/system/files/2022-11/Data%20visualisation_Evaluation%20du%20retour%20des%20participant.e.s%20.docx)\n"
+    },
+    "es": {
+      "title": "Visualización de datos de las evaluaciones del taller",
+      "summary": "Este recurso muestra la visualización gráfica de los datos recopilados a través de la evaluación del taller por parte de los participantes",
+      "bodyHtml": "<p>Este recurso demuestra la visualización gráfica de los datos recolectados mediante la evaluación del taller por parte de los/las participantes</p>",
+      "markdown": "# Visualización de datos de las evaluaciones del taller\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 8 de noviembre de 2022\n**Autor :** Sonia Bouhali\n**Grupo :** GT Prospective GE2050 comunes y economía contributiva\n\nEste recurso demuestra la visualización gráfica de los datos recolectados mediante la evaluación del taller por parte de los/las participantes\n\n## Archivos adjuntos\n\n- [Data visualisation Evaluation du retour des participant.e.s .docx](https://openurbanism.ch/system/files/2022-11/Data%20visualisation_Evaluation%20du%20retour%20des%20participant.e.s%20.docx)\n"
+    }
+  }
 }

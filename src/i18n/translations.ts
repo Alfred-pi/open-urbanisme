@@ -2,6 +2,10 @@ export type Language = 'en' | 'fr' | 'es';
 
 export const translations = {
   en: {
+    meta: {
+      homeTitle: 'Open Urbanism | Collective Intelligence for Sustainable Cities',
+      hubTitle: 'Hub · Resource Center | Open Urbanism Foundation',
+    },
     nav: {
       about: 'About',
       approach: 'Approach',
@@ -18,6 +22,8 @@ export const translations = {
       learnMore: 'Learn More',
       sites: 'Sites',
       continents: 'Continents',
+      openSource: 'Open Source',
+      scroll: 'Scroll',
     },
     about: {
       label: 'About Us',
@@ -118,6 +124,9 @@ export const translations = {
       resources: 'Resources',
       documentation: 'Documentation',
       legal: 'Legal',
+      docsLicense: 'CC BY-SA 4.0 (docs)',
+      softwareLicense: 'GNU AGPL (software)',
+      orgName: 'Open Urbanism Foundation',
       geneva: 'Geneva, Switzerland',
     },
     hub: {
@@ -154,7 +163,7 @@ export const translations = {
       facetTheme: 'Theme',
       facetGroup: 'Group',
       facetYear: 'Year',
-      facetLang: 'Language',
+      facetLang: 'Source language',
       langFr: 'French',
       langEn: 'English',
       langEs: 'Spanish',
@@ -203,9 +212,18 @@ export const translations = {
       newerItem: 'Newer',
       olderItem: 'Older',
       filterInHub: 'Filter in Resource Center',
+      translatedFrom: 'Translated from {lang}',
+      translatedAuto: 'Translated',
+      viewOriginal: 'View original ({lang})',
+      viewTranslation: 'View in English',
+      originalBadge: 'Original ({lang})',
     },
   },
   fr: {
+    meta: {
+      homeTitle: 'Open Urbanisme | Intelligence Collective pour des Villes Durables',
+      hubTitle: 'Hub · Centre de ressources | Fondation Urbanisme Ouvert',
+    },
     nav: {
       about: 'À propos',
       approach: 'Approche',
@@ -222,6 +240,8 @@ export const translations = {
       learnMore: 'En savoir plus',
       sites: 'Sites',
       continents: 'Continents',
+      openSource: 'Open Source',
+      scroll: 'Défiler',
     },
     about: {
       label: 'À propos',
@@ -322,6 +342,9 @@ export const translations = {
       resources: 'Ressources',
       documentation: 'Documentation',
       legal: 'Mentions légales',
+      docsLicense: 'CC BY-SA 4.0 (documentation)',
+      softwareLicense: 'GNU AGPL (logiciels)',
+      orgName: 'Fondation Urbanisme Ouvert',
       geneva: 'Genève, Suisse',
     },
     hub: {
@@ -358,7 +381,7 @@ export const translations = {
       facetTheme: 'Thématique',
       facetGroup: 'Groupe',
       facetYear: 'Année',
-      facetLang: 'Langue',
+      facetLang: "Langue d'origine",
       langFr: 'Français',
       langEn: 'Anglais',
       langEs: 'Espagnol',
@@ -407,9 +430,18 @@ export const translations = {
       newerItem: 'Plus récent',
       olderItem: 'Plus ancien',
       filterInHub: 'Filtrer dans le centre de ressources',
+      translatedFrom: 'Traduit ({lang})',
+      translatedAuto: 'Traduit',
+      viewOriginal: "Voir l'original ({lang})",
+      viewTranslation: 'Voir en français',
+      originalBadge: 'Original ({lang})',
     },
   },
   es: {
+    meta: {
+      homeTitle: 'Urbanismo Abierto | Inteligencia Colectiva para Ciudades Sostenibles',
+      hubTitle: 'Hub · Centro de recursos | Fundación Urbanismo Abierto',
+    },
     nav: {
       about: 'Acerca de',
       approach: 'Enfoque',
@@ -426,6 +458,8 @@ export const translations = {
       learnMore: 'Saber más',
       sites: 'Sitios',
       continents: 'Continentes',
+      openSource: 'Código Abierto',
+      scroll: 'Desplazar',
     },
     about: {
       label: 'Acerca de',
@@ -526,6 +560,9 @@ export const translations = {
       resources: 'Recursos',
       documentation: 'Documentación',
       legal: 'Legal',
+      docsLicense: 'CC BY-SA 4.0 (documentación)',
+      softwareLicense: 'GNU AGPL (software)',
+      orgName: 'Fundación Urbanismo Abierto',
       geneva: 'Ginebra, Suiza',
     },
     hub: {
@@ -562,7 +599,7 @@ export const translations = {
       facetTheme: 'Temática',
       facetGroup: 'Grupo',
       facetYear: 'Año',
-      facetLang: 'Idioma',
+      facetLang: 'Idioma original',
       langFr: 'Francés',
       langEn: 'Inglés',
       langEs: 'Español',
@@ -611,6 +648,11 @@ export const translations = {
       newerItem: 'Más reciente',
       olderItem: 'Más antiguo',
       filterInHub: 'Filtrar en el centro de recursos',
+      translatedFrom: 'Traducido ({lang})',
+      translatedAuto: 'Traducido',
+      viewOriginal: 'Ver original ({lang})',
+      viewTranslation: 'Ver en español',
+      originalBadge: 'Original ({lang})',
     },
   },
 };

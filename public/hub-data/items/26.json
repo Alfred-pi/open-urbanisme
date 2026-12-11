@@ -6,8 +6,8 @@
   "typeId": "224",
   "typeLabel": {
     "fr": "Formation professionnelle",
-    "en": "Formation professionnelle",
-    "es": "Formation professionnelle"
+    "en": "Professional training",
+    "es": "Formación profesional"
   },
   "author": "Alain Renk",
   "date": "2022-02-03",
@@ -30,5 +30,31 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/26",
   "bodyHtml": "<blockquote>\n<p><strong>Formation en urbanisme ouvert</strong><br/>\npour responsables publics</p>\n</blockquote>\n<p>Comment engager la société civile au côté des autorités politiques et des techniciens pour réussir la transition écologique des territoires?</p>\n<p><img alt=\"Prez 1\" loading=\"lazy\" src=\"hub-media/images/n26-inline-1-c6835536ad.webp\"/></p>",
   "attachments": [],
-  "markdown": "# Prez > formation en urbanisme ouvert\n\n**Type :** Formation professionnelle\n**Date :** 3 février 2022 18:00 - 19:30 (CET)\n**Date de l'événement :** 3 février 2022 18:00 - 19:30 (CET)\n**Lieu :** ideavox · Chemin Champ-Claude 10, Vernier, 1214, Suisse\n**Auteur :** Alain Renk\n\n> **Formation en urbanisme ouvert**  \n> \n> pour responsables publics\n\nComment engager la société civile au côté des autorités politiques et des techniciens pour réussir la transition écologique des territoires?\n\n![Prez 1](hub-media/images/n26-inline-1-c6835536ad.webp)\n\n## Domaines\n\nEnseignement - Formation\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/26*\n"
+  "markdown": "# Prez > formation en urbanisme ouvert\n\n**Type :** Formation professionnelle\n**Date :** 3 février 2022 18:00 - 19:30 (CET)\n**Date de l'événement :** 3 février 2022 18:00 - 19:30 (CET)\n**Lieu :** ideavox · Chemin Champ-Claude 10, Vernier, 1214, Suisse\n**Auteur :** Alain Renk\n\n> **Formation en urbanisme ouvert**  \n> \n> pour responsables publics\n\nComment engager la société civile au côté des autorités politiques et des techniciens pour réussir la transition écologique des territoires?\n\n![Prez 1](hub-media/images/n26-inline-1-c6835536ad.webp)\n\n## Domaines\n\nEnseignement - Formation\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/26*\n",
+  "translations": {
+    "en": {
+      "title": "Presentation > Open Urbanism training",
+      "summary": "Open Urbanism training for public officials. How to engage civil society alongside political authorities and technicians to successfully achieve the ecological transition of territories?",
+      "eventDate": "3 February 2022 18:00 - 19:30 (CET)",
+      "location": "ideavox · Chemin Champ-Claude 10, Vernier, 1214, Switzerland",
+      "bodyHtml": "<blockquote>\n<p><strong>Training in open urbanism</strong><br/>\nfor public officials</p>\n</blockquote>\n<p>How can civil society be engaged alongside political authorities and technicians to successfully achieve the ecological transition of territories?</p>\n<p><img alt=\"Prez 1\" loading=\"lazy\" src=\"hub-media/images/n26-inline-1-c6835536ad.webp\"/></p>",
+      "markdown": "# Presentation > Open Urbanism training\n\n**Type :** Professional training\n**Date :** 3 February 2022\n**Event date :** 3 February 2022 18:00 - 19:30 (CET)\n**Location :** ideavox · Chemin Champ-Claude 10, Vernier, 1214, Switzerland\n**Author :** Alain Renk\n\n> **Training in open urbanism** for public officials\n\nHow can civil society be engaged alongside political authorities and technicians to successfully achieve the ecological transition of territories?\n\n![Prez 1](hub-media/images/n26-inline-1-c6835536ad.webp)\n"
+    },
+    "fr": {
+      "title": "Présentation > Formation en urbanisme ouvert pour responsables publics Comment engager la société civile au côté des autorités politiques et des techniciens pour réussir la transition écologique des territoires?",
+      "summary": "Formation en urbanisme ouvert pour responsables publics. Comment engager la société civile au côté des autorités politiques et des techniciens pour réussir la transition écologique des territoires?",
+      "eventDate": "3 février 2022 18:00 - 19:30 (CET)",
+      "location": "ideavox · Chemin Champ-Claude 10, Vernier, 1214, Suisse",
+      "bodyHtml": "<blockquote>\n<p><strong>Formation en urbanisme ouvert</strong><br/>\npour responsables publics</p>\n</blockquote>\n<p>Comment engager la société civile au côté des autorités politiques et des techniciens pour réussir la transition écologique des territoires?</p>\n<p><img alt=\"Prez 1\" loading=\"lazy\" src=\"hub-media/images/n26-inline-1-c6835536ad.webp\"/></p>",
+      "markdown": "# Présentation > Formation en urbanisme ouvert pour responsables publics Comment engager la société civile au côté des autorités politiques et des techniciens pour réussir la transition écologique des territoires?\n\n**Type :** Formation professionnelle\n**Date :** 3 février 2022\n**Date de l'événement :** 3 février 2022 18:00 - 19:30 (CET)\n**Lieu :** ideavox · Chemin Champ-Claude 10, Vernier, 1214, Suisse\n**Auteur :** Alain Renk\n\n> **Formation en urbanisme ouvert** pour responsables publics\n\nComment engager la société civile au côté des autorités politiques et des techniciens pour réussir la transition écologique des territoires?\n\n![Prez 1](hub-media/images/n26-inline-1-c6835536ad.webp)\n"
+    },
+    "es": {
+      "title": "Presentación > Formación en urbanismo abierto para responsables públicos ¿Cómo involucrar a la sociedad civil junto a las autoridades políticas y los técnicos para lograr la transición ecológica de los territorios?",
+      "summary": "Formación en urbanismo abierto para responsables públicos. ¿Cómo involucrar a la sociedad civil junto a las autoridades políticas y los técnicos para lograr la transición ecológica de los territorios?",
+      "eventDate": "3 de febrero de 2022 18:00 - 19:30 (CET)",
+      "location": "ideavox · Chemin Champ-Claude 10, Vernier, 1214, Suiza",
+      "bodyHtml": "<blockquote>\n<p><strong>Formación en urbanismo abierto</strong><br/>\npara responsables públicos</p>\n</blockquote>\n<p>¿Cómo involucrar a la sociedad civil junto a las autoridades políticas y los técnicos para lograr la transición ecológica de los territorios?</p>\n<p><img alt=\"Prez 1\" loading=\"lazy\" src=\"hub-media/images/n26-inline-1-c6835536ad.webp\"/></p>",
+      "markdown": "# Presentación > Formación en urbanismo abierto para responsables públicos ¿Cómo involucrar a la sociedad civil junto a las autoridades políticas y los técnicos para lograr la transición ecológica de los territorios?\n\n**Tipo :** Formación profesional\n**Fecha :** 3 de febrero de 2022\n**Fecha del evento :** 3 de febrero de 2022 18:00 - 19:30 (CET)\n**Lugar :** ideavox · Chemin Champ-Claude 10, Vernier, 1214, Suiza\n**Autor :** Alain Renk\n\n> **Formación en urbanismo abierto** para responsables públicos\n\n¿Cómo involucrar a la sociedad civil junto a las autoridades políticas y los técnicos para lograr la transición ecológica de los territorios?\n\n![Prez 1](hub-media/images/n26-inline-1-c6835536ad.webp)\n"
+    }
+  }
 }

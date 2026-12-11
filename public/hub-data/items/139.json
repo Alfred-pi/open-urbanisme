@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2023-02-07",
@@ -34,5 +34,34 @@
       "size": "1.41 Mo"
     }
   ],
-  "markdown": "# DUT Multigination 2022 Proposal\n\n**Type :** Documentation projets - Références\n**Date :** 7 février 2023\n**Auteur :** Alain Renk\n\nThe project began in January 2024 with the first partners listed in the initial 2022 proposal.\n\nSince then, new public and research partners have joined as associate partners. This partnership enables the initial research consortium to benefit from the expert observations of the associated partners. Associate partners have the opportunity to get a preview of the results and to apply for new research and innovation tenders linked to the transition of territories.\n\n## Pièces jointes\n\n- [DUT Multigination](https://openurbanism.ch/system/files/2024-06/DUT_Call2022_preproposal_form%20-%20MULTIGINATION-Final%20copie.pdf) (1.41 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/139*\n"
+  "markdown": "# DUT Multigination 2022 Proposal\n\n**Type :** Documentation projets - Références\n**Date :** 7 février 2023\n**Auteur :** Alain Renk\n\nThe project began in January 2024 with the first partners listed in the initial 2022 proposal.\n\nSince then, new public and research partners have joined as associate partners. This partnership enables the initial research consortium to benefit from the expert observations of the associated partners. Associate partners have the opportunity to get a preview of the results and to apply for new research and innovation tenders linked to the transition of territories.\n\n## Pièces jointes\n\n- [DUT Multigination](https://openurbanism.ch/system/files/2024-06/DUT_Call2022_preproposal_form%20-%20MULTIGINATION-Final%20copie.pdf) (1.41 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/139*\n",
+  "translations": {
+    "en": {
+      "title": "Multigination DUT 2022 Proposal",
+      "summary": "The project began in January 2024 with the first partners listed in the initial 2022 proposal. Since then, new public and research partners have joined as associate partners. This partnership enables the initial research consortium to benefit from the expertise…",
+      "bodyHtml": "<p>The project began in January 2024 with the first partners listed in the initial 2022 proposal.</p>\n<p>Since then, new public and research partners have joined as associate partners. This partnership enables the initial research consortium to benefit from the expert observations of the associated partners. Associate partners have the opportunity to get a preview of the results and to apply for new research and innovation tenders linked to the transition of territories.</p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-06/DUT_Call2022_preproposal_form%20-%20MULTIGINATION-Final%20copie.pdf": "DUT Multigination"
+      },
+      "markdown": "# Multigination DUT 2022 Proposal\n\n**Type :** Project documentation & references\n**Date :** 7 February 2023\n**Author :** Alain Renk\n\nThe project began in January 2024 with the first partners listed in the initial 2022 proposal.\n\nSince then, new public and research partners have joined as associate partners. This partnership enables the initial research consortium to benefit from the expert observations of the associated partners. Associate partners have the opportunity to get a preview of the results and to apply for new research and innovation tenders linked to the transition of territories.\n\n## Attachments\n\n- [DUT Multigination](https://openurbanism.ch/system/files/2024-06/DUT_Call2022_preproposal_form%20-%20MULTIGINATION-Final%20copie.pdf)\n"
+    },
+    "fr": {
+      "title": "Proposition DUT Multigination 2022",
+      "summary": "Le projet a débuté en janvier 2024 avec les premiers partenaires mentionnés dans la proposition initiale de 2022. Depuis, de nouveaux partenaires publics et de recherche ont rejoint le consortium en tant que partenaires associés. Cette collaboration permet au consortium de recherche initial de bénéficier de l’expertise…",
+      "bodyHtml": "<p>Le projet a débuté en janvier 2024 avec les premiers partenaires listés dans la proposition initiale de 2022.</p>\n<p>Depuis, de nouveaux partenaires publics et de recherche ont rejoint le consortium en tant que partenaires associés. Ce partenariat permet au consortium de recherche initial de bénéficier des observations expertes des partenaires associés. Les partenaires associés ont l’opportunité d’obtenir un aperçu des résultats et de postuler à de nouveaux appels d’offres en recherche et innovation liés à la transition des territoires.</p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-06/DUT_Call2022_preproposal_form%20-%20MULTIGINATION-Final%20copie.pdf": "Multigination DUT"
+      },
+      "markdown": "# Proposition DUT Multigination 2022\n\n**Type :** Documentation projets - Références\n**Date :** 7 février 2023\n**Auteur :** Alain Renk\n\nLe projet a débuté en janvier 2024 avec les premiers partenaires listés dans la proposition initiale de 2022.\n\nDepuis, de nouveaux partenaires publics et de recherche ont rejoint le consortium en tant que partenaires associés. Ce partenariat permet au consortium de recherche initial de bénéficier des observations expertes des partenaires associés. Les partenaires associés ont l’opportunité d’obtenir un aperçu des résultats et de postuler à de nouveaux appels d’offres en recherche et innovation liés à la transition des territoires.\n\n## Pièces jointes\n\n- [Multigination DUT](https://openurbanism.ch/system/files/2024-06/DUT_Call2022_preproposal_form%20-%20MULTIGINATION-Final%20copie.pdf)\n"
+    },
+    "es": {
+      "title": "Propuesta DUT Multigination 2022",
+      "summary": "El proyecto comenzó en enero de 2024 con los primeros socios mencionados en la propuesta inicial de 2022. Desde entonces, nuevos socios públicos y de investigación se han unido como socios asociados. Esta colaboración permite al consorcio de investigación inicial beneficiarse de la experiencia…",
+      "bodyHtml": "<p>The project began in January 2024 with the first partners listed in the initial 2022 proposal.</p>\n<p>Desde entonces, nuevos socios públicos y de investigación se han unido como socios asociados. Esta asociación permite al consorcio de investigación inicial beneficiarse de las observaciones expertas de los socios asociados. Los socios asociados tienen la oportunidad de obtener un adelanto de los resultados y de solicitar nuevos concursos de investigación e innovación vinculados a la transición de los territorios.</p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-06/DUT_Call2022_preproposal_form%20-%20MULTIGINATION-Final%20copie.pdf": "Multigination DUT"
+      },
+      "markdown": "# Propuesta DUT Multigination 2022\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 7 de febrero de 2023\n**Autor :** Alain Renk\n\nThe project began in January 2024 with the first partners listed in the initial 2022 proposal.\n\nDesde entonces, nuevos socios públicos y de investigación se han unido como socios asociados. Esta asociación permite al consorcio de investigación inicial beneficiarse de las observaciones expertas de los socios asociados. Los socios asociados tienen la oportunidad de obtener un adelanto de los resultados y de solicitar nuevos concursos de investigación e innovación vinculados a la transición de los territorios.\n\n## Archivos adjuntos\n\n- [Multigination DUT](https://openurbanism.ch/system/files/2024-06/DUT_Call2022_preproposal_form%20-%20MULTIGINATION-Final%20copie.pdf)\n"
+    }
+  }
 }

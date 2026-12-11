@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2025-02-11",
@@ -26,5 +26,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/151",
   "bodyHtml": "<blockquote>\n<p><strong>Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0 with ; </strong></p>\n</blockquote>\n<ul>\n<li>Link to DUT Multigination website</li>\n<li>Phases description </li>\n</ul>",
   "attachments": [],
-  "markdown": "# To find out more about Multigination and keep up to date with forthcoming events\n\n**Type :** Documentation projets - Références\n**Date :** 11 février 2025\n**Auteur :** Alain Renk\n\n> **Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0 with ;**\n\n- Link to DUT Multigination website\n- Phases description\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/151*\n"
+  "markdown": "# To find out more about Multigination and keep up to date with forthcoming events\n\n**Type :** Documentation projets - Références\n**Date :** 11 février 2025\n**Auteur :** Alain Renk\n\n> **Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0 with ;**\n\n- Link to DUT Multigination website\n- Phases description\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/151*\n",
+  "translations": {
+    "en": {
+      "title": "To learn more about Multigination and stay updated on upcoming events",
+      "summary": "Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0 with ; Link to DUT Multigination website Phases description",
+      "bodyHtml": "<blockquote>\n<p><strong>Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0 with ; </strong></p>\n</blockquote>\n<ul>\n<li>Link to DUT Multigination website</li>\n<li>Phases description </li>\n</ul>",
+      "markdown": "# To learn more about Multigination and stay updated on upcoming events\n\n**Type :** Project documentation & references\n**Date :** 11 February 2025\n**Author :** Alain Renk\n\n> **Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0 with ; **\n\n- Link to DUT Multigination website\n\n- Phases description\n"
+    },
+    "fr": {
+      "title": "Pour en savoir plus sur Multigination et rester informé·e des événements à venir",
+      "summary": "Les détails seront complétés avec les idées des partenaires entre la version alpha_1.0 et la version alpha_2_0, avec ; Lien vers le site web de Multigination Phases description",
+      "bodyHtml": "<blockquote>\n<p><strong>Sera complété avec les idées des partenaires entre la version alpha_1.0 et la version alpha_2_0 avec ; </strong></p>\n</blockquote>\n<ul>\n<li>Lien vers le site web du DUT Multigination</li>\n<li>Description des phases</li>\n</ul>",
+      "markdown": "# Pour en savoir plus sur Multigination et rester informé·e des événements à venir\n\n**Type :** Documentation projets - Références\n**Date :** 11 février 2025\n**Auteur :** Alain Renk\n\n> **Sera complété avec les idées des partenaires entre la version alpha_1.0 et la version alpha_2_0 avec ; **\n\n- Lien vers le site web du DUT Multigination\n\n- Description des phases\n"
+    },
+    "es": {
+      "title": "Para saber más sobre Multigination y mantenerse al día con los eventos venideros",
+      "summary": "Se completará con las ideas de los socios entre la versión alpha_1.0 y la versión alpha_2_0, con ; Enlace a la página web de Multigination Phases description",
+      "bodyHtml": "<blockquote>\n<p><strong>Se completará con ideas de los socios entre la versión alpha_1.0 y la versión alpha_2_0 con ;</strong></p>\n</blockquote>\n<ul>\n<li>Enlace al sitio web de DUT Multigination</li>\n<li>Descripción de las fases</li>\n</ul>",
+      "markdown": "# Para saber más sobre Multigination y mantenerse al día con los eventos venideros\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 11 de febrero de 2025\n**Autor :** Alain Renk\n\n> **Se completará con ideas de los socios entre la versión alpha_1.0 y la versión alpha_2_0 con ;**\n\n- Enlace al sitio web de DUT Multigination\n\n- Descripción de las fases\n"
+    }
+  }
 }

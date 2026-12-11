@@ -6,8 +6,8 @@
   "typeId": "1",
   "typeLabel": {
     "fr": "Article théorique - publication",
-    "en": "Article théorique - publication",
-    "es": "Article théorique - publication"
+    "en": "Theoretical article & publication",
+    "es": "Artículo teórico y publicación"
   },
   "author": "Alain Renk",
   "date": "2026-03-06",
@@ -34,5 +34,34 @@
       "size": "4.41 Mo"
     }
   ],
-  "markdown": "# Unlimited Cities in a Nutshell\n\n**Type :** Article théorique - publication\n**Date :** 6 mars 2026\n**Auteur :** Alain Renk\n\n**Interested in collaborating?**\n\nGet in touch to discuss: [contact@openurbanism.ch](mailto:contact@openurbanism.ch)\n\n**Research**: Developing collaborative research projects together (e.g., research calls, consortia).\n\n**Operational Projects**: Deploying open urbanism projects. Our methods and tools are freely available, and we can support you in becoming autonomous.\n\n**Network**: Join once you have practical experience with the methods and tools we share..\n\n**See more**: in the pdf below\n\n![open](hub-media/images/n171-inline-1-c67326382d.webp)\n\n## Pièces jointes\n\n- [Open Urbanism F in a Nutshell](https://openurbanism.ch/system/files/2026-03/Open%20Urbanism%20Fondation%20in%20a%20Nutshell%20%28hpn26%29.pdf) (4.41 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/171*\n"
+  "markdown": "# Unlimited Cities in a Nutshell\n\n**Type :** Article théorique - publication\n**Date :** 6 mars 2026\n**Auteur :** Alain Renk\n\n**Interested in collaborating?**\n\nGet in touch to discuss: [contact@openurbanism.ch](mailto:contact@openurbanism.ch)\n\n**Research**: Developing collaborative research projects together (e.g., research calls, consortia).\n\n**Operational Projects**: Deploying open urbanism projects. Our methods and tools are freely available, and we can support you in becoming autonomous.\n\n**Network**: Join once you have practical experience with the methods and tools we share..\n\n**See more**: in the pdf below\n\n![open](hub-media/images/n171-inline-1-c67326382d.webp)\n\n## Pièces jointes\n\n- [Open Urbanism F in a Nutshell](https://openurbanism.ch/system/files/2026-03/Open%20Urbanism%20Fondation%20in%20a%20Nutshell%20%28hpn26%29.pdf) (4.41 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/171*\n",
+  "translations": {
+    "en": {
+      "title": "Unlimited Cities in a Nutshell",
+      "summary": "Interested in collaborating? Get in touch to discuss: contact@openurbanism.ch Research: Developing collaborative research projects together (e.g., research calls, consortia). Operational Projects: Deploying open urbanism projects. Our methods and tools are…",
+      "bodyHtml": "<p><b>Interested in collaborating? </b></p>\n<p>Get in touch to discuss: <a href=\"mailto:contact@openurbanism.ch\">contact@openurbanism.ch</a></p>\n<p><b>Research</b>: Developing collaborative research projects together (e.g., research calls, consortia).</p>\n<p><b>Operational Projects</b>: Deploying open urbanism projects. Our methods and tools are freely available, and we can support you in becoming autonomous.</p>\n<p><b>Network</b>: Join once you have practical experience with the methods and tools we share..</p>\n<p><strong>See more</strong>: in the pdf below</p>\n<p><img alt=\"open\" loading=\"lazy\" src=\"hub-media/images/n171-inline-1-c67326382d.webp\"/></p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2026-03/Open%20Urbanism%20Fondation%20in%20a%20Nutshell%20%28hpn26%29.pdf": "Open Urbanism Foundation in a Nutshell"
+      },
+      "markdown": "# Unlimited Cities in a Nutshell\n\n**Type :** Theoretical article & publication\n**Date :** 6 March 2026\n**Author :** Alain Renk\n\n**Interested in collaborating? **\n\nGet in touch to discuss: [contact@openurbanism.ch](mailto:contact@openurbanism.ch)\n\n**Research**: Developing collaborative research projects together (e.g., research calls, consortia).\n\n**Operational Projects**: Deploying open urbanism projects. Our methods and tools are freely available, and we can support you in becoming autonomous.\n\n**Network**: Join once you have practical experience with the methods and tools we share..\n\n**See more**: in the pdf below\n\n![open](hub-media/images/n171-inline-1-c67326382d.webp)\n\n## Attachments\n\n- [Open Urbanism Foundation in a Nutshell](https://openurbanism.ch/system/files/2026-03/Open%20Urbanism%20Fondation%20in%20a%20Nutshell%20%28hpn26%29.pdf)\n"
+    },
+    "fr": {
+      "title": "Unlimited Cities en bref",
+      "summary": "Intéressé·e par la collaboration ? Contactez-nous pour en discuter : contact@openurbanism.ch Recherche : Développer des projets de recherche collaboratifs ensemble (par exemple, appels à projets de recherche, consortiums). Projets opérationnels : Déploiement de projets d'urbanisme ouvert. Nos méthodes et outils sont…",
+      "bodyHtml": "<p><b>Intéressé·e par une collaboration ? </b></p>\n<p>Contactez-nous pour en discuter : <a href=\"mailto:contact@openurbanism.ch\">contact@openurbanism.ch</a></p>\n<p><b>Recherche</b> : Développer ensemble des projets de recherche collaboratifs (ex. : appels à projets, consortiums).</p>\n<p><b>Projets Opérationnels</b> : Déployer des projets d’urbanisme ouvert. Nos méthodes et outils sont librement accessibles, et nous pouvons vous accompagner pour devenir autonome.</p>\n<p><b>Réseau</b> : Rejoignez-nous une fois que vous avez acquis une expérience pratique avec les méthodes et outils que nous partageons.</p>\n<p><strong>En savoir plus</strong> : dans le PDF ci-dessous</p>\n<p><img alt=\"open\" loading=\"lazy\" src=\"hub-media/images/n171-inline-1-c67326382d.webp\"/></p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2026-03/Open%20Urbanism%20Fondation%20in%20a%20Nutshell%20%28hpn26%29.pdf": "Fondation Urbanisme Ouvert en bref"
+      },
+      "markdown": "# Unlimited Cities en bref\n\n**Type :** Article théorique - publication\n**Date :** 6 mars 2026\n**Auteur :** Alain Renk\n\n**Intéressé·e par une collaboration ? **\n\nContactez-nous pour en discuter : [contact@openurbanism.ch](mailto:contact@openurbanism.ch)\n\n**Recherche** : Développer ensemble des projets de recherche collaboratifs (ex. : appels à projets, consortiums).\n\n**Projets Opérationnels** : Déployer des projets d’urbanisme ouvert. Nos méthodes et outils sont librement accessibles, et nous pouvons vous accompagner pour devenir autonome.\n\n**Réseau** : Rejoignez-nous une fois que vous avez acquis une expérience pratique avec les méthodes et outils que nous partageons.\n\n**En savoir plus** : dans le PDF ci-dessous\n\n![open](hub-media/images/n171-inline-1-c67326382d.webp)\n\n## Pièces jointes\n\n- [Fondation Urbanisme Ouvert en bref](https://openurbanism.ch/system/files/2026-03/Open%20Urbanism%20Fondation%20in%20a%20Nutshell%20%28hpn26%29.pdf)\n"
+    },
+    "es": {
+      "title": "Unlimited Cities en pocas palabras",
+      "summary": "¿Interesado en colaborar? Contáctenos para discutirlo: contact@openurbanism.ch Investigación: Desarrollar proyectos de investigación colaborativos juntos (por ejemplo, convocatorias de investigación, consorcios). Proyectos operativos: Implementación de proyectos de urbanismo abierto. Nuestros métodos y herramientas son…",
+      "bodyHtml": "<p><b>¿Interesado en colaborar?</b></p>\n<p>Póngase en contacto para discutir: <a href=\"mailto:contact@openurbanism.ch\">contact@openurbanism.ch</a></p>\n<p><b>Investigación</b>: Desarrollo de proyectos de investigación colaborativa juntos (por ejemplo, convocatorias de investigación, consorcios).</p>\n<p><b>Proyectos Operativos</b>: Implementación de proyectos de urbanismo abierto. Nuestros métodos y herramientas están disponibles libremente, y podemos apoyarle para que se vuelva autónomo.</p>\n<p><b>Red</b>: Únase una vez que tenga experiencia práctica con los métodos y herramientas que compartimos.</p>\n<p><strong>Ver más</strong>: en el pdf a continuación</p>\n<p><img alt=\"open\" loading=\"lazy\" src=\"hub-media/images/n171-inline-1-c67326382d.webp\"/></p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2026-03/Open%20Urbanism%20Fondation%20in%20a%20Nutshell%20%28hpn26%29.pdf": "Fundación Urbanismo Abierto en pocas palabras"
+      },
+      "markdown": "# Unlimited Cities en pocas palabras\n\n**Tipo :** Artículo teórico y publicación\n**Fecha :** 6 de marzo de 2026\n**Autor :** Alain Renk\n\n**¿Interesado en colaborar?**\n\nPóngase en contacto para discutir: [contact@openurbanism.ch](mailto:contact@openurbanism.ch)\n\n**Investigación**: Desarrollo de proyectos de investigación colaborativa juntos (por ejemplo, convocatorias de investigación, consorcios).\n\n**Proyectos Operativos**: Implementación de proyectos de urbanismo abierto. Nuestros métodos y herramientas están disponibles libremente, y podemos apoyarle para que se vuelva autónomo.\n\n**Red**: Únase una vez que tenga experiencia práctica con los métodos y herramientas que compartimos.\n\n**Ver más**: en el pdf a continuación\n\n![open](hub-media/images/n171-inline-1-c67326382d.webp)\n\n## Archivos adjuntos\n\n- [Fundación Urbanismo Abierto en pocas palabras](https://openurbanism.ch/system/files/2026-03/Open%20Urbanism%20Fondation%20in%20a%20Nutshell%20%28hpn26%29.pdf)\n"
+    }
+  }
 }

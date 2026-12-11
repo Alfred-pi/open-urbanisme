@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2022-11-01",
@@ -32,5 +32,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/50",
   "bodyHtml": "<p>Dans cette vidéo réalisée par Nathalie Jauray, les participants partagent leurs idées sur le thème de la rencontre et des pistes pour prolonger la démarche...</p>\n<a href=\"https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067\" rel=\"noopener noreferrer\" target=\"_blank\">https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067</a>",
   "attachments": [],
-  "markdown": "# Vidéo Atelier 2 septembre 2022\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nDans cette vidéo réalisée par Nathalie Jauray, les participants partagent leurs idées sur le thème de la rencontre et des pistes pour prolonger la démarche...\n\n[https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067](https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/50*\n"
+  "markdown": "# Vidéo Atelier 2 septembre 2022\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nDans cette vidéo réalisée par Nathalie Jauray, les participants partagent leurs idées sur le thème de la rencontre et des pistes pour prolonger la démarche...\n\n[https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067](https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/50*\n",
+  "translations": {
+    "en": {
+      "title": "Workshop Video 2 September 2022",
+      "summary": "In this video produced by Nathalie Jauray, participants share their ideas on the theme of meeting and pathways to extend the approach... https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067",
+      "bodyHtml": "<p>In this video produced by Nathalie Jauray, participants share their ideas on the theme of meeting and ways to extend the initiative...</p>\n<a href=\"https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067\" rel=\"noopener noreferrer\" target=\"_blank\">https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067</a>",
+      "markdown": "# Workshop Video 2 September 2022\n\n**Type :** Project documentation & references\n**Date :** 1 November 2022\n**Author :** Alain Renk\n**Group :** GT Prospective GE2050 Commons and Contributive Economy\n\nIn this video produced by Nathalie Jauray, participants share their ideas on the theme of meeting and ways to extend the initiative...\n\n[https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067](https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067)\n"
+    },
+    "fr": {
+      "title": "Vidéo Atelier 2 septembre 2022",
+      "summary": "Dans cette vidéo réalisée par Nathalie Jauray, les participants partagent leurs idées sur le thème de la rencontre et des pistes pour prolonger la démarche... https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067",
+      "bodyHtml": "<p>Dans cette vidéo réalisée par Nathalie Jauray, les participants partagent leurs idées sur le thème de la rencontre et des pistes pour prolonger la démarche...</p>\n<a href=\"https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067\" rel=\"noopener noreferrer\" target=\"_blank\">https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067</a>",
+      "markdown": "# Vidéo Atelier 2 septembre 2022\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nDans cette vidéo réalisée par Nathalie Jauray, les participants partagent leurs idées sur le thème de la rencontre et des pistes pour prolonger la démarche...\n\n[https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067](https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067)\n"
+    },
+    "es": {
+      "title": "Vídeo Taller 2 de septiembre de 2022",
+      "summary": "En este vídeo producido por Nathalie Jauray, los participantes comparten sus ideas sobre el tema del encuentro y las vías para prolongar el enfoque... https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067",
+      "bodyHtml": "<p>En este vídeo realizado por Nathalie Jauray, los participantes comparten sus ideas sobre el tema del encuentro y proponen pistas para prolongar el proceso...</p>\n<a href=\"https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067\" rel=\"noopener noreferrer\" target=\"_blank\">https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067</a>",
+      "markdown": "# Vídeo Taller 2 de septiembre de 2022\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 1 de noviembre de 2022\n**Autor :** Alain Renk\n**Grupo :** GT Prospective GE2050 comunes y economía contributiva\n\nEn este vídeo realizado por Nathalie Jauray, los participantes comparten sus ideas sobre el tema del encuentro y proponen pistas para prolongar el proceso...\n\n[https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067](https://video.3ddge.ch/videos/watch/7702295e-3468-4c6e-a0c2-dedc5ba27067)\n"
+    }
+  }
 }

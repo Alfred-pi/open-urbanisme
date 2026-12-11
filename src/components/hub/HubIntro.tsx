@@ -1,5 +1,6 @@
 import { Archive, Search, X } from 'lucide-react';
 import { useLanguage } from '../../i18n/LanguageContext';
+import { formatHubDate } from '../../lib/hubHelpers';
 
 export type HubSectionTab = 'resources' | 'events' | 'groups';
 
@@ -25,8 +26,9 @@ export function HubIntro({
   onQueryChange,
   onTabSelect,
 }: HubIntroProps) {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const h = t.hub;
+  const formattedExtractedAt = formatHubDate(extractedAt, extractedAt, lang);
 
   const title =
     activeTab === 'events'
@@ -83,7 +85,7 @@ export function HubIntro({
           <p className="hub-archive-pill">
             <Archive size={14} aria-hidden="true" />
             <span>
-              {h.sourceTag} · <strong>{extractedAt}</strong>
+              {h.sourceTag} · <strong>{formattedExtractedAt}</strong>
             </span>
           </p>
         </div>

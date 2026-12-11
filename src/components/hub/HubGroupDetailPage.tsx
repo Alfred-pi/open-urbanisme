@@ -1,7 +1,8 @@
-import { ArrowLeft, ExternalLink, Filter, Users } from 'lucide-react';
-import { useEffect } from 'react';
+import { ArrowLeft, ExternalLink, Filter, Languages, Users } from 'lucide-react';
+import { useEffect, useState } from 'react';
 import { useLanguage } from '../../i18n/LanguageContext';
 import { resolveAssetUrl, rewriteBodyMediaUrls } from '../../lib/hubHelpers';
+import { getLocalizedGroupFields } from '../../lib/hubI18n';
 import { navigateToHash } from '../../lib/router';
 import type { HubFacetGroup, HubIndexData } from '../../types/hub';
 import { EventCard, ResourceCard } from './HubCards';
@@ -12,8 +13,11 @@ interface HubGroupDetailPageProps {
 }
 
 export function HubGroupDetailPage({ data, slug }: HubGroupDetailPageProps) {
-  const { t } = useLanguage();
+  const { lang: language, t } = useLanguage();
   const h = t.hub;
+  const [originalKey, setOriginalKey] = useState<string | null>(null);
+  const viewKey = `${language}:${slug}`;
+  const showOriginal = originalKey === viewKey;
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
@@ -41,6 +45,8 @@ export function HubGroupDetailPage({ data, slug }: HubGroupDetailPageProps) {
   const groupResources = data.resources.filter((r) => r.group?.id === group.id);
   const groupEvents = data.events.filter((e) => e.group?.id === group.id);
   const heroUrl = resolveAssetUrl(group.heroImage);
+  const loc = getLocalizedGroupFields(group, language, showOriginal);
+  const canToggleOriginal = getLocalizedGroupFields(group, language, false).isTranslated;
 
   const handleSelectResourceFacet = (facet: HubFacetGroup, value: string) => {
     navigateToHash(`#/hub?${facet}=${encodeURIComponent(value)}`);
@@ -68,7 +74,7 @@ export function HubGroupDetailPage({ data, slug }: HubGroupDetailPageProps) {
                 <a href="#/hub/groups">{h.tabGroups}</a>
               </li>
               <li>
-                <span>{group.name}</span>
+                <span>{loc.name}</span>
               </li>
             </ol>
           </nav>
@@ -81,7 +87,7 @@ export function HubGroupDetailPage({ data, slug }: HubGroupDetailPageProps) {
               <span>{h.groupBadge}</span>
             </span>
 
-            <h1 className="hub-article__title">{group.name}</h1>
+            <h1 className="hub-article__title">{loc.name}</h1>
 
             <p className="hub-group-hero__stats">
               <span>
@@ -94,16 +100,30 @@ export function HubGroupDetailPage({ data, slug }: HubGroupDetailPageProps) {
               </span>
             </p>
 
-            {group.descriptionHtml ? (
+            {loc.descriptionHtml ? (
               <div
                 className="hub-prose hub-prose--compact"
-                dangerouslySetInnerHTML={{ __html: rewriteBodyMediaUrls(group.descriptionHtml) }}
+                dangerouslySetInnerHTML={{ __html: rewriteBodyMediaUrls(loc.descriptionHtml) }}
               />
             ) : (
-              group.description && <p className="hub-intro__lead">{group.description}</p>
+              loc.description && <p className="hub-intro__lead">{loc.description}</p>
             )}
 
             <div className="hub-actions">
+              {canToggleOriginal && (
+                <button
+                  type="button"
+                  className="hub-btn"
+                  onClick={() => setOriginalKey(showOriginal ? null : viewKey)}
+                >
+                  <Languages size={14} aria-hidden="true" />
+                  <span>
+                    {showOriginal
+                      ? h.viewTranslation
+                      : h.viewOriginal.replace(' ({lang})', '')}
+                  </span>
+                </button>
+              )}
               {groupResources.length > 0 && (
                 <a
                   href={`#/hub?group=${encodeURIComponent(group.id)}`}
@@ -127,7 +147,7 @@ export function HubGroupDetailPage({ data, slug }: HubGroupDetailPageProps) {
 
           {heroUrl && (
             <div className="hub-group-hero__image">
-              <img src={heroUrl} alt={group.name} />
+              <img src={heroUrl} alt={loc.name} />
             </div>
           )}
         </header>
@@ -143,6 +163,7 @@ export function HubGroupDetailPage({ data, slug }: HubGroupDetailPageProps) {
                 <ResourceCard
                   key={item.id}
                   item={item}
+                  groups={data.groups}
                   taxonomies={data.taxonomies}
                   onSelectFacet={handleSelectResourceFacet}
                 />
@@ -162,6 +183,7 @@ export function HubGroupDetailPage({ data, slug }: HubGroupDetailPageProps) {
                 <EventCard
                   key={item.id}
                   item={item}
+                  groups={data.groups}
                   taxonomies={data.taxonomies}
                   onSelectFacet={handleSelectEventFacet}
                 />

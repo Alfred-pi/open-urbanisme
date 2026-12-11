@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2022-11-07",
@@ -36,5 +36,34 @@
       "size": "959.1 Ko"
     }
   ],
-  "markdown": "# The IB Energy Living Labs for decarbonation Innosuisse\n\n**Type :** Documentation projets - Références\n**Date :** 7 novembre 2022\n**Auteur :** Alain Renk\n\nInnovation Booster (IB) or distributed intelligence at the heart of open innovation. By delegating to thematic communities of enthusiasts the research, support and financial backing of radical innovations, the Innosuisse Agency creates the conditions for a successful social and environmental transition.\n\n> Having experienced the IB process with FreeSpace, we can attest to the importance for innovators to integrate communities of diverse people who all understand the risks, power and pleasures of open innovation.\n\n## Pièces jointes\n\n- [Innovation Booster Living Labs for Decarbonation](https://openurbanism.ch/system/files/2022-11/Innovation%20Booster%20LL4D.pdf) (959.1 Ko)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/63*\n"
+  "markdown": "# The IB Energy Living Labs for decarbonation Innosuisse\n\n**Type :** Documentation projets - Références\n**Date :** 7 novembre 2022\n**Auteur :** Alain Renk\n\nInnovation Booster (IB) or distributed intelligence at the heart of open innovation. By delegating to thematic communities of enthusiasts the research, support and financial backing of radical innovations, the Innosuisse Agency creates the conditions for a successful social and environmental transition.\n\n> Having experienced the IB process with FreeSpace, we can attest to the importance for innovators to integrate communities of diverse people who all understand the risks, power and pleasures of open innovation.\n\n## Pièces jointes\n\n- [Innovation Booster Living Labs for Decarbonation](https://openurbanism.ch/system/files/2022-11/Innovation%20Booster%20LL4D.pdf) (959.1 Ko)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/63*\n",
+  "translations": {
+    "en": {
+      "title": "The IB Energy Living Labs for Decarbonation Innosuisse",
+      "summary": "Innovation Booster (IB) or distributed intelligence at the heart of open innovation. By delegating to thematic communities of enthusiasts the research, support and financial backing of radical innovations, the Innosuisse Agency creates the conditions for a…",
+      "bodyHtml": "<p>Innovation Booster (IB) or distributed intelligence at the heart of open innovation. By delegating to thematic communities of enthusiasts the research, support and financial backing of radical innovations, the Innosuisse Agency creates the conditions for a successful social and environmental transition.</p>\n<blockquote>\n<p>Having experienced the IB process with FreeSpace, we can attest to the importance for innovators to integrate communities of diverse people who all understand the risks, power and pleasures of open innovation.</p>\n</blockquote>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-11/Innovation%20Booster%20LL4D.pdf": "Innovation Booster Living Labs for Decarbonation"
+      },
+      "markdown": "# The IB Energy Living Labs for Decarbonation Innosuisse\n\n**Type :** Project documentation & references\n**Date :** 7 November 2022\n**Author :** Alain Renk\n\nInnovation Booster (IB) or distributed intelligence at the heart of open innovation. By delegating to thematic communities of enthusiasts the research, support and financial backing of radical innovations, the Innosuisse Agency creates the conditions for a successful social and environmental transition.\n\n> Having experienced the IB process with FreeSpace, we can attest to the importance for innovators to integrate communities of diverse people who all understand the risks, power and pleasures of open innovation.\n\n## Attachments\n\n- [Innovation Booster Living Labs for Decarbonation](https://openurbanism.ch/system/files/2022-11/Innovation%20Booster%20LL4D.pdf)\n"
+    },
+    "fr": {
+      "title": "Les Living Labs Énergie de l'Innosuisse pour la décarbonation",
+      "summary": "Innovation Booster (IB) ou l'intelligence distribuée au cœur de l'innovation ouverte. En déléguant à des communautés thématiques d'enthousiastes la recherche, le soutien et le financement d'innovations radicales, l'Agence Innosuisse crée les conditions pour…",
+      "bodyHtml": "<p>L’Innosuisse Innovation Booster (IB) ou l’intelligence distribuée au cœur de l’innovation ouverte. En confiant à des communautés thématiques de passionnés la recherche, le soutien et le financement d’innovations radicales, l’Agence Innosuisse crée les conditions pour une transition sociale et environnementale réussie.</p>\n<blockquote>\n<p>Ayant vécu le processus de l’Innosuisse Innovation Booster avec Unlimited Cities, nous pouvons attester de l’importance pour les innovateurs d’intégrer des communautés de personnes diversifiées qui comprennent toutes les risques, le pouvoir et les plaisirs de l’innovation ouverte.</p>\n</blockquote>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-11/Innovation%20Booster%20LL4D.pdf": "Innovation Booster Living Labs for Decarbonation"
+      },
+      "markdown": "# Les Living Labs Énergie de l'Innosuisse pour la décarbonation\n\n**Type :** Documentation projets - Références\n**Date :** 7 novembre 2022\n**Auteur :** Alain Renk\n\nL’Innosuisse Innovation Booster (IB) ou l’intelligence distribuée au cœur de l’innovation ouverte. En confiant à des communautés thématiques de passionnés la recherche, le soutien et le financement d’innovations radicales, l’Agence Innosuisse crée les conditions pour une transition sociale et environnementale réussie.\n\n> Ayant vécu le processus de l’Innosuisse Innovation Booster avec Unlimited Cities, nous pouvons attester de l’importance pour les innovateurs d’intégrer des communautés de personnes diversifiées qui comprennent toutes les risques, le pouvoir et les plaisirs de l’innovation ouverte.\n\n## Pièces jointes\n\n- [Innovation Booster Living Labs for Decarbonation](https://openurbanism.ch/system/files/2022-11/Innovation%20Booster%20LL4D.pdf)\n"
+    },
+    "es": {
+      "title": "Los Living Labs de Energía de Innosuisse para la descarbonización",
+      "summary": "Innovation Booster (IB) o inteligencia distribuida en el corazón de la innovación abierta. Al delegar en comunidades temáticas de entusiastas la investigación, el apoyo y la financiación de innovaciones radicales, la Agencia Innosuisse crea las condiciones para una…",
+      "bodyHtml": "<p>Innovation Booster (IB) o inteligencia distribuida en el corazón de la innovación abierta. Al delegar en comunidades temáticas de entusiastas la investigación, el apoyo y la financiación de innovaciones radicales, la Agencia Innosuisse crea las condiciones para una transición social y ambiental exitosa.</p>\n<blockquote>\n<p>Tras haber experimentado el proceso de IB con FreeSpace, podemos atestiguar la importancia de que los innovadores integren comunidades de personas diversas que comprendan los riesgos, el poder y los placeres de la innovación abierta.</p>\n</blockquote>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-11/Innovation%20Booster%20LL4D.pdf": "Innovation Booster Living Labs for Decarbonation"
+      },
+      "markdown": "# Los Living Labs de Energía de Innosuisse para la descarbonización\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 7 de noviembre de 2022\n**Autor :** Alain Renk\n\nInnovation Booster (IB) o inteligencia distribuida en el corazón de la innovación abierta. Al delegar en comunidades temáticas de entusiastas la investigación, el apoyo y la financiación de innovaciones radicales, la Agencia Innosuisse crea las condiciones para una transición social y ambiental exitosa.\n\n> Tras haber experimentado el proceso de IB con FreeSpace, podemos atestiguar la importancia de que los innovadores integren comunidades de personas diversas que comprendan los riesgos, el poder y los placeres de la innovación abierta.\n\n## Archivos adjuntos\n\n- [Innovation Booster Living Labs for Decarbonation](https://openurbanism.ch/system/files/2022-11/Innovation%20Booster%20LL4D.pdf)\n"
+    }
+  }
 }

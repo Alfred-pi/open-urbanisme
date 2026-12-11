@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
-import { LanguageProvider } from './i18n/LanguageContext';
+import { LanguageProvider, useLanguage } from './i18n/LanguageContext';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { Hero } from './sections/Hero';
@@ -29,7 +29,8 @@ function HubFallback() {
   );
 }
 
-function App() {
+function AppContent() {
+  const { t } = useLanguage();
   const [route, setRoute] = useState<AppRoute>(() => parseRoute(window.location.hash));
 
   useEffect(() => {
@@ -42,7 +43,7 @@ function App() {
 
   useEffect(() => {
     if (route.view === 'home') {
-      document.title = 'Open Urbanisme | Collective Intelligence for Sustainable Planning';
+      document.title = t.meta.homeTitle;
       if (route.anchor) {
         const anchorId = route.anchor;
         requestAnimationFrame(() => {
@@ -55,36 +56,42 @@ function App() {
         window.scrollTo({ top: 0 });
       }
     } else {
-      document.title = 'Hub · Centre de ressources | Open Urbanism Foundation';
+      document.title = t.meta.hubTitle;
     }
-  }, [route]);
+  }, [route, t.meta.homeTitle, t.meta.hubTitle]);
 
   const hubActive = isHubRoute(route);
 
   return (
+    <div className="min-h-screen bg-[var(--color-bg)]">
+      <Navbar isHubActive={hubActive} />
+      <main>
+        {route.view === 'home' ? (
+          <>
+            <Hero />
+            <About />
+            <Approaches />
+            <Trust />
+            <Innovation />
+            <Deployment />
+            <Universities />
+            <Network />
+          </>
+        ) : (
+          <Suspense fallback={<HubFallback />}>
+            <HubRoot route={route} />
+          </Suspense>
+        )}
+      </main>
+      <Footer />
+    </div>
+  );
+}
+
+function App() {
+  return (
     <LanguageProvider>
-      <div className="min-h-screen bg-[var(--color-bg)]">
-        <Navbar isHubActive={hubActive} />
-        <main>
-          {route.view === 'home' ? (
-            <>
-              <Hero />
-              <About />
-              <Approaches />
-              <Trust />
-              <Innovation />
-              <Deployment />
-              <Universities />
-              <Network />
-            </>
-          ) : (
-            <Suspense fallback={<HubFallback />}>
-              <HubRoot route={route} />
-            </Suspense>
-          )}
-        </main>
-        <Footer />
-      </div>
+      <AppContent />
     </LanguageProvider>
   );
 }

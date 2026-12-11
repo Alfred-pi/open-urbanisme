@@ -9,6 +9,7 @@ import {
   tokenizeQuery,
 } from '../../lib/hubFilter';
 import { getLocalizedLabel } from '../../lib/hubHelpers';
+import { getLocalizedGroupFields, getLocalizedGroupName } from '../../lib/hubI18n';
 import {
   buildHubListHash,
   createEmptyFilterState,
@@ -45,7 +46,10 @@ export function HubListPage({ data, activeTab, queryString }: HubListPageProps) 
   const activeGroups = activeTab === 'events' ? EVENT_FACETS : RESOURCE_FACETS;
 
   const items = activeTab === 'events' ? data.events : data.resources;
-  const searchableDocs = useMemo(() => buildSearchableDocs(items), [items]);
+  const searchableDocs = useMemo(
+    () => buildSearchableDocs(items, language, data.groups, data.taxonomies),
+    [items, language, data.groups, data.taxonomies],
+  );
 
   const { filtered, counts } = useMemo(
     () => runHubFilter(searchableDocs, state, activeGroups),
@@ -58,10 +62,13 @@ export function HubListPage({ data, activeTab, queryString }: HubListPageProps) 
     const tokens = tokenizeQuery(state.q);
     if (tokens.length === 0) return data.groups;
     return data.groups.filter((g) => {
-      const hay = normalizeText(`${g.name} ${g.description} ${g.location}`);
+      const loc = getLocalizedGroupFields(g, language);
+      const hay = normalizeText(
+        `${g.name} ${g.description} ${g.location} ${loc.name} ${loc.description} ${loc.location}`,
+      );
       return tokens.every((tok) => hay.includes(tok));
     });
-  }, [activeTab, data.groups, state.q]);
+  }, [activeTab, data.groups, language, state.q]);
 
   const updateState = (next: HubFilterState, replace = false) => {
     const hash = buildHubListHash(activeTab, next);
@@ -148,8 +155,12 @@ export function HubListPage({ data, activeTab, queryString }: HubListPageProps) 
 
     const groupOpts = Array.from(present.group)
       .map((id) => {
-        const grp = data.groups.find((g) => g.id === id) || items.find((i) => i.group?.id === id)?.group;
-        return { value: id, label: grp?.name || id };
+        const grp = data.groups.find((g) => g.id === id);
+        if (grp) {
+          return { value: id, label: getLocalizedGroupFields(grp, language).name };
+        }
+        const ref = items.find((i) => i.group?.id === id)?.group;
+        return { value: id, label: getLocalizedGroupName(data.groups, ref, language) || id };
       })
       .sort((a, b) => a.label.localeCompare(b.label, language));
 
@@ -327,6 +338,7 @@ export function HubListPage({ data, activeTab, queryString }: HubListPageProps) 
                     <EventCard
                       key={item.id}
                       item={item}
+                      groups={data.groups}
                       taxonomies={data.taxonomies}
                       onSelectFacet={handleSelectChipFacet}
                     />
@@ -334,6 +346,7 @@ export function HubListPage({ data, activeTab, queryString }: HubListPageProps) 
                     <ResourceCard
                       key={item.id}
                       item={item}
+                      groups={data.groups}
                       taxonomies={data.taxonomies}
                       onSelectFacet={handleSelectChipFacet}
                     />

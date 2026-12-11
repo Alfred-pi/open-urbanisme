@@ -17,6 +17,11 @@ import {
   getLocalizedLabel,
   resolveAssetUrl,
 } from '../../lib/hubHelpers';
+import {
+  getLocalizedGroupFields,
+  getLocalizedGroupName,
+  getLocalizedItemFields,
+} from '../../lib/hubI18n';
 import type {
   HubFacetGroup,
   HubGroup,
@@ -43,11 +48,12 @@ function TypeGlyph({ typeId }: { typeId: string }) {
 
 interface ResourceCardProps {
   item: HubIndexItem;
+  groups: HubGroup[];
   taxonomies: HubTaxonomies;
   onSelectFacet: (group: HubFacetGroup, value: string) => void;
 }
 
-export function ResourceCard({ item, taxonomies, onSelectFacet }: ResourceCardProps) {
+export function ResourceCard({ item, groups, taxonomies, onSelectFacet }: ResourceCardProps) {
   const { lang: language, t } = useLanguage();
   const h = t.hub;
   const imgUrl = resolveAssetUrl(item.heroImage);
@@ -55,6 +61,8 @@ export function ResourceCard({ item, taxonomies, onSelectFacet }: ResourceCardPr
   const tone = getBadgeTone(item.typeId);
   const dateText = formatHubDate(item.date, item.dateDisplay, language);
   const detailHref = `#/hub/resources/${encodeURIComponent(item.slug)}`;
+  const loc = getLocalizedItemFields(item, language);
+  const groupName = getLocalizedGroupName(groups, item.group, language);
 
   return (
     <li className="hub-card" id={`r-${item.id}`}>
@@ -78,10 +86,10 @@ export function ResourceCard({ item, taxonomies, onSelectFacet }: ResourceCardPr
       </div>
 
       <h3 className="hub-card__title">
-        <a href={detailHref}>{item.title}</a>
+        <a href={detailHref}>{loc.title}</a>
       </h3>
 
-      {item.summary && <p className="hub-card__summary">{item.summary}</p>}
+      {loc.summary && <p className="hub-card__summary">{loc.summary}</p>}
 
       <div className="hub-card__footer">
         {(item.domains.length > 0 || item.themes.length > 0 || item.group || item.attachmentCount > 0) && (
@@ -122,7 +130,7 @@ export function ResourceCard({ item, taxonomies, onSelectFacet }: ResourceCardPr
                   onClick={() => onSelectFacet('group', item.group!.id)}
                 >
                   <Users size={11} aria-hidden="true" />
-                  <span>{item.group.name}</span>
+                  <span>{groupName}</span>
                 </button>
               </li>
             )}
@@ -146,18 +154,21 @@ export function ResourceCard({ item, taxonomies, onSelectFacet }: ResourceCardPr
 
 interface EventCardProps {
   item: HubIndexItem;
+  groups: HubGroup[];
   taxonomies: HubTaxonomies;
   onSelectFacet: (group: HubFacetGroup, value: string) => void;
 }
 
-export function EventCard({ item, taxonomies, onSelectFacet }: EventCardProps) {
+export function EventCard({ item, groups, taxonomies, onSelectFacet }: EventCardProps) {
   const { lang: language, t } = useLanguage();
   const h = t.hub;
   const imgUrl = resolveAssetUrl(item.heroImage);
   const typeText = getLocalizedLabel(item.typeLabel, language);
   const tone = getBadgeTone(item.typeId);
-  const whenText = item.eventDate || formatHubDate(item.date, item.dateDisplay, language);
+  const loc = getLocalizedItemFields(item, language);
+  const whenText = loc.eventDate || formatHubDate(item.date, item.dateDisplay, language);
   const detailHref = `#/hub/events/${encodeURIComponent(item.slug)}`;
+  const groupName = getLocalizedGroupName(groups, item.group, language);
 
   return (
     <li className="hub-card hub-card--event" id={`e-${item.id}`}>
@@ -185,17 +196,17 @@ export function EventCard({ item, taxonomies, onSelectFacet }: EventCardProps) {
       </div>
 
       <h3 className="hub-card__title">
-        <a href={detailHref}>{item.title}</a>
+        <a href={detailHref}>{loc.title}</a>
       </h3>
 
-      {item.location && (
+      {loc.location && (
         <p className="hub-card__where">
           <MapPin size={14} aria-hidden="true" />
-          <span>{item.location}</span>
+          <span>{loc.location}</span>
         </p>
       )}
 
-      {item.summary && <p className="hub-card__summary">{item.summary}</p>}
+      {loc.summary && <p className="hub-card__summary">{loc.summary}</p>}
 
       <div className="hub-card__footer">
         <ul className="hub-chips" aria-label={h.taxonomiesAria}>
@@ -228,7 +239,7 @@ export function EventCard({ item, taxonomies, onSelectFacet }: EventCardProps) {
                 className="hub-chip hub-chip--group"
               >
                 <Users size={11} aria-hidden="true" />
-                <span>{item.group.name}</span>
+                <span>{groupName}</span>
               </a>
             </li>
           )}
@@ -243,10 +254,11 @@ interface GroupCardProps {
 }
 
 export function GroupCard({ group }: GroupCardProps) {
-  const { t } = useLanguage();
+  const { lang: language, t } = useLanguage();
   const h = t.hub;
   const imgUrl = resolveAssetUrl(group.heroImage);
   const href = `#/hub/groups/${encodeURIComponent(group.slug)}`;
+  const loc = getLocalizedGroupFields(group, language);
 
   return (
     <li className="hub-group-card">
@@ -275,11 +287,11 @@ export function GroupCard({ group }: GroupCardProps) {
         </div>
 
         <h3 className="hub-card__title">
-          <a href={href}>{group.name}</a>
+          <a href={href}>{loc.name}</a>
         </h3>
 
-        {group.description && (
-          <p className="hub-card__summary">{group.description}</p>
+        {loc.description && (
+          <p className="hub-card__summary">{loc.description}</p>
         )}
 
         <div className="hub-group-card__foot">

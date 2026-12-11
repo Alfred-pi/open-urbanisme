@@ -20,6 +20,13 @@ export interface HubGroupRef {
   slug: string;
 }
 
+export interface HubGroupTranslation {
+  name: string;
+  description: string;
+  descriptionHtml: string;
+  location: string;
+}
+
 export interface HubGroup {
   id: string;
   slug: string;
@@ -31,6 +38,20 @@ export interface HubGroup {
   sourceUrl: string;
   resourceCount: number;
   eventCount: number;
+  translations?: Partial<Record<Language, HubGroupTranslation>>;
+}
+
+export interface HubIndexItemTranslation {
+  title: string;
+  summary: string;
+  eventDate?: string;
+  location?: string;
+}
+
+export interface HubDetailItemTranslation extends HubIndexItemTranslation {
+  bodyHtml: string;
+  markdown: string;
+  attachments?: Record<string, string>;
 }
 
 export interface HubBaseItem {
@@ -59,12 +80,14 @@ export interface HubBaseItem {
 
 export interface HubIndexItem extends HubBaseItem {
   searchText: string;
+  translations?: Partial<Record<Language, HubIndexItemTranslation>>;
 }
 
 export interface HubDetailItem extends HubBaseItem {
   bodyHtml: string;
   attachments: HubAttachment[];
   markdown: string;
+  translations?: Partial<Record<Language, HubDetailItemTranslation>>;
 }
 
 export interface HubTaxonomies {

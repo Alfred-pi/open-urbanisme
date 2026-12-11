@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2022-11-02",
@@ -26,5 +26,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/62",
   "bodyHtml": "<p>This video summarizes the presentation of the FreeSpace mobility project at Innosuisse's Innovation Booster process, which supports radical innovations in the field of low-carbon mobility with the national thematic network Energy Living Labs for Decarbonization.</p>\n<iframe allowfullscreen=\"\" loading=\"lazy\" src=\"https://player.vimeo.com/video/678719102?h=ec914b49e4\" title=\"Embedded video\"></iframe>",
   "attachments": [],
-  "markdown": "# Video FreeSpace, a New Crossing for the Lake near Geneva\n\n**Type :** Documentation projets - Références\n**Date :** 2 novembre 2022\n**Auteur :** Alain Renk\n\nThis video summarizes the presentation of the FreeSpace mobility project at Innosuisse's Innovation Booster process, which supports radical innovations in the field of low-carbon mobility with the national thematic network Energy Living Labs for Decarbonization.\n\n[Embedded video](https://player.vimeo.com/video/678719102?h=ec914b49e4)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/62*\n"
+  "markdown": "# Video FreeSpace, a New Crossing for the Lake near Geneva\n\n**Type :** Documentation projets - Références\n**Date :** 2 novembre 2022\n**Auteur :** Alain Renk\n\nThis video summarizes the presentation of the FreeSpace mobility project at Innosuisse's Innovation Booster process, which supports radical innovations in the field of low-carbon mobility with the national thematic network Energy Living Labs for Decarbonization.\n\n[Embedded video](https://player.vimeo.com/video/678719102?h=ec914b49e4)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/62*\n",
+  "translations": {
+    "en": {
+      "title": "Video FreeSpace, a New Crossing for the Lake near Geneva",
+      "summary": "This video summarizes the presentation of the FreeSpace mobility project at the Innosuisse Innovation Booster process, which supports radical innovations in the field of low-carbon mobility with the national thematic network Energy Living Labs for…",
+      "bodyHtml": "<p>This video summarizes the presentation of the FreeSpace mobility project at Innosuisse's Innovation Booster process, which supports radical innovations in the field of low-carbon mobility with the national thematic network Energy Living Labs for Decarbonization.</p>\n<iframe allowfullscreen=\"\" loading=\"lazy\" src=\"https://player.vimeo.com/video/678719102?h=ec914b49e4\" title=\"Embedded video\"></iframe>",
+      "markdown": "# Video FreeSpace, a New Crossing for the Lake near Geneva\n\n**Type :** Project documentation & references\n**Date :** 2 November 2022\n**Author :** Alain Renk\n\nThis video summarizes the presentation of the FreeSpace mobility project at Innosuisse's Innovation Booster process, which supports radical innovations in the field of low-carbon mobility with the national thematic network Energy Living Labs for Decarbonization.\n\nhttps://player.vimeo.com/video/678719102?h=ec914b49e4\n"
+    },
+    "fr": {
+      "title": "Vidéo FreeSpace, une nouvelle traversée pour le lac près de Genève",
+      "summary": "Cette vidéo résume la présentation du projet de mobilité FreeSpace dans le cadre du processus Innovation Booster d’Innosuisse, qui soutient des innovations radicales dans le domaine de la mobilité à faible émission de carbone avec le réseau thématique national Energy Living Labs pour…",
+      "bodyHtml": "<p>Cette vidéo résume la présentation du projet FreeSpace Mobility au processus d’<a href=\"https://www.innosuisse.ch\" target=\"_blank\" rel=\"noopener noreferrer\">Innosuisse</a> Innovation Booster, qui soutient les innovations radicales dans le domaine de la mobilité à faible émission de carbone avec le réseau thématique national <a href=\"https://www.citscihelvetia.ch\" target=\"_blank\" rel=\"noopener noreferrer\">CitSciHelvetia</a>.</p>\n<iframe allowfullscreen=\"\" loading=\"lazy\" src=\"https://player.vimeo.com/video/678719102?h=ec914b49e4\" title=\"Embedded video\"></iframe>]",
+      "markdown": "# Vidéo FreeSpace, une nouvelle traversée pour le lac près de Genève\n\n**Type :** Documentation projets - Références\n**Date :** 2 novembre 2022\n**Auteur :** Alain Renk\n\nCette vidéo résume la présentation du projet FreeSpace Mobility au processus d’[Innosuisse](https://www.innosuisse.ch) Innovation Booster, qui soutient les innovations radicales dans le domaine de la mobilité à faible émission de carbone avec le réseau thématique national [CitSciHelvetia](https://www.citscihelvetia.ch).\n\nhttps://player.vimeo.com/video/678719102?h=ec914b49e4\n\n]\n"
+    },
+    "es": {
+      "title": "Video FreeSpace, un nuevo cruce para el lago cerca de Ginebra",
+      "summary": "Este video resume la presentación del proyecto de movilidad FreeSpace en el marco del proceso Innovation Booster de Innosuisse, que apoya innovaciones radicales en el ámbito de la movilidad baja en carbono con la red temática nacional Energy Living Labs para…",
+      "bodyHtml": "<p>Este vídeo resume la presentación del proyecto <strong>FreeSpace</strong> de movilidad en la <a href=\"https://www.innosuisse.ch/\" target=\"_blank\" rel=\"\">Innosuisse</a>, que apoya innovaciones radicales en el ámbito de la movilidad baja en carbono con la red temática nacional <a href=\"https://www.innosuisse.ch/\" target=\"_blank\" rel=\"\">Energy Living Labs for Decarbonization</a>.</p>\n<iframe allowfullscreen=\"\" loading=\"lazy\" src=\"https://player.vimeo.com/video/678719102?h=ec914b49e4\" title=\"Embedded video\"></iframe>]",
+      "markdown": "# Video FreeSpace, un nuevo cruce para el lago cerca de Ginebra\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 2 de noviembre de 2022\n**Autor :** Alain Renk\n\nEste vídeo resume la presentación del proyecto **FreeSpace** de movilidad en la [Innosuisse](https://www.innosuisse.ch/), que apoya innovaciones radicales en el ámbito de la movilidad baja en carbono con la red temática nacional [Energy Living Labs for Decarbonization](https://www.innosuisse.ch/).\n\nhttps://player.vimeo.com/video/678719102?h=ec914b49e4\n\n]\n"
+    }
+  }
 }

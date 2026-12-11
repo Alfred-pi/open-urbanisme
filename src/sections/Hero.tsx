@@ -136,7 +136,7 @@ export function Hero() {
             {[
               { value: '40+', label: t.hero.sites },
               { value: '7B', label: t.hero.continents },
-              { value: '100%', label: 'Open Source' },
+              { value: '100%', label: t.hero.openSource },
             ].map((stat, i) => (
               <motion.div 
                 key={stat.label}
@@ -157,7 +157,7 @@ export function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 1.2 }}
           >
-            <span className="text-xs uppercase tracking-widest text-[var(--color-text-3)]">Scroll</span>
+            <span className="text-xs uppercase tracking-widest text-[var(--color-text-3)]">{t.hero.scroll}</span>
             <motion.div animate={{ y: [0, 8, 0] }} transition={{ duration: 1.5, repeat: Infinity }}>
               <ArrowDown size={20} className="text-[var(--color-text-3)]" />
             </motion.div>

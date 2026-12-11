@@ -48,14 +48,14 @@ export function Footer() {
           <div>
             <p className="text-sm font-semibold mb-4">{t.footer.legal}</p>
             <ul className="space-y-2 text-sm text-[var(--color-text-2)]">
-              <li>CC BY-SA 4.0 (docs)</li>
-              <li>GNU AGPL (software)</li>
+              <li>{t.footer.docsLicense}</li>
+              <li>{t.footer.softwareLicense}</li>
             </ul>
           </div>
         </div>
 
         <div className="pt-8 border-t border-[var(--color-border)] flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-[var(--color-text-3)]">
-          <p>© {new Date().getFullYear()} Fondation Urbanisme Ouvert</p>
+          <p>© {new Date().getFullYear()} {t.footer.orgName}</p>
           <p>{t.footer.geneva}</p>
         </div>
       </div>

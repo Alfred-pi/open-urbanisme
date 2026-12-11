@@ -12,6 +12,7 @@ import {
   FileImage,
   FileSpreadsheet,
   FileText,
+  Languages,
   Link2,
   MapPin,
   Presentation,
@@ -30,6 +31,11 @@ import {
   resolveAssetUrl,
   rewriteBodyMediaUrls,
 } from '../../lib/hubHelpers';
+import {
+  getLocalizedDetailFields,
+  getLocalizedGroupName,
+  getLocalizedItemFields,
+} from '../../lib/hubI18n';
 import type {
   AttachmentKind,
   HubDetailItem,
@@ -80,6 +86,9 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
   const [copiedLink, setCopiedLink] = useState(false);
   const [showColorHero, setShowColorHero] = useState(false);
   const [mdFallback, setMdFallback] = useState(false);
+  const [originalKey, setOriginalKey] = useState<string | null>(null);
+  const viewKey = `${language}:${slug}`;
+  const showOriginal = originalKey === viewKey;
 
   useEffect(() => {
     window.scrollTo({ top: 0 });
@@ -127,15 +136,29 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
   }
 
   const item = detail || summaryItem;
+  const resolvedItem = detail
+    ? getLocalizedDetailFields(detail, language, showOriginal)
+    : getLocalizedItemFields(summaryItem, language, showOriginal);
+  const canToggleOriginal = detail
+    ? getLocalizedDetailFields(detail, language, false).isTranslated
+    : getLocalizedItemFields(summaryItem, language, false).isTranslated;
   const typeText = getLocalizedLabel(item.typeLabel, language);
   const tone = getBadgeTone(item.typeId);
   const formattedDate = formatHubDate(item.date, item.dateDisplay, language);
   const heroImgUrl = resolveAssetUrl(item.heroImage);
-  const renderedBody = detail ? rewriteBodyMediaUrls(detail.bodyHtml) : '';
+  const activeBodyHtml = detail ? (resolvedItem as ReturnType<typeof getLocalizedDetailFields>).bodyHtml : '';
+  const activeMarkdown = detail ? (resolvedItem as ReturnType<typeof getLocalizedDetailFields>).markdown : '';
+  const activeAttachments = detail
+    ? (resolvedItem as ReturnType<typeof getLocalizedDetailFields>).attachments
+    : [];
+  const renderedBody = activeBodyHtml ? rewriteBodyMediaUrls(activeBodyHtml) : '';
+  const localizedGroupName = getLocalizedGroupName(data.groups, item.group, language);
+  const prevTitle = prevItem ? getLocalizedItemFields(prevItem, language).title : '';
+  const nextTitle = nextItem ? getLocalizedItemFields(nextItem, language).title : '';
 
   const handleCopyMarkdown = async () => {
-    if (!detail?.markdown) return;
-    const ok = await copyToClipboard(detail.markdown);
+    if (!activeMarkdown) return;
+    const ok = await copyToClipboard(activeMarkdown);
     if (ok) {
       setCopiedMd(true);
       setTimeout(() => setCopiedMd(false), 2500);
@@ -145,8 +168,8 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
   };
 
   const handleDownloadMarkdown = () => {
-    if (!detail?.markdown) return;
-    downloadMarkdownFile(`${item.slug}.md`, detail.markdown);
+    if (!activeMarkdown) return;
+    downloadMarkdownFile(`${item.slug}-${showOriginal ? item.lang : language}.md`, activeMarkdown);
   };
 
   const handleCopyLink = async () => {
@@ -195,10 +218,14 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
               >
                 {typeText}
               </a>
-              <span className="hub-lang-tag">{item.lang.toUpperCase()}</span>
+              <span className="hub-lang-tag">
+                {resolvedItem.isTranslated
+                  ? h.translatedFrom.replace('{lang}', item.lang.toUpperCase())
+                  : item.lang.toUpperCase()}
+              </span>
             </div>
 
-            <h1 className="hub-article__title">{item.title}</h1>
+            <h1 className="hub-article__title">{resolvedItem.title}</h1>
 
             <dl className="hub-meta-list">
               {item.author && (
@@ -211,22 +238,22 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
                 </div>
               )}
 
-              {(item.eventDate || formattedDate) && (
+              {(resolvedItem.eventDate || formattedDate) && (
                 <div className="hub-meta-item">
                   <dt className="sr-only">{h.metaDate}</dt>
                   <dd>
                     <Calendar size={15} aria-hidden="true" />
-                    <time dateTime={item.date}>{item.eventDate || formattedDate}</time>
+                    <time dateTime={item.date}>{resolvedItem.eventDate || formattedDate}</time>
                   </dd>
                 </div>
               )}
 
-              {item.location && (
+              {resolvedItem.location && (
                 <div className="hub-meta-item">
                   <dt className="sr-only">{h.metaLocation}</dt>
                   <dd>
                     <MapPin size={15} aria-hidden="true" />
-                    <span>{item.location}</span>
+                    <span>{resolvedItem.location}</span>
                   </dd>
                 </div>
               )}
@@ -237,7 +264,7 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
                   <dd>
                     <Users size={15} aria-hidden="true" />
                     <a href={`#/hub/groups/${encodeURIComponent(item.group.slug)}`}>
-                      {item.group.name}
+                      {localizedGroupName}
                     </a>
                   </dd>
                 </div>
@@ -246,10 +273,25 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
 
             {/* Actions bar (matching hub.openbusiness.world) */}
             <div className="hub-actions">
+              {canToggleOriginal && (
+                <button
+                  type="button"
+                  className="hub-btn"
+                  onClick={() => setOriginalKey(showOriginal ? null : viewKey)}
+                >
+                  <Languages size={15} aria-hidden="true" />
+                  <span>
+                    {showOriginal
+                      ? h.viewTranslation
+                      : h.viewOriginal.replace('{lang}', item.lang.toUpperCase())}
+                  </span>
+                </button>
+              )}
+
               <button
                 type="button"
                 className="hub-btn"
-                disabled={!detail?.markdown}
+                disabled={!activeMarkdown}
                 onClick={handleCopyMarkdown}
               >
                 {copiedMd ? <Check size={15} aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
@@ -259,7 +301,7 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
               <button
                 type="button"
                 className="hub-btn"
-                disabled={!detail?.markdown}
+                disabled={!activeMarkdown}
                 onClick={handleDownloadMarkdown}
               >
                 <Download size={15} aria-hidden="true" />
@@ -282,10 +324,10 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
               </a>
             </div>
 
-            {mdFallback && detail?.markdown && (
+            {mdFallback && activeMarkdown && (
               <div className="hub-md-fallback">
                 <p>{h.copyFallbackHint}</p>
-                <textarea readOnly value={detail.markdown} rows={8} onFocus={(e) => e.currentTarget.select()} />
+                <textarea readOnly value={activeMarkdown} rows={8} onFocus={(e) => e.currentTarget.select()} />
               </div>
             )}
           </header>
@@ -295,7 +337,7 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
             <figure className="hub-article__hero">
               <img
                 src={heroImgUrl}
-                alt={item.title}
+                alt={resolvedItem.title}
                 className={showColorHero ? 'is-color' : 'is-bw'}
               />
               <button
@@ -331,14 +373,14 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
           </div>
 
           {/* Attachments section (matching hub.openbusiness.world) */}
-          {detail && detail.attachments.length > 0 && (
+          {activeAttachments.length > 0 && (
             <section className="hub-attachments" aria-labelledby="hub-attachments-heading">
               <h2 id="hub-attachments-heading" className="hub-section-heading">
                 {h.attachmentsHeading}{' '}
-                <span className="hub-section-heading__count">{detail.attachments.length}</span>
+                <span className="hub-section-heading__count">{activeAttachments.length}</span>
               </h2>
               <ul className="hub-attachments__list" role="list">
-                {detail.attachments.map((att) => (
+                {activeAttachments.map((att) => (
                   <li key={att.url}>
                     <a
                       href={att.url}
@@ -413,7 +455,7 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
                         className="hub-chip hub-chip--group"
                       >
                         <Users size={12} aria-hidden="true" />
-                        <span>{item.group.name}</span>
+                        <span>{localizedGroupName}</span>
                       </a>
                     </li>
                   </ul>
@@ -435,7 +477,7 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
                   <ArrowLeft size={14} aria-hidden="true" />
                   <span>{h.newerItem}</span>
                 </span>
-                <span className="hub-pager__title">{prevItem.title}</span>
+                <span className="hub-pager__title">{prevTitle}</span>
               </a>
             ) : (
               <div />
@@ -450,7 +492,7 @@ export function HubDetailPage({ data, kind, slug, backHash }: HubDetailPageProps
                   <span>{h.olderItem}</span>
                   <ArrowRight size={14} aria-hidden="true" />
                 </span>
-                <span className="hub-pager__title">{nextItem.title}</span>
+                <span className="hub-pager__title">{nextTitle}</span>
               </a>
             ) : (
               <div />

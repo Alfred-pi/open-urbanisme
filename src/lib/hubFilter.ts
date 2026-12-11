@@ -1,9 +1,13 @@
+import type { Language } from '../i18n/translations';
 import type {
   HubFacetGroup,
   HubFilterState,
+  HubGroup,
   HubIndexItem,
   HubSortOrder,
+  HubTaxonomies,
 } from '../types/hub';
+import { getLocalizedGroupName, getLocalizedItemFields } from './hubI18n.ts';
 
 const SINGLE_VALUE_GROUPS: ReadonlySet<HubFacetGroup> = new Set(['type', 'year', 'lang', 'group']);
 
@@ -36,20 +40,53 @@ export function tokenizeQuery(q: string): string[] {
   return n ? n.split(' ') : [];
 }
 
-export function buildSearchableDocs(items: HubIndexItem[]): SearchableDoc[] {
-  return items.map((item) => ({
-    item,
-    sortTitle: normalizeText(item.title).replace(/^[^a-z0-9]+/, ''),
-    haystack: normalizeText(item.searchText || item.title),
-    facets: {
-      type: item.typeId ? [item.typeId] : [],
-      domain: item.domains,
-      theme: item.themes,
-      group: item.group ? [item.group.id] : [],
-      lang: item.lang ? [item.lang] : [],
-      year: item.year ? [item.year] : [],
-    },
-  }));
+export function buildSearchableDocs(
+  items: HubIndexItem[],
+  lang?: Language,
+  groups?: HubGroup[],
+  taxonomies?: HubTaxonomies,
+): SearchableDoc[] {
+  return items.map((item) => {
+    const loc = lang ? getLocalizedItemFields(item, lang) : null;
+    const displayTitle = loc ? loc.title : item.title;
+    const extraParts: string[] = [item.searchText || item.title];
+
+    if (lang) {
+      if (loc) {
+        extraParts.push(loc.title, loc.summary, loc.eventDate, loc.location);
+      }
+      if (item.typeLabel?.[lang]) {
+        extraParts.push(item.typeLabel[lang]);
+      }
+      if (item.group && groups) {
+        extraParts.push(getLocalizedGroupName(groups, item.group, lang));
+      }
+      if (taxonomies) {
+        for (const did of item.domains) {
+          const lbl = taxonomies.domains[did]?.[lang];
+          if (lbl) extraParts.push(lbl);
+        }
+        for (const tid of item.themes) {
+          const lbl = taxonomies.themes[tid]?.[lang];
+          if (lbl) extraParts.push(lbl);
+        }
+      }
+    }
+
+    return {
+      item,
+      sortTitle: normalizeText(displayTitle).replace(/^[^a-z0-9]+/, ''),
+      haystack: normalizeText(extraParts.filter(Boolean).join(' ')),
+      facets: {
+        type: item.typeId ? [item.typeId] : [],
+        domain: item.domains,
+        theme: item.themes,
+        group: item.group ? [item.group.id] : [],
+        lang: item.lang ? [item.lang] : [],
+        year: item.year ? [item.year] : [],
+      },
+    };
+  });
 }
 
 function matchesFacetGroup(doc: SearchableDoc, group: HubFacetGroup, selected: string[]): boolean {

@@ -7,7 +7,7 @@
   "typeLabel": {
     "fr": "Discussion ouverte",
     "en": "Open discussion",
-    "es": "Open discussion"
+    "es": "Discusión abierta"
   },
   "author": "Alain Renk",
   "date": "2026-09-07",
@@ -26,5 +26,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/187",
   "bodyHtml": "<p>This page will provide access to information relating to the 2026 OLLD.</p>\n<p><a href=\"https://enoll.org/events/openlivinglab-days-2026/\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Open Living Lab Days by ENoLL\">https://enoll.org/events/openlivinglab-days-2026/</a></p>",
   "attachments": [],
-  "markdown": "# OLLD_26\n\n**Type :** Discussion ouverte\n**Date :** 7 septembre 2026\n**Auteur :** Alain Renk\n\nThis page will provide access to information relating to the 2026 OLLD.\n\n[https://enoll.org/events/openlivinglab-days-2026/](https://enoll.org/events/openlivinglab-days-2026/)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/187*\n"
+  "markdown": "# OLLD_26\n\n**Type :** Discussion ouverte\n**Date :** 7 septembre 2026\n**Auteur :** Alain Renk\n\nThis page will provide access to information relating to the 2026 OLLD.\n\n[https://enoll.org/events/openlivinglab-days-2026/](https://enoll.org/events/openlivinglab-days-2026/)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/187*\n",
+  "translations": {
+    "en": {
+      "title": "OLLD_26",
+      "summary": "This page will provide access to information relating to the 2026 OLLD. https://enoll.org/events/openlivinglab-days-2026/",
+      "bodyHtml": "<p>This page will provide access to information relating to the 2026 OLLD.</p>\n<p><a href=\"https://enoll.org/events/openlivinglab-days-2026/\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Open Living Lab Days by ENoLL\">https://enoll.org/events/openlivinglab-days-2026/</a></p>",
+      "markdown": "# OLLD_26\n\n**Type :** Open discussion\n**Date :** 7 September 2026\n**Author :** Alain Renk\n\nThis page will provide access to information relating to the 2026 OLLD.\n\n[https://enoll.org/events/openlivinglab-days-2026/](https://enoll.org/events/openlivinglab-days-2026/)\n"
+    },
+    "fr": {
+      "title": "OLLD_26",
+      "summary": "Cette page donnera accès aux informations relatives à l'OLLD 2026. https://enoll.org/events/openlivinglab-days-2026/",
+      "bodyHtml": "<p>Cette page vous donnera accès aux informations relatives aux OLLD 2026.</p>\n<p><a href=\"https://enoll.org/events/openlivinglab-days-2026/\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Open Living Lab Days by ENoLL\">https://enoll.org/events/openlivinglab-days-2026/</a></p>",
+      "markdown": "# OLLD_26\n\n**Type :** Discussion ouverte\n**Date :** 7 septembre 2026\n**Auteur :** Alain Renk\n\nCette page vous donnera accès aux informations relatives aux OLLD 2026.\n\n[https://enoll.org/events/openlivinglab-days-2026/](https://enoll.org/events/openlivinglab-days-2026/)\n"
+    },
+    "es": {
+      "title": "OLLD_26",
+      "summary": "Esta página proporcionará acceso a la información relativa al OLLD 2026. https://enoll.org/events/openlivinglab-days-2026/",
+      "bodyHtml": "<p>Esta página proporcionará acceso a información relacionada con el OLLD 2026.</p>\n<p><a href=\"https://enoll.org/events/openlivinglab-days-2026/\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Open Living Lab Days by ENoLL\">https://enoll.org/events/openlivinglab-days-2026/</a></p>",
+      "markdown": "# OLLD_26\n\n**Tipo :** Discusión abierta\n**Fecha :** 7 de septiembre de 2026\n**Autor :** Alain Renk\n\nEsta página proporcionará acceso a información relacionada con el OLLD 2026.\n\n[https://enoll.org/events/openlivinglab-days-2026/](https://enoll.org/events/openlivinglab-days-2026/)\n"
+    }
+  }
 }
