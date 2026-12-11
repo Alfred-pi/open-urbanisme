@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2024-06-09",
@@ -38,5 +38,34 @@
       "size": "7.36 Mo"
     }
   ],
-  "markdown": "# Affiches Parc Libellule TEST @FESTIJOVIAL\n\n**Type :** Documentation projets - Références\n**Date :** 9 juin 2024\n**Auteur :** Alain Renk\n**Groupe :** TEST Transition Écologique et Sociale sur le Territoire\n\n> Pour la troisième édition du Festijovial, les projets de l'expérimentation TEST étaient présentés, avec le Parc des Libellules et la Ferme en Ville...\n> \n> \n> \n> \n> En pièce jointe les affiches du projet Parc des Libellules @Test\n\n![Affiches](hub-media/images/n137-inline-1-3ff2e536d2.webp)\n\n![Préparation par Boris](hub-media/images/n137-inline-2-ea7e24944e.webp)\n\n![et Youri](hub-media/images/n137-inline-3-2438d2f9b3.webp)\n\n## Pièces jointes\n\n- [Les affiches Parc Libellules @Festijovial](https://openurbanism.ch/system/files/2024-06/Affiches%20Festijoval%209M_0.pdf) (7.36 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/137*\n"
+  "markdown": "# Affiches Parc Libellule TEST @FESTIJOVIAL\n\n**Type :** Documentation projets - Références\n**Date :** 9 juin 2024\n**Auteur :** Alain Renk\n**Groupe :** TEST Transition Écologique et Sociale sur le Territoire\n\n> Pour la troisième édition du Festijovial, les projets de l'expérimentation TEST étaient présentés, avec le Parc des Libellules et la Ferme en Ville...\n> \n> \n> \n> \n> En pièce jointe les affiches du projet Parc des Libellules @Test\n\n![Affiches](hub-media/images/n137-inline-1-3ff2e536d2.webp)\n\n![Préparation par Boris](hub-media/images/n137-inline-2-ea7e24944e.webp)\n\n![et Youri](hub-media/images/n137-inline-3-2438d2f9b3.webp)\n\n## Pièces jointes\n\n- [Les affiches Parc Libellules @Festijovial](https://openurbanism.ch/system/files/2024-06/Affiches%20Festijoval%209M_0.pdf) (7.36 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/137*\n",
+  "translations": {
+    "en": {
+      "title": "Posters for Parc Libellule TEST @FESTIJOVIAL",
+      "summary": "For the third edition of Festijovial, the projects from the TEST experimentation were presented, including Parc des Libellules and Ferme en Ville... Attached are the posters for the Parc Libellule TEST project",
+      "bodyHtml": "<blockquote>\n<p>For the third edition of the Festijovial, the projects from the TEST experimentation were presented, including Parc des Libellules and Ferme en Ville...</p>\n<p>Attached are the posters for the Parc des Libellules @Test project</p>\n</blockquote>\n<p><img alt=\"Affiches\" loading=\"lazy\" src=\"hub-media/images/n137-inline-1-3ff2e536d2.webp\"/></p>\n<p><img alt=\"Préparation par Boris\" loading=\"lazy\" src=\"hub-media/images/n137-inline-2-ea7e24944e.webp\"/></p>\n<p><img alt=\"et Youri\" loading=\"lazy\" src=\"hub-media/images/n137-inline-3-2438d2f9b3.webp\"/></p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-06/Affiches%20Festijoval%209M_0.pdf": "Posters for Parc Libellules @Festijovial"
+      },
+      "markdown": "# Posters for Parc Libellule TEST @FESTIJOVIAL\n\n**Type :** Project documentation & references\n**Date :** 9 June 2024\n**Author :** Alain Renk\n**Group :** TEST Ecological and Social Transition in the Territory\n\n> For the third edition of the Festijovial, the projects from the TEST experimentation were presented, including Parc des Libellules and Ferme en Ville... Attached are the posters for the Parc des Libellules @Test project\n\n![Affiches](hub-media/images/n137-inline-1-3ff2e536d2.webp)\n\n![Préparation par Boris](hub-media/images/n137-inline-2-ea7e24944e.webp)\n\n![et Youri](hub-media/images/n137-inline-3-2438d2f9b3.webp)\n\n## Attachments\n\n- [Posters for Parc Libellules @Festijovial](https://openurbanism.ch/system/files/2024-06/Affiches%20Festijoval%209M_0.pdf)\n"
+    },
+    "fr": {
+      "title": "Affiches Parc Libellule TEST @FESTIJOVIAL",
+      "summary": "Pour la troisième édition du Festijovial, les projets de l'expérimentation TEST étaient présentés, avec le Parc des Libellules et la Ferme en Ville... En pièce jointe les affiches du projet Parc des Libellules @Test",
+      "bodyHtml": "<blockquote>\n<p>Pour la troisième édition du Festijovial, les projets de l'expérimentation TEST étaient présentés, avec le Parc des Libellules et la Ferme en Ville...</p>\n<p>En pièce jointe les affiches du projet Parc des Libellules @Test</p>\n</blockquote>\n<p><img alt=\"Affiches\" loading=\"lazy\" src=\"hub-media/images/n137-inline-1-3ff2e536d2.webp\"/></p>\n<p><img alt=\"Préparation par Boris\" loading=\"lazy\" src=\"hub-media/images/n137-inline-2-ea7e24944e.webp\"/></p>\n<p><img alt=\"et Youri\" loading=\"lazy\" src=\"hub-media/images/n137-inline-3-2438d2f9b3.webp\"/></p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-06/Affiches%20Festijoval%209M_0.pdf": "Les affiches Parc Libellules @Festijovial"
+      },
+      "markdown": "# Affiches Parc Libellule TEST @FESTIJOVIAL\n\n**Type :** Documentation projets - Références\n**Date :** 9 juin 2024\n**Auteur :** Alain Renk\n**Groupe :** TEST Transition Écologique et Sociale sur le Territoire\n\n> Pour la troisième édition du Festijovial, les projets de l'expérimentation TEST étaient présentés, avec le Parc des Libellules et la Ferme en Ville... En pièce jointe les affiches du projet Parc des Libellules @Test\n\n![Affiches](hub-media/images/n137-inline-1-3ff2e536d2.webp)\n\n![Préparation par Boris](hub-media/images/n137-inline-2-ea7e24944e.webp)\n\n![et Youri](hub-media/images/n137-inline-3-2438d2f9b3.webp)\n\n## Pièces jointes\n\n- [Les affiches Parc Libellules @Festijovial](https://openurbanism.ch/system/files/2024-06/Affiches%20Festijoval%209M_0.pdf)\n"
+    },
+    "es": {
+      "title": "Carteles del Parc Libellule TEST @FESTIJOVIAL",
+      "summary": "En la tercera edición de Festijovial, se presentaron los proyectos de la experimentación TEST, incluyendo el Parc des Libellules y la Ferme en Ville... Adjunto los carteles del proyecto Parc des Libellules @Test",
+      "bodyHtml": "<blockquote>\n<p>Para la tercera edición del Festijovial, se presentaron los proyectos de la experimentación TEST, con el Parc Libellule y la Ferme en Ville...</p>\n<p>Adjunto, las carteles del proyecto Parc Libellule @Test</p>\n</blockquote>\n<p><img alt=\"Affiches\" loading=\"lazy\" src=\"hub-media/images/n137-inline-1-3ff2e536d2.webp\"/></p>\n<p><img alt=\"Préparation par Boris\" loading=\"lazy\" src=\"hub-media/images/n137-inline-2-ea7e24944e.webp\"/></p>\n<p><img alt=\"et Youri\" loading=\"lazy\" src=\"hub-media/images/n137-inline-3-2438d2f9b3.webp\"/>]",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-06/Affiches%20Festijoval%209M_0.pdf": "Los carteles del Parc Libellules @Festijovial"
+      },
+      "markdown": "# Carteles del Parc Libellule TEST @FESTIJOVIAL\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 9 de junio de 2024\n**Autor :** Alain Renk\n**Grupo :** TEST Transición Ecológica y Social en el Territorio\n\n> Para la tercera edición del Festijovial, se presentaron los proyectos de la experimentación TEST, con el Parc Libellule y la Ferme en Ville... Adjunto, las carteles del proyecto Parc Libellule @Test\n\n![Affiches](hub-media/images/n137-inline-1-3ff2e536d2.webp)\n\n![Préparation par Boris](hub-media/images/n137-inline-2-ea7e24944e.webp)\n\n![et Youri](hub-media/images/n137-inline-3-2438d2f9b3.webp)\n\n]\n\n## Archivos adjuntos\n\n- [Los carteles del Parc Libellules @Festijovial](https://openurbanism.ch/system/files/2024-06/Affiches%20Festijoval%209M_0.pdf)\n"
+    }
+  }
 }

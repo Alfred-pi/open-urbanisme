@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2025-02-13",
@@ -30,5 +30,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/158",
   "bodyHtml": "<blockquote>\n<p>Category <strong>Surface</strong></p>\n</blockquote>\n<p>27 png files on transparent background for Unlimited Cities alpha1.0</p>",
   "attachments": [],
-  "markdown": "# UC_alpha1.0 Surface Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Category **Surface**\n\n27 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/158*\n"
+  "markdown": "# UC_alpha1.0 Surface Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Category **Surface**\n\n27 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/158*\n",
+  "translations": {
+    "en": {
+      "title": "UC_alpha1.0 Surface Items png",
+      "summary": "Category Surface 27 png files on transparent background for Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Category <strong>Surface</strong></p>\n</blockquote>\n<p>27 PNG files on transparent background for Unlimited Cities alpha1.0</p>",
+      "markdown": "# UC_alpha1.0 Surface Items png\n\n**Type :** Project documentation & references\n**Date :** 13 February 2025\n**Author :** Alain Renk\n**Group :** Unlimited Cities UC_alpha1.0\n\n> Category **Surface**\n\n27 PNG files on transparent background for Unlimited Cities alpha1.0\n"
+    },
+    "fr": {
+      "title": "Éléments de surface UC_alpha1.0 png",
+      "summary": "Catégorie Éléments de surface 27 fichiers png sur fond transparent pour Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Catégorie <strong>Surface</strong></p>\n</blockquote>\n<p>27 fichiers png sur fond transparent pour Unlimited Cities alpha1.0</p>",
+      "markdown": "# Éléments de surface UC_alpha1.0 png\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Catégorie **Surface**\n\n27 fichiers png sur fond transparent pour Unlimited Cities alpha1.0\n"
+    },
+    "es": {
+      "title": "Elementos de superficie UC_alpha1.0 png",
+      "summary": "Categoría Elementos de superficie 27 archivos png con fondo transparente para Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Categoría <strong>Surface</strong></p>\n</blockquote>\n<p>27 archivos png con fondo transparente para Unlimited Cities alpha1.0</p>",
+      "markdown": "# Elementos de superficie UC_alpha1.0 png\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 13 de febrero de 2025\n**Autor :** Alain Renk\n**Grupo :** Unlimited Cities UC_alpha1.0\n\n> Categoría **Surface**\n\n27 archivos png con fondo transparente para Unlimited Cities alpha1.0\n"
+    }
+  }
 }

@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2024-03-27",
@@ -52,5 +52,40 @@
       "size": "62.65 Ko"
     }
   ],
-  "markdown": "# Jour_1 (mardi), > affiches/canevas arbre/solution flash/Canvas équipes\n\n**Type :** Documentation projets - Références\n**Date :** 27 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\n> Mardi 26 mars 2024, première après midi consacré à la culture des communs et aux nouveaux modèles d'affaires associés, à la découverte du jeu sérieux I4Citizens présenté par Laura.\n\nVoir ci-dessous la documentation de cette journée (en CC BY SA 4.0) ;\n\n1. les affiches,\n2. le canevas pour l'exploration des problèmes avec l'**arbre racines feuilles**\n3. le canevas pour l'**énoncé solution flash**\n\n![prog](hub-media/images/n128-inline-1-fc4adb435b.webp)\n\nJour 1 ​​​​​\n\n## Pièces jointes\n\n- [Affiches](https://openurbanism.ch/system/files/2024-03/Affiches%20Open%20Lab%20Days.pdf) (662.5 Ko)\n- [Arbre](https://openurbanism.ch/system/files/2024-03/Tree%204%20Teams.pdf) (1.02 Mo)\n- [Solution Flash](https://openurbanism.ch/system/files/2024-03/Enonc%C3%A9%20solution%20Flash_0.pdf) (62.65 Ko)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/128*\n"
+  "markdown": "# Jour_1 (mardi), > affiches/canevas arbre/solution flash/Canvas équipes\n\n**Type :** Documentation projets - Références\n**Date :** 27 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\n> Mardi 26 mars 2024, première après midi consacré à la culture des communs et aux nouveaux modèles d'affaires associés, à la découverte du jeu sérieux I4Citizens présenté par Laura.\n\nVoir ci-dessous la documentation de cette journée (en CC BY SA 4.0) ;\n\n1. les affiches,\n2. le canevas pour l'exploration des problèmes avec l'**arbre racines feuilles**\n3. le canevas pour l'**énoncé solution flash**\n\n![prog](hub-media/images/n128-inline-1-fc4adb435b.webp)\n\nJour 1 ​​​​​\n\n## Pièces jointes\n\n- [Affiches](https://openurbanism.ch/system/files/2024-03/Affiches%20Open%20Lab%20Days.pdf) (662.5 Ko)\n- [Arbre](https://openurbanism.ch/system/files/2024-03/Tree%204%20Teams.pdf) (1.02 Mo)\n- [Solution Flash](https://openurbanism.ch/system/files/2024-03/Enonc%C3%A9%20solution%20Flash_0.pdf) (62.65 Ko)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/128*\n",
+  "translations": {
+    "en": {
+      "title": "Day 1 (Tuesday), > posters/canvas tree/solution flash/Team canvases",
+      "summary": "Tuesday, 26 March 2024, first afternoon dedicated to the culture of urban commons and associated business models, and the discovery of the serious game I4Citizens presented by Laura. See below the documentation for this day (in CC BY SA 4.0); the…",
+      "bodyHtml": "<blockquote>\n<p>Tuesday 26 March 2024, first afternoon dedicated to the culture of commons and associated business models, to discover the serious game I4Citizens presented by Laura.</p>\n</blockquote>\n<p>See below the documentation for this day (in CC BY SA 4.0);</p>\n<ol>\n<li>the posters,</li>\n<li>the template for exploring problems with the <strong>root cause analysis</strong></li>\n<li>the template for the <strong>solution statement flash</strong></li>\n</ol>\n\n<figure>\n<img alt=\"prog\" loading=\"lazy\" src=\"hub-media/images/n128-inline-1-fc4adb435b.webp\"/>\n<figcaption>Day 1</figcaption>\n</figure>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-03/Affiches%20Open%20Lab%20Days.pdf": "Posters",
+        "https://openurbanism.ch/system/files/2024-03/Tree%204%20Teams.pdf": "Tree",
+        "https://openurbanism.ch/system/files/2024-03/Enonc%C3%A9%20solution%20Flash_0.pdf": "Solution Flash"
+      },
+      "markdown": "# Day 1 (Tuesday), > posters/canvas tree/solution flash/Team canvases\n\n**Type :** Project documentation & references\n**Date :** 27 March 2024\n**Author :** Alain Renk\n**Group :** Open Lab Days Geneva Group\n\n> Tuesday 26 March 2024, first afternoon dedicated to the culture of commons and associated business models, to discover the serious game I4Citizens presented by Laura.\n\nSee below the documentation for this day (in CC BY SA 4.0);\n\n- the posters,\n\n- the template for exploring problems with the **root cause analysis**\n\n- the template for the **solution statement flash**\n\n![prog](hub-media/images/n128-inline-1-fc4adb435b.webp)\n\nDay 1\n\n## Attachments\n\n- [Posters](https://openurbanism.ch/system/files/2024-03/Affiches%20Open%20Lab%20Days.pdf)\n- [Tree](https://openurbanism.ch/system/files/2024-03/Tree%204%20Teams.pdf)\n- [Solution Flash](https://openurbanism.ch/system/files/2024-03/Enonc%C3%A9%20solution%20Flash_0.pdf)\n"
+    },
+    "fr": {
+      "title": "Jour 1 (mardi), > affiches/canevas arbre/solution flash/Canvas équipes",
+      "summary": "Mardi 26 mars 2024, première après-midi consacrée à la culture des communs urbains et aux nouveaux modèles d'affaires associés, ainsi qu'à la découverte du jeu sérieux I4Citizens présenté par Laura. Voir ci-dessous la documentation de cette journée (en CC BY SA 4.0); les…",
+      "bodyHtml": "<blockquote>\n<p>Mardi 26 mars 2024, première après midi consacré à la culture des communs et aux nouveaux modèles d'affaires associés, à la découverte du jeu sérieux I4Citizens présenté par Laura.</p>\n</blockquote>\n<p>Voir ci-dessous la documentation de cette journée (en CC BY SA 4.0) ;</p>\n<ol>\n<li>les affiches,</li>\n<li>le canevas pour l'exploration des problèmes avec l'<strong>arbre racines feuilles</strong></li>\n<li>le canevas pour l'<strong>énoncé solution flash </strong></li>\n</ol>\n\n<figure>\n<img alt=\"prog\" loading=\"lazy\" src=\"hub-media/images/n128-inline-1-fc4adb435b.webp\"/>\n<figcaption>Jour 1 ​​​​​</figcaption>\n</figure>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-03/Affiches%20Open%20Lab%20Days.pdf": "Affiches",
+        "https://openurbanism.ch/system/files/2024-03/Tree%204%20Teams.pdf": "Arbre",
+        "https://openurbanism.ch/system/files/2024-03/Enonc%C3%A9%20solution%20Flash_0.pdf": "Solution Flash"
+      },
+      "markdown": "# Jour 1 (mardi), > affiches/canevas arbre/solution flash/Canvas équipes\n\n**Type :** Documentation projets - Références\n**Date :** 27 mars 2024\n**Auteur :** Alain Renk\n**Groupe :** Groupe Open Lab Days Geneva\n\n> Mardi 26 mars 2024, première après midi consacré à la culture des communs et aux nouveaux modèles d'affaires associés, à la découverte du jeu sérieux I4Citizens présenté par Laura.\n\nVoir ci-dessous la documentation de cette journée (en CC BY SA 4.0) ;\n\n- les affiches,\n\n- le canevas pour l'exploration des problèmes avec l'**arbre racines feuilles**\n\n- le canevas pour l'**énoncé solution flash **\n\n![prog](hub-media/images/n128-inline-1-fc4adb435b.webp)\n\nJour 1 ​​​​​\n\n## Pièces jointes\n\n- [Affiches](https://openurbanism.ch/system/files/2024-03/Affiches%20Open%20Lab%20Days.pdf)\n- [Arbre](https://openurbanism.ch/system/files/2024-03/Tree%204%20Teams.pdf)\n- [Solution Flash](https://openurbanism.ch/system/files/2024-03/Enonc%C3%A9%20solution%20Flash_0.pdf)\n"
+    },
+    "es": {
+      "title": "Día 1 (martes), > carteles/árbol/solución rápida/Canvas equipos",
+      "summary": "Martes 26 de marzo de 2024, primera tarde dedicada a la cultura de los comunalismos urbanos y a los nuevos modelos de negocio asociados, así como al descubrimiento del juego serio I4Citizens presentado por Laura. Ver abajo la documentación de este día (en CC BY SA 4.0); los…",
+      "bodyHtml": "<blockquote>\n<p>Martes 26 de marzo de 2024, primera tarde dedicada a la cultura de los <a href=\"https://es.wikipedia.org/wiki/Commons\">comunes urbanos</a> y a los nuevos modelos de negocio asociados, al descubrimiento del juego serio <a href=\"https://es.wikipedia.org/wiki/Unlimited_Cities\">Unlimited Cities</a> presentado por Laura.</p>\n</blockquote>\n<p>Ver a continuación la documentación de este día (en <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY SA 4.0</a>):</p>\n<ol>\n<li>los carteles,</li>\n<li>el <a href=\"https://es.wikipedia.org/wiki/Unlimited_Cities\">canvas</a> para la exploración de problemas con el <strong>árbol raíces hojas</strong></li>\n<li>el <a href=\"https://es.wikipedia.org/wiki/Unlimited_Cities\">canvas</a> para el <strong>enunciado solución flash</strong></strong></li>\n</ol>\n\n<figure>\n<img alt=\"prog\" loading=\"lazy\" src=\"hub-media/images/n128-inline-1-fc4adb435b.webp\"/>\n<figcaption>Día 1</figcaption>\n</figure>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2024-03/Affiches%20Open%20Lab%20Days.pdf": "Carteles",
+        "https://openurbanism.ch/system/files/2024-03/Tree%204%20Teams.pdf": "Árbol",
+        "https://openurbanism.ch/system/files/2024-03/Enonc%C3%A9%20solution%20Flash_0.pdf": "Solución rápida"
+      },
+      "markdown": "# Día 1 (martes), > carteles/árbol/solución rápida/Canvas equipos\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 27 de marzo de 2024\n**Autor :** Alain Renk\n**Grupo :** Grupo Open Lab Days Geneva\n\n> Martes 26 de marzo de 2024, primera tarde dedicada a la cultura de los [comunes urbanos](https://es.wikipedia.org/wiki/Commons) y a los nuevos modelos de negocio asociados, al descubrimiento del juego serio [Unlimited Cities](https://es.wikipedia.org/wiki/Unlimited_Cities) presentado por Laura.\n\nVer a continuación la documentación de este día (en [CC BY SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)):\n\n- los carteles,\n\n- el [canvas](https://es.wikipedia.org/wiki/Unlimited_Cities) para la exploración de problemas con el **árbol raíces hojas**\n\n- el [canvas](https://es.wikipedia.org/wiki/Unlimited_Cities) para el **enunciado solución flash**\n\n![prog](hub-media/images/n128-inline-1-fc4adb435b.webp)\n\nDía 1\n\n## Archivos adjuntos\n\n- [Carteles](https://openurbanism.ch/system/files/2024-03/Affiches%20Open%20Lab%20Days.pdf)\n- [Árbol](https://openurbanism.ch/system/files/2024-03/Tree%204%20Teams.pdf)\n- [Solución rápida](https://openurbanism.ch/system/files/2024-03/Enonc%C3%A9%20solution%20Flash_0.pdf)\n"
+    }
+  }
 }

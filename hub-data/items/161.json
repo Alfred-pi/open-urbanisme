@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2025-05-31",
@@ -30,5 +30,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/161",
   "bodyHtml": "",
   "attachments": [],
-  "markdown": "# EntreNou\n\n**Type :** Documentation projets - Références\n**Date :** 31 mai 2025\n**Auteur :** Alain Renk\n\n## Domaines\n\nUrbanisme - Architecture - Aménagement\n\n## Thématiques\n\nÉconomie locale\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/161*\n"
+  "markdown": "# EntreNou\n\n**Type :** Documentation projets - Références\n**Date :** 31 mai 2025\n**Auteur :** Alain Renk\n\n## Domaines\n\nUrbanisme - Architecture - Aménagement\n\n## Thématiques\n\nÉconomie locale\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/161*\n",
+  "translations": {
+    "en": {
+      "title": "EntreNou",
+      "summary": "",
+      "bodyHtml": "",
+      "markdown": "# EntreNou\n\n**Type :** Project documentation & references\n**Date :** 31 May 2025\n**Author :** Alain Renk\n"
+    },
+    "fr": {
+      "title": "EntreNou",
+      "summary": "",
+      "bodyHtml": "",
+      "markdown": "# EntreNou\n\n**Type :** Documentation projets - Références\n**Date :** 31 mai 2025\n**Auteur :** Alain Renk\n"
+    },
+    "es": {
+      "title": "EntreNou",
+      "summary": "",
+      "bodyHtml": "",
+      "markdown": "# EntreNou\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 31 de mayo de 2025\n**Autor :** Alain Renk\n"
+    }
+  }
 }

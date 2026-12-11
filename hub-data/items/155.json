@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2025-02-13",
@@ -30,5 +30,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/155",
   "bodyHtml": "<p>38 png files on transparent background for Unlimited Cities alpha1.0</p>",
   "attachments": [],
-  "markdown": "# UC_alpha1.0 Mobility Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n38 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/155*\n"
+  "markdown": "# UC_alpha1.0 Mobility Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n38 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/155*\n",
+  "translations": {
+    "en": {
+      "title": "UC_alpha1.0 Mobility Items png",
+      "summary": "38 PNG files on transparent background for Unlimited Cities alpha 1.0",
+      "bodyHtml": "<p>38 PNG files on transparent background for Unlimited Cities alpha1.0</p>",
+      "markdown": "# UC_alpha1.0 Mobility Items png\n\n**Type :** Project documentation & references\n**Date :** 13 February 2025\n**Author :** Alain Renk\n**Group :** Unlimited Cities UC_alpha1.0\n\n38 PNG files on transparent background for Unlimited Cities alpha1.0\n"
+    },
+    "fr": {
+      "title": "UC_alpha1.0 Éléments de mobilité png",
+      "summary": "38 fichiers PNG à fond transparent pour Unlimited Cities alpha 1.0",
+      "bodyHtml": "<p>38 fichiers png à fond transparent pour Unlimited Cities alpha1.0</p>",
+      "markdown": "# UC_alpha1.0 Éléments de mobilité png\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n38 fichiers png à fond transparent pour Unlimited Cities alpha1.0\n"
+    },
+    "es": {
+      "title": "UC_alpha1.0 Elementos de movilidad png",
+      "summary": "38 archivos PNG con fondo transparente para Unlimited Cities alpha 1.0",
+      "bodyHtml": "<p>38 archivos png con fondo transparente para Unlimited Cities alpha1.0</p>",
+      "markdown": "# UC_alpha1.0 Elementos de movilidad png\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 13 de febrero de 2025\n**Autor :** Alain Renk\n**Grupo :** Unlimited Cities UC_alpha1.0\n\n38 archivos png con fondo transparente para Unlimited Cities alpha1.0\n"
+    }
+  }
 }

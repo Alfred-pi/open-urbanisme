@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2022-07-18",
@@ -42,5 +42,34 @@
       "size": "67.07 Ko"
     }
   ],
-  "markdown": "# Quel atelier pour le 2 septembre ? Compte-rendu échange du 18 7 2022\n\n**Type :** Documentation projets - Références\n**Date :** 18 juillet 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nFichier collaboratif du compte rendu \n[https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc](https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc)\n\n## Pièces jointes\n\n- [Réunion du 17 7 2022, quel atelier pour le 2 septembre ?](https://openurbanism.ch/system/files/2022-09/FUO_GE2050_notes_atelier_2sept22%20-%20copie.pdf) (67.07 Ko)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/43*\n"
+  "markdown": "# Quel atelier pour le 2 septembre ? Compte-rendu échange du 18 7 2022\n\n**Type :** Documentation projets - Références\n**Date :** 18 juillet 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nFichier collaboratif du compte rendu \n[https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc](https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc)\n\n## Pièces jointes\n\n- [Réunion du 17 7 2022, quel atelier pour le 2 septembre ?](https://openurbanism.ch/system/files/2022-09/FUO_GE2050_notes_atelier_2sept22%20-%20copie.pdf) (67.07 Ko)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/43*\n",
+  "translations": {
+    "en": {
+      "title": "Which workshop for 2 September? Minutes of the exchange on 18 July 2022",
+      "summary": "Collaborative file of the minutes: https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc",
+      "bodyHtml": "Collaborative file of the minutes\n<a href=\"https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc\" rel=\"noopener noreferrer\" target=\"_blank\">https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc</a>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-09/FUO_GE2050_notes_atelier_2sept22%20-%20copie.pdf": "Meeting on 17 July 2022, which workshop for 2 September?"
+      },
+      "markdown": "# Which workshop for 2 September? Minutes of the exchange on 18 July 2022\n\n**Type :** Project documentation & references\n**Date :** 18 July 2022\n**Author :** Alain Renk\n**Group :** GT Prospective GE2050 Commons and Contributive Economy\n\nCollaborative file of the minutes\n[https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc](https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc)\n\n## Attachments\n\n- [Meeting on 17 July 2022, which workshop for 2 September?](https://openurbanism.ch/system/files/2022-09/FUO_GE2050_notes_atelier_2sept22%20-%20copie.pdf)\n"
+    },
+    "fr": {
+      "title": "Quel atelier pour le 2 septembre ? Compte-rendu de l'échange du 18 juillet 2022",
+      "summary": "Fichier collaboratif du compte rendu: https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc",
+      "bodyHtml": "Fichier collaboratif du compte rendu\n<a href=\"https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc\" rel=\"noopener noreferrer\" target=\"_blank\">https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc</a>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-09/FUO_GE2050_notes_atelier_2sept22%20-%20copie.pdf": "Réunion du 17 juillet 2022, quel atelier pour le 2 septembre ?"
+      },
+      "markdown": "# Quel atelier pour le 2 septembre ? Compte-rendu de l'échange du 18 juillet 2022\n\n**Type :** Documentation projets - Références\n**Date :** 18 juillet 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nFichier collaboratif du compte rendu\n[https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc](https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc)\n\n## Pièces jointes\n\n- [Réunion du 17 juillet 2022, quel atelier pour le 2 septembre ?](https://openurbanism.ch/system/files/2022-09/FUO_GE2050_notes_atelier_2sept22%20-%20copie.pdf)\n"
+    },
+    "es": {
+      "title": "¿Qué taller para el 2 de septiembre? Acta del intercambio del 18 de julio de 2022",
+      "summary": "Archivo colaborativo del acta: https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc",
+      "bodyHtml": "Fichier collaboratif del informe\n<a href=\"https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc\" rel=\"noopener noreferrer\" target=\"_blank\">https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc</a>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-09/FUO_GE2050_notes_atelier_2sept22%20-%20copie.pdf": "Reunión del 17 de julio de 2022, ¿qué taller para el 2 de septiembre?"
+      },
+      "markdown": "# ¿Qué taller para el 2 de septiembre? Acta del intercambio del 18 de julio de 2022\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 18 de julio de 2022\n**Autor :** Alain Renk\n**Grupo :** GT Prospective GE2050 comunes y economía contributiva\n\nFichier collaboratif del informe\n[https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc](https://hub.urbanismeouvert.ch/index.php/s/jSg4aq9ByqB9pyc)\n\n## Archivos adjuntos\n\n- [Reunión del 17 de julio de 2022, ¿qué taller para el 2 de septiembre?](https://openurbanism.ch/system/files/2022-09/FUO_GE2050_notes_atelier_2sept22%20-%20copie.pdf)\n"
+    }
+  }
 }

@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2025-02-13",
@@ -30,5 +30,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/154",
   "bodyHtml": "<blockquote>\n<p>Category <strong>Local Life</strong></p>\n</blockquote>\n<p><br/>\n51 png files on transparent background for Unlimited Cities alpha1.0</p>",
   "attachments": [],
-  "markdown": "# UC_alpha1.0 Local Life Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Category **Local Life**\n\n51 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/154*\n"
+  "markdown": "# UC_alpha1.0 Local Life Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Category **Local Life**\n\n51 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/154*\n",
+  "translations": {
+    "en": {
+      "title": "UC_alpha1.0 Local Life Items png",
+      "summary": "Category Local Life 51 PNG files on transparent background for Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Category <strong>Local Life</strong></p>\n</blockquote>\n<p><br/>\n51 PNG files on transparent background for Unlimited Cities alpha1.0</p>",
+      "markdown": "# UC_alpha1.0 Local Life Items png\n\n**Type :** Project documentation & references\n**Date :** 13 February 2025\n**Author :** Alain Renk\n**Group :** Unlimited Cities UC_alpha1.0\n\n> Category **Local Life**\n\n51 PNG files on transparent background for Unlimited Cities alpha1.0\n"
+    },
+    "fr": {
+      "title": "UC_alpha1.0 Local Life Items png",
+      "summary": "51 fichiers PNG Local Life sur fond transparent pour Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Catégorie <strong>Local Life</strong></p>\n</blockquote>\n<p><br/>\n51 fichiers png à fond transparent pour Unlimited Cities alpha1.0</p>",
+      "markdown": "# UC_alpha1.0 Local Life Items png\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Catégorie **Local Life**\n\n51 fichiers png à fond transparent pour Unlimited Cities alpha1.0\n"
+    },
+    "es": {
+      "title": "UC_alpha1.0 Local Life Items png",
+      "summary": "51 archivos PNG Local Life en fondo transparente para Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Categoría <strong>Local Life</strong></p>\n</blockquote>\n<p><br/>\n51 archivos png con fondo transparente para Unlimited Cities alpha1.0</p>",
+      "markdown": "# UC_alpha1.0 Local Life Items png\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 13 de febrero de 2025\n**Autor :** Alain Renk\n**Grupo :** Unlimited Cities UC_alpha1.0\n\n> Categoría **Local Life**\n\n51 archivos png con fondo transparente para Unlimited Cities alpha1.0\n"
+    }
+  }
 }

@@ -6,8 +6,8 @@
   "typeId": "223",
   "typeLabel": {
     "fr": "Atelier contributif",
-    "en": "Atelier contributif",
-    "es": "Atelier contributif"
+    "en": "Contributory workshop",
+    "es": "Taller contributivo"
   },
   "author": "Alain Renk",
   "date": "2022-09-02",
@@ -34,5 +34,31 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/45",
   "bodyHtml": "<p>Voir le compte rendu et les suites</p>",
   "attachments": [],
-  "markdown": "# Atelier du 2 septembre\n\n**Type :** Atelier contributif\n**Date :** 2 septembre 2022 08:30 - 13:00 (CET)\n**Date de l'événement :** 2 septembre 2022 08:30 - 13:00 (CET)\n**Lieu :** Gare des Eaux Vives · Suisse\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nVoir le compte rendu et les suites\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/45*\n"
+  "markdown": "# Atelier du 2 septembre\n\n**Type :** Atelier contributif\n**Date :** 2 septembre 2022 08:30 - 13:00 (CET)\n**Date de l'événement :** 2 septembre 2022 08:30 - 13:00 (CET)\n**Lieu :** Gare des Eaux Vives · Suisse\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nVoir le compte rendu et les suites\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nTransition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/45*\n",
+  "translations": {
+    "en": {
+      "title": "Workshop on 2 September",
+      "summary": "See the minutes and next steps",
+      "eventDate": "2 September 2022 08:30 - 13:00 (CET)",
+      "location": "Gare des Eaux Vives · Switzerland",
+      "bodyHtml": "<p>See the minutes and next steps</p>",
+      "markdown": "# Workshop on 2 September\n\n**Type :** Contributory workshop\n**Date :** 2 September 2022\n**Event date :** 2 September 2022 08:30 - 13:00 (CET)\n**Location :** Gare des Eaux Vives · Switzerland\n**Author :** Alain Renk\n**Group :** GT Prospective GE2050 Commons and Contributive Economy\n\nSee the minutes and next steps\n"
+    },
+    "fr": {
+      "title": "Atelier du 2 septembre",
+      "summary": "Voir le compte rendu et les suites",
+      "eventDate": "2 septembre 2022 08:30 - 13:00 (CET)",
+      "location": "Gare des Eaux Vives · Suisse",
+      "bodyHtml": "<p>Voir le compte rendu et les suites</p>",
+      "markdown": "# Atelier du 2 septembre\n\n**Type :** Atelier contributif\n**Date :** 2 septembre 2022\n**Date de l'événement :** 2 septembre 2022 08:30 - 13:00 (CET)\n**Lieu :** Gare des Eaux Vives · Suisse\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nVoir le compte rendu et les suites\n"
+    },
+    "es": {
+      "title": "Taller del 2 de septiembre",
+      "summary": "Ver el acta y los siguientes pasos",
+      "eventDate": "2 de septiembre de 2022 08:30 - 13:00 (CET)",
+      "location": "Gare des Eaux Vives · Suiza",
+      "bodyHtml": "<p>Ver el acta y los siguientes pasos</p>",
+      "markdown": "# Taller del 2 de septiembre\n\n**Tipo :** Taller contributivo\n**Fecha :** 2 de septiembre de 2022\n**Fecha del evento :** 2 de septiembre de 2022 08:30 - 13:00 (CET)\n**Lugar :** Gare des Eaux Vives · Suiza\n**Autor :** Alain Renk\n**Grupo :** GT Prospective GE2050 comunes y economía contributiva\n\nVer el acta y los siguientes pasos\n"
+    }
+  }
 }

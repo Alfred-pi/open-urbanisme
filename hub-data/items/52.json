@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2022-11-01",
@@ -32,5 +32,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/52",
   "bodyHtml": "<p>N'hésitez pas à compléter la liste.</p>\n<p>Comment rendre la somme d'informations plus accessible ?  Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles partenariats public/communs pour le territoire de Genève. </p>\n<p><a href=\"https://lite.framacalc.org/0i5ftx17ib-9wgw\" rel=\"noopener noreferrer\" target=\"_blank\">https://lite.framacalc.org/0i5ftx17ib-9wgw</a></p>",
   "attachments": [],
-  "markdown": "# Liste des références bibliographiques sur les communs\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nN'hésitez pas à compléter la liste.\n\nComment rendre la somme d'informations plus accessible ?  Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles partenariats public/communs pour le territoire de Genève.\n\n[https://lite.framacalc.org/0i5ftx17ib-9wgw](https://lite.framacalc.org/0i5ftx17ib-9wgw)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/52*\n"
+  "markdown": "# Liste des références bibliographiques sur les communs\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nN'hésitez pas à compléter la liste.\n\nComment rendre la somme d'informations plus accessible ?  Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles partenariats public/communs pour le territoire de Genève.\n\n[https://lite.framacalc.org/0i5ftx17ib-9wgw](https://lite.framacalc.org/0i5ftx17ib-9wgw)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/52*\n",
+  "translations": {
+    "en": {
+      "title": "List of bibliographic references on urban commons",
+      "summary": "Feel free to complete the list. How to make the information more accessible? Probably by creating resources with a perspective on the listed references. A way to bring out insightful publications for potential…",
+      "bodyHtml": "<p>Feel free to add to the list.</p>\n<p>How can we make the sum of information more accessible? Probably by creating resources with a focus on the listed references. A way to bring out insightful publications for possible public/common partnerships for the territory of <strong>Geneva</strong>.</p>\n<p><a href=\"https://lite.framacalc.org/0i5ftx17ib-9wgw\" rel=\"noopener noreferrer\" target=\"_blank\">https://lite.framacalc.org/0i5ftx17ib-9wgw</a></p>",
+      "markdown": "# List of bibliographic references on urban commons\n\n**Type :** Project documentation & references\n**Date :** 1 November 2022\n**Author :** Alain Renk\n**Group :** GT Prospective GE2050 Commons and Contributive Economy\n\nFeel free to add to the list.\n\nHow can we make the sum of information more accessible? Probably by creating resources with a focus on the listed references. A way to bring out insightful publications for possible public/common partnerships for the territory of **Geneva**.\n\n[https://lite.framacalc.org/0i5ftx17ib-9wgw](https://lite.framacalc.org/0i5ftx17ib-9wgw)\n"
+    },
+    "fr": {
+      "title": "Liste des références bibliographiques sur les communs",
+      "summary": "N'hésitez pas à compléter la liste. Comment rendre la somme d'informations plus accessible ? Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles…",
+      "bodyHtml": "<p>N'hésitez pas à compléter la liste.</p>\n<p>Comment rendre la somme d'informations plus accessible ?  Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles partenariats public/communs pour le territoire de Genève. </p>\n<p><a href=\"https://lite.framacalc.org/0i5ftx17ib-9wgw\" rel=\"noopener noreferrer\" target=\"_blank\">https://lite.framacalc.org/0i5ftx17ib-9wgw</a></p>",
+      "markdown": "# Liste des références bibliographiques sur les communs\n\n**Type :** Documentation projets - Références\n**Date :** 1 novembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nN'hésitez pas à compléter la liste.\n\nComment rendre la somme d'informations plus accessible ?  Probablement en créant des ressources avec un point de vue sur les références listées. Un moyen de faire émerger des publications éclairantes pour de possibles partenariats public/communs pour le territoire de Genève. \n\n[https://lite.framacalc.org/0i5ftx17ib-9wgw](https://lite.framacalc.org/0i5ftx17ib-9wgw)\n"
+    },
+    "es": {
+      "title": "Lista de referencias bibliográficas sobre los comunalismos urbanos",
+      "summary": "No dude en completar la lista. ¿Cómo hacer que la suma de información sea más accesible? Probablemente creando recursos con una perspectiva sobre las referencias listadas. Una forma de dar lugar a publicaciones esclarecedoras para posibles…",
+      "bodyHtml": "<p>No dude en completar la lista.</p>\n<p>¿Cómo hacer que la suma de información sea más accesible? Probablemente creando recursos con una perspectiva sobre las referencias listadas. Una forma de dar a luz publicaciones esclarecedoras para posibles alianzas público/comunes en el territorio de <strong>Geneva</strong>.</p>\n<p><a href=\"https://lite.framacalc.org/0i5ftx17ib-9wgw\" rel=\"noopener noreferrer\" target=\"_blank\">https://lite.framacalc.org/0i5ftx17ib-9wgw</a></p>",
+      "markdown": "# Lista de referencias bibliográficas sobre los comunalismos urbanos\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 1 de noviembre de 2022\n**Autor :** Alain Renk\n**Grupo :** GT Prospective GE2050 comunes y economía contributiva\n\nNo dude en completar la lista.\n\n¿Cómo hacer que la suma de información sea más accesible? Probablemente creando recursos con una perspectiva sobre las referencias listadas. Una forma de dar a luz publicaciones esclarecedoras para posibles alianzas público/comunes en el territorio de **Geneva**.\n\n[https://lite.framacalc.org/0i5ftx17ib-9wgw](https://lite.framacalc.org/0i5ftx17ib-9wgw)\n"
+    }
+  }
 }

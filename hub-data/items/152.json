@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2025-02-11",
@@ -26,5 +26,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/152",
   "bodyHtml": "<blockquote>\n<p>Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0 </p>\n</blockquote>\n<p><strong>Unlimited Cities@Multigination </strong></p>\n<ul>\n<li>Integration of Unlimited Cities into the global Multigination process </li>\n<li>Data processing</li>\n</ul>\n\n<p><strong>Unlimited Cities</strong></p>\n<ul>\n<li>Authors + New authors Multigination<br/>\n\tLink to github<br/>\n\tDissemination </li>\n</ul>",
   "attachments": [],
-  "markdown": "# To find out more about Unlimited Cities and the data it collects\n\n**Type :** Documentation projets - Références\n**Date :** 11 février 2025\n**Auteur :** Alain Renk\n\n> Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0\n\n**Unlimited Cities@Multigination**\n\n- Integration of Unlimited Cities into the global Multigination process\n- Data processing\n\n**Unlimited Cities**\n\n- Authors + New authors Multigination  \n\n\tLink to github  \n\n\tDissemination\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/152*\n"
+  "markdown": "# To find out more about Unlimited Cities and the data it collects\n\n**Type :** Documentation projets - Références\n**Date :** 11 février 2025\n**Auteur :** Alain Renk\n\n> Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0\n\n**Unlimited Cities@Multigination**\n\n- Integration of Unlimited Cities into the global Multigination process\n- Data processing\n\n**Unlimited Cities**\n\n- Authors + New authors Multigination  \n\n\tLink to github  \n\n\tDissemination\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/152*\n",
+  "translations": {
+    "en": {
+      "title": "To find out more about Unlimited Cities and the data it collects",
+      "summary": "Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0. Unlimited Cities integration into the global Multigination process. Data processing: Unlimited Cities, Authors + New authors Multigination. Link…",
+      "bodyHtml": "<blockquote>\n<p>Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0 </p>\n</blockquote>\n<p><strong>Unlimited Cities@Multigination </strong></p>\n<ul>\n<li>Integration of Unlimited Cities into the global Multigination process </li>\n<li>Data processing</li>\n</ul>\n\n<p><strong>Unlimited Cities</strong></p>\n<ul>\n<li>Authors + New authors Multigination<br/>\n\tLink to github<br/>\n\tDissemination </li>\n</ul>",
+      "markdown": "# To find out more about Unlimited Cities and the data it collects\n\n**Type :** Project documentation & references\n**Date :** 11 February 2025\n**Author :** Alain Renk\n\n> Will be completed with partner ideas between version alpha_1.0 and version alpha_2_0\n\n**Unlimited Cities@Multigination **\n\n- Integration of Unlimited Cities into the global Multigination process\n\n- Data processing\n\n**Unlimited Cities**\n\n- Authors + New authors Multigination Link to github Dissemination\n"
+    },
+    "fr": {
+      "title": "Pour en savoir plus sur Unlimited Cities et les données qu'il collecte",
+      "summary": "À compléter avec les idées des partenaires entre la version alpha_1.0 et la version alpha_2_0. Intégration d'Unlimited Cities dans le processus global Multigination. Traitement des données : Unlimited Cities, Auteurs + Nouveaux auteurs Multigination. Lien…",
+      "bodyHtml": "<blockquote>\n<p>Seront complétés avec les idées des partenaires entre la version alpha_1.0 et la version alpha_2_0 </p>\n</blockquote>\n<p><strong>Unlimited Cities@Fondation Urbanisme Ouvert </strong></p>\n<ul>\n<li>Intégration de Unlimited Cities dans le processus global de Fondation Urbanisme Ouvert </li>\n<li>Traitement des données</li>\n</ul>\n\n<p><strong>Unlimited Cities</strong></p>\n<ul>\n<li>Auteurs + Nouveaux auteurs Multigination<br/>\n\tLien vers github<br/>\n\tDiffusion </li>\n</ul>",
+      "markdown": "# Pour en savoir plus sur Unlimited Cities et les données qu'il collecte\n\n**Type :** Documentation projets - Références\n**Date :** 11 février 2025\n**Auteur :** Alain Renk\n\n> Seront complétés avec les idées des partenaires entre la version alpha_1.0 et la version alpha_2_0\n\n**Unlimited Cities@Fondation Urbanisme Ouvert **\n\n- Intégration de Unlimited Cities dans le processus global de Fondation Urbanisme Ouvert\n\n- Traitement des données\n\n**Unlimited Cities**\n\n- Auteurs + Nouveaux auteurs Multigination Lien vers github Diffusion\n"
+    },
+    "es": {
+      "title": "Para saber más sobre Unlimited Cities y los datos que recopila",
+      "summary": "Se completará con las ideas de los socios entre la versión alpha_1.0 y la versión alpha_2_0. Integración de Unlimited Cities en el proceso global Multigination. Procesamiento de datos: Unlimited Cities, Autores + Nuevos autores Multigination. Enlace…",
+      "bodyHtml": "<blockquote>\n<p>Se completará con las ideas de los socios entre la versión alpha_1.0 y la versión alpha_2_0 </p>\n</blockquote>\n<p><strong>Unlimited Cities@Multigination </strong></p>\n<ul>\n<li>Integración de Unlimited Cities en el proceso global de Multigination </li>\n<li>Procesamiento de datos</li>\n</ul>\n\n<p><strong>Unlimited Cities</strong></p>\n<ul>\n<li>Autores + Nuevos autores Multigination<br/>\n\tEnlace a github<br/>\n\tDiseminación </li>\n</ul>",
+      "markdown": "# Para saber más sobre Unlimited Cities y los datos que recopila\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 11 de febrero de 2025\n**Autor :** Alain Renk\n\n> Se completará con las ideas de los socios entre la versión alpha_1.0 y la versión alpha_2_0\n\n**Unlimited Cities@Multigination **\n\n- Integración de Unlimited Cities en el proceso global de Multigination\n\n- Procesamiento de datos\n\n**Unlimited Cities**\n\n- Autores + Nuevos autores Multigination Enlace a github Diseminación\n"
+    }
+  }
 }

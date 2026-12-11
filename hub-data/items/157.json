@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2025-02-13",
@@ -30,5 +30,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/157",
   "bodyHtml": "<blockquote>\n<p>Category <strong>Art</strong></p>\n</blockquote>\n<p>19 png files on transparent background for Unlimited Cities alpha1.0</p>",
   "attachments": [],
-  "markdown": "# UC_alpha1.0 Art Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Category **Art**\n\n19 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/157*\n"
+  "markdown": "# UC_alpha1.0 Art Items png.\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Category **Art**\n\n19 png files on transparent background for Unlimited Cities alpha1.0\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/157*\n",
+  "translations": {
+    "en": {
+      "title": "UC_alpha1.0 Art Items PNG",
+      "summary": "Category Art 19 PNG files on transparent background for Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Category <strong>Art</strong></p>\n</blockquote>\n<p>19 PNG files on transparent background for Unlimited Cities alpha1.0</p>",
+      "markdown": "# UC_alpha1.0 Art Items PNG\n\n**Type :** Project documentation & references\n**Date :** 13 February 2025\n**Author :** Alain Renk\n**Group :** Unlimited Cities UC_alpha1.0\n\n> Category **Art**\n\n19 PNG files on transparent background for Unlimited Cities alpha1.0\n"
+    },
+    "fr": {
+      "title": "Articles Art UC_alpha1.0 PNG",
+      "summary": "Catégorie Art 19 fichiers PNG à fond transparent pour Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Catégorie <strong>Art</strong></p>\n</blockquote>\n<p>19 fichiers png sur fond transparent pour Unlimited Cities alpha1.0</p>",
+      "markdown": "# Articles Art UC_alpha1.0 PNG\n\n**Type :** Documentation projets - Références\n**Date :** 13 février 2025\n**Auteur :** Alain Renk\n**Groupe :** Unlimited Cities  UC_alpha1.0\n\n> Catégorie **Art**\n\n19 fichiers png sur fond transparent pour Unlimited Cities alpha1.0\n"
+    },
+    "es": {
+      "title": "Elementos de Arte UC_alpha1.0 PNG",
+      "summary": "Categoría Art 19 archivos PNG con fondo transparente para Unlimited Cities alpha1.0",
+      "bodyHtml": "<blockquote>\n<p>Categoría <strong>Art</strong></p>\n</blockquote>\n<p>19 archivos png con fondo transparente para Unlimited Cities alpha1.0</p>",
+      "markdown": "# Elementos de Arte UC_alpha1.0 PNG\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 13 de febrero de 2025\n**Autor :** Alain Renk\n**Grupo :** Unlimited Cities UC_alpha1.0\n\n> Categoría **Art**\n\n19 archivos png con fondo transparente para Unlimited Cities alpha1.0\n"
+    }
+  }
 }

@@ -7,7 +7,7 @@
   "typeLabel": {
     "fr": "Discussion ouverte",
     "en": "Open discussion",
-    "es": "Open discussion"
+    "es": "Discusión abierta"
   },
   "author": "Alain Renk",
   "date": "2025-05-31",
@@ -26,5 +26,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/160",
   "bodyHtml": "<p>Bonjour à tous,</p>\n<p>Voici quelques informations pour compléter le poster. Nous nous réjouissons de participer ensemble à de futures recherches et de faire progresser les sciences participatives.</p>\n<p><a href=\"mailto:alain.renk@urbanismeouvert.ch\">alain.renk@urbanismeouvert.ch</a> +41 78 216 44 07</p>\n<p>La Fondation a son siège à Vernier dans le canton de Genève, et nous travaillons dans toute la Suisse et ailleurs dans le monde.</p>",
   "attachments": [],
-  "markdown": "# OUF @ CitSciHelvetia25\n\n**Type :** Discussion ouverte\n**Date :** 31 mai 2025\n**Auteur :** Alain Renk\n\nBonjour à tous,\n\nVoici quelques informations pour compléter le poster. Nous nous réjouissons de participer ensemble à de futures recherches et de faire progresser les sciences participatives.\n\n[alain.renk@urbanismeouvert.ch](mailto:alain.renk@urbanismeouvert.ch) +41 78 216 44 07\n\nLa Fondation a son siège à Vernier dans le canton de Genève, et nous travaillons dans toute la Suisse et ailleurs dans le monde.\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/160*\n"
+  "markdown": "# OUF @ CitSciHelvetia25\n\n**Type :** Discussion ouverte\n**Date :** 31 mai 2025\n**Auteur :** Alain Renk\n\nBonjour à tous,\n\nVoici quelques informations pour compléter le poster. Nous nous réjouissons de participer ensemble à de futures recherches et de faire progresser les sciences participatives.\n\n[alain.renk@urbanismeouvert.ch](mailto:alain.renk@urbanismeouvert.ch) +41 78 216 44 07\n\nLa Fondation a son siège à Vernier dans le canton de Genève, et nous travaillons dans toute la Suisse et ailleurs dans le monde.\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/160*\n",
+  "translations": {
+    "en": {
+      "title": "OUF @ CitSciHelvetia25",
+      "summary": "Hello everyone, Here is some information to complete the poster. We look forward to participating together in future research and advancing participatory sciences. alain.renk@urbanismeouvert.ch +41 78 216 44 07 The Foundation has its…",
+      "bodyHtml": "<p>Hello everyone,</p>\n<p>Here is some additional information to complement the poster. We look forward to participating together in future research and advancing participatory sciences.</p>\n<p><a href=\"mailto:alain.renk@urbanismeouvert.ch\">alain.renk@urbanismeouvert.ch</a> +41 78 216 44 07</p>\n<p>The Foundation is based in Vernier in the canton of Geneva, and we work throughout Switzerland and beyond in other parts of the world.</p>",
+      "markdown": "# OUF @ CitSciHelvetia25\n\n**Type :** Open discussion\n**Date :** 31 May 2025\n**Author :** Alain Renk\n\nHello everyone,\n\nHere is some additional information to complement the poster. We look forward to participating together in future research and advancing participatory sciences.\n\n[alain.renk@urbanismeouvert.ch](mailto:alain.renk@urbanismeouvert.ch) +41 78 216 44 07\n\nThe Foundation is based in Vernier in the canton of Geneva, and we work throughout Switzerland and beyond in other parts of the world.\n"
+    },
+    "fr": {
+      "title": "OUF @ CitSciHelvetia25",
+      "summary": "Bonjour à tous, Voici quelques informations pour compléter l'affiche. Nous nous réjouissons de participer ensemble à de futures recherches et de faire progresser les sciences participatives. alain.renk@urbanismeouvert.ch +41 78 216 44 07 La Fondation a son…",
+      "bodyHtml": "<p>Bonjour à tous,</p>\n<p>Voici quelques informations pour compléter le poster. Nous nous réjouissons de participer ensemble à de futures recherches et de faire progresser les sciences participatives.</p>\n<p><a href=\"mailto:alain.renk@urbanismeouvert.ch\">alain.renk@urbanismeouvert.ch</a> +41 78 216 44 07</p>\n<p>La Fondation a son siège à Vernier dans le canton de Genève, et nous travaillons dans toute la Suisse et ailleurs dans le monde.</p>",
+      "markdown": "# OUF @ CitSciHelvetia25\n\n**Type :** Discussion ouverte\n**Date :** 31 mai 2025\n**Auteur :** Alain Renk\n\nBonjour à tous,\n\nVoici quelques informations pour compléter le poster. Nous nous réjouissons de participer ensemble à de futures recherches et de faire progresser les sciences participatives.\n\n[alain.renk@urbanismeouvert.ch](mailto:alain.renk@urbanismeouvert.ch) +41 78 216 44 07\n\nLa Fondation a son siège à Vernier dans le canton de Genève, et nous travaillons dans toute la Suisse et ailleurs dans le monde.\n"
+    },
+    "es": {
+      "title": "OUF @ CitSciHelvetia25",
+      "summary": "Hola a todos, Aquí hay información para completar el póster. Esperamos participar juntos en futuras investigaciones y avanzar en las ciencias participativas. alain.renk@urbanismeouvert.ch +41 78 216 44 07 La Fundación tiene su…",
+      "bodyHtml": "<p>Hola a todos,</p>\n<p>Aquí tenéis algunas informaciones para complementar el póster. Nos alegra participar juntos en futuras investigaciones y avanzar en las ciencias participativas.</p>\n<p><a href=\"mailto:alain.renk@urbanismeouvert.ch\">alain.renk@urbanismeouvert.ch</a> +41 78 216 44 07</p>\n<p>La Fundación tiene su sede en Vernier, en el cantón de Ginebra, y trabajamos en toda Suiza y en otros lugares del mundo.</p>",
+      "markdown": "# OUF @ CitSciHelvetia25\n\n**Tipo :** Discusión abierta\n**Fecha :** 31 de mayo de 2025\n**Autor :** Alain Renk\n\nHola a todos,\n\nAquí tenéis algunas informaciones para complementar el póster. Nos alegra participar juntos en futuras investigaciones y avanzar en las ciencias participativas.\n\n[alain.renk@urbanismeouvert.ch](mailto:alain.renk@urbanismeouvert.ch) +41 78 216 44 07\n\nLa Fundación tiene su sede en Vernier, en el cantón de Ginebra, y trabajamos en toda Suiza y en otros lugares del mundo.\n"
+    }
+  }
 }

@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2023-09-27",
@@ -26,5 +26,25 @@
   "sourceUrl": "https://openurbanism.ch/fr/node/120",
   "bodyHtml": "<p><img alt=\"CV europass\" loading=\"lazy\" src=\"hub-media/images/n120-inline-1-f59abc08c6.webp\"/></p>",
   "attachments": [],
-  "markdown": "# CV Alain Renk / One Page Europass\n\n**Type :** Documentation projets - Références\n**Date :** 27 septembre 2023\n**Auteur :** Alain Renk\n\n![CV europass](hub-media/images/n120-inline-1-f59abc08c6.webp)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/120*\n"
+  "markdown": "# CV Alain Renk / One Page Europass\n\n**Type :** Documentation projets - Références\n**Date :** 27 septembre 2023\n**Auteur :** Alain Renk\n\n![CV europass](hub-media/images/n120-inline-1-f59abc08c6.webp)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/120*\n",
+  "translations": {
+    "en": {
+      "title": "CV Alain Renk / One Page Europass",
+      "summary": "",
+      "bodyHtml": "<p><img alt=\"CV europass\" loading=\"lazy\" src=\"hub-media/images/n120-inline-1-f59abc08c6.webp\"/></p>",
+      "markdown": "# CV Alain Renk / One Page Europass\n\n**Type :** Project documentation & references\n**Date :** 27 September 2023\n**Author :** Alain Renk\n\n![CV europass](hub-media/images/n120-inline-1-f59abc08c6.webp)\n"
+    },
+    "fr": {
+      "title": "CV Alain Renk / One Page Europass",
+      "summary": "",
+      "bodyHtml": "<p><img alt=\"CV europass\" loading=\"lazy\" src=\"hub-media/images/n120-inline-1-f59abc08c6.webp\"/></p>",
+      "markdown": "# CV Alain Renk / One Page Europass\n\n**Type :** Documentation projets - Références\n**Date :** 27 septembre 2023\n**Auteur :** Alain Renk\n\n![CV europass](hub-media/images/n120-inline-1-f59abc08c6.webp)\n"
+    },
+    "es": {
+      "title": "CV Alain Renk / One Page Europass",
+      "summary": "",
+      "bodyHtml": "<p><img alt=\"CV europass\" loading=\"lazy\" src=\"hub-media/images/n120-inline-1-f59abc08c6.webp\"/></p>",
+      "markdown": "# CV Alain Renk / One Page Europass\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 27 de septiembre de 2023\n**Autor :** Alain Renk\n\n![CV europass](hub-media/images/n120-inline-1-f59abc08c6.webp)\n"
+    }
+  }
 }

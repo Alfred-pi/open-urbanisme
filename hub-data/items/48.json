@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2022-09-27",
@@ -40,5 +40,34 @@
       "size": "848.38 Ko"
     }
   ],
-  "markdown": "# Quelle suite à l'atelier 2 ? Document préparatoire\n\n**Type :** Documentation projets - Références\n**Date :** 27 septembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nPeu après l'atelier du 2 septembre s'est posé aux organisateurs la question du partage des informations récoltées et plus largement des suites à donner à l'initiative.\n\nCe document propose un état des lieux et des pistes...\n\n## Pièces jointes\n\n- [proposition mise à jour](https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf) (848.38 Ko)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/48*\n"
+  "markdown": "# Quelle suite à l'atelier 2 ? Document préparatoire\n\n**Type :** Documentation projets - Références\n**Date :** 27 septembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nPeu après l'atelier du 2 septembre s'est posé aux organisateurs la question du partage des informations récoltées et plus largement des suites à donner à l'initiative.\n\nCe document propose un état des lieux et des pistes...\n\n## Pièces jointes\n\n- [proposition mise à jour](https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf) (848.38 Ko)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/48*\n",
+  "translations": {
+    "en": {
+      "title": "What follows from Workshop 2? Preparatory Document",
+      "summary": "Shortly after the workshop on 2 September, the organizers faced the question of sharing the collected information and, more broadly, the next steps for the initiative. This document proposes an overview and potential pathways...",
+      "bodyHtml": "<p>Shortly after the workshop on 2 September, the organisers faced the question of sharing the information gathered and, more broadly, the next steps for the initiative.</p>\n<p>This document provides an overview and potential avenues...</p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf": "updated proposal"
+      },
+      "markdown": "# What follows from Workshop 2? Preparatory Document\n\n**Type :** Project documentation & references\n**Date :** 27 September 2022\n**Author :** Alain Renk\n**Group :** GT Prospective GE2050 Commons and Contributive Economy\n\nShortly after the workshop on 2 September, the organisers faced the question of sharing the information gathered and, more broadly, the next steps for the initiative.\n\nThis document provides an overview and potential avenues...\n\n## Attachments\n\n- [updated proposal](https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf)\n"
+    },
+    "fr": {
+      "title": "Quelle suite à l'atelier 2 ? Document préparatoire",
+      "summary": "Peu après l'atelier du 2 septembre s'est posé aux organisateurs la question du partage des informations récoltées et plus largement des suites à donner à l'initiative. Ce document propose un état des lieux et des pistes...",
+      "bodyHtml": "<p>Peu après l'atelier du 2 septembre s'est posé aux organisateurs la question du partage des informations récoltées et plus largement des suites à donner à l'initiative.</p>\n<p>Ce document propose un état des lieux et des pistes...</p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf": "proposition mise à jour"
+      },
+      "markdown": "# Quelle suite à l'atelier 2 ? Document préparatoire\n\n**Type :** Documentation projets - Références\n**Date :** 27 septembre 2022\n**Auteur :** Alain Renk\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nPeu après l'atelier du 2 septembre s'est posé aux organisateurs la question du partage des informations récoltées et plus largement des suites à donner à l'initiative.\n\nCe document propose un état des lieux et des pistes...\n\n## Pièces jointes\n\n- [proposition mise à jour](https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf)\n"
+    },
+    "es": {
+      "title": "¿Qué sigue al taller 2? Documento preparatorio",
+      "summary": "Poco después del taller del 2 de septiembre, los organizadores se plantearon la cuestión de compartir la información recopilada y, más ampliamente, los pasos a seguir para la iniciativa. Este documento propone un estado de la situación y posibles vías...",
+      "bodyHtml": "<p>Poco después del taller del <strong>2 de septiembre de 2026</strong>, los organizadores se plantearon la cuestión de compartir la información recopilada y, más ampliamente, de las siguientes acciones a dar a la iniciativa.</p>\n<p>Este documento propone un estado de la situación y posibles líneas de acción...</p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf": "propuesta actualizada"
+      },
+      "markdown": "# ¿Qué sigue al taller 2? Documento preparatorio\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 27 de septiembre de 2022\n**Autor :** Alain Renk\n**Grupo :** GT Prospective GE2050 comunes y economía contributiva\n\nPoco después del taller del **2 de septiembre de 2026**, los organizadores se plantearon la cuestión de compartir la información recopilada y, más ampliamente, de las siguientes acciones a dar a la iniciativa.\n\nEste documento propone un estado de la situación y posibles líneas de acción...\n\n## Archivos adjuntos\n\n- [propuesta actualizada](https://openurbanism.ch/system/files/2022-09/Quelles%20suites%20possibles%20Atelier%202%20%3F-V4.pdf)\n"
+    }
+  }
 }

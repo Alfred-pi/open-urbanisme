@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Hugues Aubin",
   "date": "2023-04-06",
@@ -42,5 +42,34 @@
       "size": "1.32 Mo"
     }
   ],
-  "markdown": "# Diaporama de vulgarisation sur les  #communs\n\n**Type :** Documentation projets - Références\n**Date :** 6 avril 2023\n**Auteur :** Hugues Aubin\n**Groupe :** Vers un ou des communs au Parc  Rigot ?\n\nVersion 1.1 du Diaporama présenté lors de la conférence sur les #communs du 29 mars 2023 à Genève, par Hugues Aubin du [Climate Change Lab.](https://climatechangelab.org)\n\n## Pièces jointes\n\n- [Diaporama #communs v1.1](https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf) (1.32 Mo)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nEspace public\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/111*\n"
+  "markdown": "# Diaporama de vulgarisation sur les  #communs\n\n**Type :** Documentation projets - Références\n**Date :** 6 avril 2023\n**Auteur :** Hugues Aubin\n**Groupe :** Vers un ou des communs au Parc  Rigot ?\n\nVersion 1.1 du Diaporama présenté lors de la conférence sur les #communs du 29 mars 2023 à Genève, par Hugues Aubin du [Climate Change Lab.](https://climatechangelab.org)\n\n## Pièces jointes\n\n- [Diaporama #communs v1.1](https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf) (1.32 Mo)\n\n## Domaines\n\nParticipation - Intelligence collective\n\n## Thématiques\n\nEspace public\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/111*\n",
+  "translations": {
+    "en": {
+      "title": "Informational slideshow on urban commons",
+      "summary": "Version 1.1 of the informational slideshow presented at the conference on urban commons on 29 March 2023 in Geneva, by Hugues Aubin from the Climate Change Lab.",
+      "bodyHtml": "<p>Version 1.1 of the slide presentation presented at the conference on urban commons on 29 March 2023 in Geneva, by Hugues Aubin of the <a href=\"https://climatechangelab.org\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Climate Change lab\">Climate Change Lab</a>.</p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf": "Informational slideshow #urban commons v1.1"
+      },
+      "markdown": "# Informational slideshow on urban commons\n\n**Type :** Project documentation & references\n**Date :** 6 April 2023\n**Author :** Hugues Aubin\n**Group :** Towards a Commons at Parc Rigot?\n\nVersion 1.1 of the slide presentation presented at the conference on urban commons on 29 March 2023 in Geneva, by Hugues Aubin of the [Climate Change Lab](https://climatechangelab.org).\n\n## Attachments\n\n- [Informational slideshow #urban commons v1.1](https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf)\n"
+    },
+    "fr": {
+      "title": "Diaporama de vulgarisation sur les #communs urbains",
+      "summary": "Version 1.1 du diaporama présenté lors de la conférence sur les #communs urbains du 29 mars 2023 à Genève, par Hugues Aubin du Climate Change Lab.",
+      "bodyHtml": "<p>Version 1.1 du Diaporama présenté lors de la conférence sur les #communs du 29 mars 2023 à Genève, par Hugues Aubin du <a href=\"https://climatechangelab.org\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Climate Change lab\">Climate Change Lab. </a></p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf": "Diaporama #communs urbains v1.1"
+      },
+      "markdown": "# Diaporama de vulgarisation sur les #communs urbains\n\n**Type :** Documentation projets - Références\n**Date :** 6 avril 2023\n**Auteur :** Hugues Aubin\n**Groupe :** Vers un ou des communs au Parc Rigot ?\n\nVersion 1.1 du Diaporama présenté lors de la conférence sur les #communs du 29 mars 2023 à Genève, par Hugues Aubin du [Climate Change Lab.](https://climatechangelab.org)\n\n## Pièces jointes\n\n- [Diaporama #communs urbains v1.1](https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf)\n"
+    },
+    "es": {
+      "title": "Diapositivas de divulgación sobre los #comunes urbanos",
+      "summary": "Versión 1.1 de las diapositivas de divulgación presentadas en la conferencia sobre los #comunes urbanos del 29 de marzo de 2023 en Ginebra, por Hugues Aubin del Climate Change Lab.",
+      "bodyHtml": "<p>Versión 1.1 de la presentación en diapositivas presentada en la conferencia sobre los #urbancommons del 29 de marzo de 2023 en Ginebra, por Hugues Aubin de la <a href=\"https://climatechangelab.org\" rel=\"noopener noreferrer\" target=\"_blank\" title=\"Climate Change lab\">Climate Change Lab.</a></p>",
+      "attachments": {
+        "https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf": "Diapositivas #comunes urbanos v1.1"
+      },
+      "markdown": "# Diapositivas de divulgación sobre los #comunes urbanos\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 6 de abril de 2023\n**Autor :** Hugues Aubin\n**Grupo :** ¿Hacia un o varios comunes en el Parque Rigot?\n\nVersión 1.1 de la presentación en diapositivas presentada en la conferencia sobre los #urbancommons del 29 de marzo de 2023 en Ginebra, por Hugues Aubin de la [Climate Change Lab.](https://climatechangelab.org)\n\n## Archivos adjuntos\n\n- [Diapositivas #comunes urbanos v1.1](https://openurbanism.ch/system/files/2023-04/GeneveLes_communs.pdf)\n"
+    }
+  }
 }

@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Estelle Sanchez-Pointet",
   "date": "2023-01-12",
@@ -44,5 +44,25 @@
       "size": "67.97 Mo"
     }
   ],
-  "markdown": "# Acupuncture Design - Ville collaborative en émergence\n\n**Type :** Documentation projets - Références\n**Date :** 12 janvier 2023\n**Auteur :** Estelle Sanchez-Pointet\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nUn ouvrage qui recense de multiples projets fort inspirants à travers le monde, qui ont été développés de manière collaborative.\n\nCet ouvrage se trouve traduit en anglais sur le lien suivant : [https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_ver…](https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr)\n\n## Pièces jointes\n\n- [201216 AcupunctureDesign InteractiveFR 0.pdf](https://openurbanism.ch/system/files/2023-01/201216_AcupunctureDesign_InteractiveFR_0.pdf) (67.97 Mo)\n\n## Domaines\n\nUrbanisme - Architecture - Aménagement, Participation - Intelligence collective\n\n## Thématiques\n\nVie de quartier, Transition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/84*\n"
+  "markdown": "# Acupuncture Design - Ville collaborative en émergence\n\n**Type :** Documentation projets - Références\n**Date :** 12 janvier 2023\n**Auteur :** Estelle Sanchez-Pointet\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nUn ouvrage qui recense de multiples projets fort inspirants à travers le monde, qui ont été développés de manière collaborative.\n\nCet ouvrage se trouve traduit en anglais sur le lien suivant : [https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_ver…](https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr)\n\n## Pièces jointes\n\n- [201216 AcupunctureDesign InteractiveFR 0.pdf](https://openurbanism.ch/system/files/2023-01/201216_AcupunctureDesign_InteractiveFR_0.pdf) (67.97 Mo)\n\n## Domaines\n\nUrbanisme - Architecture - Aménagement, Participation - Intelligence collective\n\n## Thématiques\n\nVie de quartier, Transition\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/84*\n",
+  "translations": {
+    "en": {
+      "title": "Acupuncture Design - Emerging Collaborative Cities",
+      "summary": "A publication that lists multiple inspiring projects around the world, developed collaboratively. This work is available in English at the following link: …",
+      "bodyHtml": "<p>A work that compiles many inspiring projects from around the world, developed collaboratively.</p>\n<p>This work is available in English translation at the following link: <a href=\"https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr\" rel=\"noopener noreferrer\" target=\"_blank\">https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr</a></p>",
+      "markdown": "# Acupuncture Design - Emerging Collaborative Cities\n\n**Type :** Project documentation & references\n**Date :** 12 January 2023\n**Author :** Estelle Sanchez-Pointet\n**Group :** GT Prospective GE2050 Commons and Contributive Economy\n\nA work that compiles many inspiring projects from around the world, developed collaboratively.\n\nThis work is available in English translation at the following link: [https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr](https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr)\n\n## Attachments\n\n- [201216 AcupunctureDesign InteractiveFR 0.pdf](https://openurbanism.ch/system/files/2023-01/201216_AcupunctureDesign_InteractiveFR_0.pdf)\n"
+    },
+    "fr": {
+      "title": "Acupuncture Design - Ville collaborative en émergence",
+      "summary": "Un ouvrage qui recense de multiples projets fort inspirants à travers le monde, développés de manière collaborative. Cet ouvrage se trouve traduit en anglais sur le lien suivant : …",
+      "bodyHtml": "<p>Un ouvrage qui recense de multiples projets fort inspirants à travers le monde, qui ont été développés de manière collaborative. </p>\n<p>Cet ouvrage se trouve traduit en anglais sur le lien suivant : <a href=\"https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr\" rel=\"noopener noreferrer\" target=\"_blank\">https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_ver…</a> </p>",
+      "markdown": "# Acupuncture Design - Ville collaborative en émergence\n\n**Type :** Documentation projets - Références\n**Date :** 12 janvier 2023\n**Auteur :** Estelle Sanchez-Pointet\n**Groupe :** GT Prospective GE2050 communs et économie contributive\n\nUn ouvrage qui recense de multiples projets fort inspirants à travers le monde, qui ont été développés de manière collaborative. \n\nCet ouvrage se trouve traduit en anglais sur le lien suivant : [https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_ver…](https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr)\n\n## Pièces jointes\n\n- [201216 AcupunctureDesign InteractiveFR 0.pdf](https://openurbanism.ch/system/files/2023-01/201216_AcupunctureDesign_InteractiveFR_0.pdf)\n"
+    },
+    "es": {
+      "title": "Acupuntura Urbana - Ciudades colaborativas en emergencia",
+      "summary": "Una publicación que recopila múltiples proyectos inspiradores en todo el mundo, desarrollados de manera colaborativa. Esta obra se encuentra traducida al inglés en el siguiente enlace: …",
+      "bodyHtml": "<p>Una obra que recopila múltiples proyectos muy inspiradores en todo el mundo, desarrollados de manera colaborativa.</p>\n<p>Esta obra se encuentra traducida al inglés en el siguiente enlace: <a href=\"https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr\" rel=\"noopener noreferrer\" target=\"_blank\">https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr</a></p>",
+      "markdown": "# Acupuntura Urbana - Ciudades colaborativas en emergencia\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 12 de enero de 2023\n**Autor :** Estelle Sanchez-Pointet\n**Grupo :** GT Prospective GE2050 comunes y economía contributiva\n\nUna obra que recopila múltiples proyectos muy inspiradores en todo el mundo, desarrollados de manera colaborativa.\n\nEsta obra se encuentra traducida al inglés en el siguiente enlace: [https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr](https://issuu.com/strategicdesignscenarios/docs/acupuncturededesign_versionfr)\n\n## Archivos adjuntos\n\n- [201216 AcupunctureDesign InteractiveFR 0.pdf](https://openurbanism.ch/system/files/2023-01/201216_AcupunctureDesign_InteractiveFR_0.pdf)\n"
+    }
+  }
 }

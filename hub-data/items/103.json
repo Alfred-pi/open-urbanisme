@@ -6,8 +6,8 @@
   "typeId": "3",
   "typeLabel": {
     "fr": "Documentation projets - Références",
-    "en": "Bibliography / References",
-    "es": "Bibliography / References"
+    "en": "Project documentation & references",
+    "es": "Documentación de proyectos y referencias"
   },
   "author": "Alain Renk",
   "date": "2023-03-29",
@@ -38,5 +38,25 @@
       "size": "18.07 Mo"
     }
   ],
-  "markdown": "# Conférence Rigot,  Vers des partenariat Public/communs Alain Renk\n\n**Type :** Documentation projets - Références\n**Date :** 29 mars 2023\n**Auteur :** Alain Renk\n**Groupe :** Vers un ou des communs au Parc  Rigot ?\n\nConférence présentée dans le cadre du projet Rigot Genève Internationale\n\n(Version mise à jour)\n\n29 mars 2023\n\n![irl](hub-media/images/n103-inline-1-190f8708e5.webp)\n\n## Pièces jointes\n\n- [Open Urb Rigot pst .pdf](https://openurbanism.ch/system/files/2023-03/Open_Urb_Rigot%20pst%20.pdf) (18.07 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/103*\n"
+  "markdown": "# Conférence Rigot,  Vers des partenariat Public/communs Alain Renk\n\n**Type :** Documentation projets - Références\n**Date :** 29 mars 2023\n**Auteur :** Alain Renk\n**Groupe :** Vers un ou des communs au Parc  Rigot ?\n\nConférence présentée dans le cadre du projet Rigot Genève Internationale\n\n(Version mise à jour)\n\n29 mars 2023\n\n![irl](hub-media/images/n103-inline-1-190f8708e5.webp)\n\n## Pièces jointes\n\n- [Open Urb Rigot pst .pdf](https://openurbanism.ch/system/files/2023-03/Open_Urb_Rigot%20pst%20.pdf) (18.07 Mo)\n\n---\n\n*Source originale (Hub Open Urbanism Foundation) : https://openurbanism.ch/fr/node/103*\n",
+  "translations": {
+    "en": {
+      "title": "Rigot Conference: Toward Public/Commons Partnerships with Alain Renk",
+      "summary": "Conference presented as part of the Rigot Geneva International project (Updated version) 29 March 2023",
+      "bodyHtml": "<p>Conference presented as part of the <strong>Rigot</strong> <strong>Winterthur</strong> International project</p>\n<p>(Updated version)</p>\n<p>29 March 2023</p>\n<p><img alt=\"irl\" loading=\"lazy\" src=\"hub-media/images/n103-inline-1-190f8708e5.webp\"/></p>",
+      "markdown": "# Rigot Conference: Toward Public/Commons Partnerships with Alain Renk\n\n**Type :** Project documentation & references\n**Date :** 29 March 2023\n**Author :** Alain Renk\n**Group :** Towards a Commons at Parc Rigot?\n\nConference presented as part of the **Rigot** **Winterthur** International project\n\n(Updated version)\n\n29 March 2023\n\n![irl](hub-media/images/n103-inline-1-190f8708e5.webp)\n\n## Attachments\n\n- [Open Urb Rigot pst .pdf](https://openurbanism.ch/system/files/2023-03/Open_Urb_Rigot%20pst%20.pdf)\n"
+    },
+    "fr": {
+      "title": "Conférence Rigot : Vers des partenariats Public/Communs avec Alain Renk",
+      "summary": "Conférence présentée dans le cadre du projet Rigot Genève Internationale (Version mise à jour) 29 mars 2023",
+      "bodyHtml": "<p>Conférence présentée dans le cadre du projet Rigot Genève Internationale</p>\n<p>(Version mise à jour)</p>\n<p>29 mars 2023</p>\n<p><img alt=\"irl\" loading=\"lazy\" src=\"hub-media/images/n103-inline-1-190f8708e5.webp\"/></p>",
+      "markdown": "# Conférence Rigot : Vers des partenariats Public/Communs avec Alain Renk\n\n**Type :** Documentation projets - Références\n**Date :** 29 mars 2023\n**Auteur :** Alain Renk\n**Groupe :** Vers un ou des communs au Parc Rigot ?\n\nConférence présentée dans le cadre du projet Rigot Genève Internationale\n\n(Version mise à jour)\n\n29 mars 2023\n\n![irl](hub-media/images/n103-inline-1-190f8708e5.webp)\n\n## Pièces jointes\n\n- [Open Urb Rigot pst .pdf](https://openurbanism.ch/system/files/2023-03/Open_Urb_Rigot%20pst%20.pdf)\n"
+    },
+    "es": {
+      "title": "Conferencia Rigot: Hacia asociaciones Público/Comunes con Alain Renk",
+      "summary": "Conferencia presentada en el marco del proyecto Rigot Ginebra Internacional (Versión actualizada) 29 de marzo de 2023",
+      "bodyHtml": "<p>Conferencia presentada en el marco del proyecto Rigot Geneva International</p>\n<p>(Versión actualizada)</p>\n<p>29 de marzo de 2023</p>\n<p><img alt=\"irl\" loading=\"lazy\" src=\"hub-media/images/n103-inline-1-190f8708e5.webp\"/></p>",
+      "markdown": "# Conferencia Rigot: Hacia asociaciones Público/Comunes con Alain Renk\n\n**Tipo :** Documentación de proyectos y referencias\n**Fecha :** 29 de marzo de 2023\n**Autor :** Alain Renk\n**Grupo :** ¿Hacia un o varios comunes en el Parque Rigot?\n\nConferencia presentada en el marco del proyecto Rigot Geneva International\n\n(Versión actualizada)\n\n29 de marzo de 2023\n\n![irl](hub-media/images/n103-inline-1-190f8708e5.webp)\n\n## Archivos adjuntos\n\n- [Open Urb Rigot pst .pdf](https://openurbanism.ch/system/files/2023-03/Open_Urb_Rigot%20pst%20.pdf)\n"
+    }
+  }
 }
